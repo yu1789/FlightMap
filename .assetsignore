@@ -4,4 +4,6 @@
 !css/*.css
 !js/
 !js/*.js
+!js/lib/
+!js/lib/*.js
 !favicon.svg

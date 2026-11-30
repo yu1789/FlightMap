@@ -1,0 +1,24 @@
+# プルリクエストと main への push ごとに、構文チェックとテストを実行する
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: 構文チェック
+        run: for f in js/*.js js/lib/*.js src/*.js tools/*.mjs test/*.js; do node --check "$f" || exit 1; done
+      - name: テスト
+        run: npm test
+      - name: Worker をビルドできるか（デプロイはしない）
+        run: npx wrangler deploy --dry-run --outdir dist
