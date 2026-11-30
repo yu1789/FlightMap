@@ -44,6 +44,7 @@ button, input, select { font: inherit; color: inherit; }
 
 .block { padding: 12px 20px; border-bottom: 1px solid var(--line); }
 .block-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 8px; }
+.head-right { display: flex; align-items: center; gap: 8px; }
 .block h2 { margin: 0; font-size: 14px; display: flex; align-items: center; gap: 6px; }
 .hint { color: var(--muted); font-size: 12px; margin: 8px 0; }
 .muted { color: var(--muted); font-size: 12px; }
