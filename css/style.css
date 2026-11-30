@@ -137,6 +137,9 @@ input[type=range] { accent-color: var(--accent); }
 .actions a.g { border-color: #c5e0fa; }
 .actions a.s { border-color: #c3fae8; }
 .actions a.k { border-color: #ffd8c2; }
+.actions a.t { border-color: #c8d7ff; }
+.actions a.al { border-color: #b2f2bb; font-weight: 600; }
+.actions a.m { border-color: #f3d0f0; }
 .result.anywhere { border-style: dashed; border-color: var(--accent); }
 .empty-state { color: var(--muted); text-align: center; padding: 20px 8px; font-size: 13px; }
 .more-note { color: var(--muted); font-size: 12px; text-align: center; padding: 6px; }
@@ -208,6 +211,25 @@ input[type=range] { accent-color: var(--accent); }
 .fare-pop .rows { font-size: 12px; margin: 6px 0 10px; color: var(--text); }
 .fare-pop .rows div { margin: 2px 0; }
 .fare-pop .actions a { color: var(--text); }
+.fare-pop .src { font-size: 11px; color: var(--muted); margin-top: 4px; }
+
+/* お得・エラー運賃 */
+.deal { display: inline-block; font-size: 11px; font-weight: 700; padding: 0 6px; border-radius: 4px; margin-right: 6px; vertical-align: middle; }
+.deal.deal { background: #fff3bf; color: #946200; }
+.deal.err { background: #ffe3e3; color: #c92a2a; }
+.deal-note { font-size: 12px; margin-top: 6px; padding: 6px 8px; border-radius: 6px; background: var(--bg); }
+.deal-note.deal { background: #fff9db; }
+.deal-note.err { background: #fff5f5; color: #a61e1e; }
+.plabel.deal { box-shadow: 0 0 0 2px #fab005; }
+.plabel.err { box-shadow: 0 0 0 2px #fa5252; }
+.picks { border: 1px solid #ffe066; background: #fffbe6; border-radius: 8px; padding: 8px; margin-bottom: 10px; }
+.picks-h { font-weight: 700; font-size: 13px; margin-bottom: 6px; }
+.picks-h small { font-weight: 400; color: var(--muted); font-size: 11px; }
+.pick { display: flex; align-items: center; gap: 4px; font-size: 12px; padding: 4px 2px; cursor: pointer; border-radius: 4px; }
+.pick:hover { background: #fff3bf; }
+.pick .pr { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.pick .pp { font-weight: 700; white-space: nowrap; }
+.pick .pp small { font-weight: 400; color: var(--muted); margin-left: 4px; }
 
 /* 地図の凡例 */
 .legend {
@@ -238,3 +260,6 @@ input[type=range] { accent-color: var(--accent); }
   .map-wrap { height: 50vh; flex: none; position: sticky; top: 0; z-index: 10; }
   .block, .brand, .foot { padding-left: 16px; padding-right: 16px; }
 }
+.tag.near { background: #e7f5ff; color: #1864ab; }
+.suggest li.metro .code, .suggest li.country .code { color: var(--accent, #7048e8); }
+.suggest li.country .code { font-size: 11px; }

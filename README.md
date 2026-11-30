@@ -66,14 +66,50 @@ cloudflared tunnel --url http://localhost:8000   # 試しに一時的な URL で
 
 Travelpayouts の利用規約（アフィリエイトの表示など）も確認してください。
 
+## Cloudflare Workers で公開する
+
+PC を常時起動しなくても、Cloudflare Workers（無料枠あり）で公開できます。`server.py` と同じ処理を `src/worker.js` に移植してあります。
+
+```powershell
+npm install
+npx wrangler login                          # 初回のみ（ブラウザで認証）
+npx wrangler secret put TRAVELPAYOUTS_TOKEN # 実データを使う場合（省略するとデモ価格）
+npm run deploy                              # → https://sorazu.<アカウント>.workers.dev
+```
+
+- ローカル確認: `npm run dev`（http://localhost:8787）。トークンは `.dev.vars` に `TRAVELPAYOUTS_TOKEN=...` と書く
+- 料金 API の結果は 15 分キャッシュし、1 IP あたり 60 回/分の回数制限があります（`wrangler.jsonc`）
+- 公開するのは `index.html`・`css/`・`js/` だけです（`.assetsignore` で指定）
+
+### 料金データの自動収集とお得・エラー運賃
+
+Aviasales のデータは「直近 48 時間に誰かが検索した路線」しか返らないため、取得した運賃を Cloudflare D1 に貯めています（`src/store.js`）。
+
+- **自動収集**: 1 分ごとの Cron で、まだデータが無い・古い出発都市から順に「行き先別の最安値」を取得します。API の残り回数（1 分 600 回）が `COLLECT_RESERVE` を切ると止めて、利用者の検索に枠を残します。データが出ない空港は再挑戦の間隔を 6 時間→12 時間→…→最大 30 日と空けます
+- **検索時**: API に今は無い路線も、過去に観測した最安値を「◯日前の観測」として表示します（片道のみ）
+- **お得・エラー運賃**: 路線ごとの観測価格の中央値を「普段の価格」とし、7 割以下を「お得」、45% 以下を「エラー運賃?」として表示・ピックアップします（観測 3 回以上の路線のみ）
+
+初回のみ、データベースのテーブルを作成します。
+
+```powershell
+npx wrangler d1 migrations apply sorazu --remote
+```
+
+空港データを更新したら `node tools/build-queue.mjs > migrations/0003_queue.sql` のように新しい番号で予定表を作り直して適用します。
+
 ## ファイル構成
 
 ```
 index.html        画面
 css/style.css     見た目
 js/app.js         地図・検索・絞り込みのロジック
-js/airports.js    空港データ（約 190 空港。行を追加すれば増やせます）
+js/airports.js    主要空港データ（約 450 空港、日本語名付き。行を追加すれば増やせます）
+js/airports-extra.js  定期便のあるその他の空港（約 3,500。tools/build-airports.mjs で OurAirports から自動生成）
 js/airlines.js    航空会社名とアライアンスの対応表
 server.py         静的配信 + 料金 API の中継（キャッシュ 15 分）
 start-server.bat  常時稼働用の起動スクリプト
+src/worker.js     Cloudflare Workers 版サーバー
+src/store.js      料金データの蓄積・自動収集・普段の価格（D1）
+migrations/       D1 のテーブル定義と収集予定表
+wrangler.jsonc    Cloudflare Workers の設定
 ```

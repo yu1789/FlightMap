@@ -88,10 +88,14 @@ TOKEN = load_token()
 
 # ---------- 空港データ（デモ価格の生成に使用） ----------
 def load_airports() -> list[dict]:
-    text = (ROOT / "js" / "airports.js").read_text(encoding="utf-8")
-    body = re.search(r"`(.*)`", text, re.S).group(1)
+    lines = []
+    for name in ("airports.js", "airports-extra.js"):
+        path = ROOT / "js" / name
+        if path.exists():
+            text = path.read_text(encoding="utf-8")
+            lines += re.search(r"`(.*)`", text, re.S).group(1).strip().splitlines()
     out = []
-    for line in body.strip().splitlines():
+    for line in lines:
         code, city, _en, _country, lat, lon, region, metro, *_ = line.strip().split("|") + [""]
         out.append({"code": code, "city": city, "lat": float(lat), "lon": float(lon),
                     "region": region, "metro": metro or code})
@@ -283,7 +287,7 @@ class Handler(SimpleHTTPRequestHandler):
             return self.send_json(200, payload)
         # 配信するのは index.html と css/ js/ 以下だけ（.env などを誤って公開しない）
         path = urllib.parse.unquote(parsed.path)
-        if path in ("/", "/index.html") or re.fullmatch(r"/(css|js)/[\w.-]+\.(css|js)", path):
+        if path in ("/", "/index.html", "/favicon.svg") or re.fullmatch(r"/(css|js)/[\w.-]+\.(css|js)", path):
             return super().do_GET()
         return self.send_error(404)
 
