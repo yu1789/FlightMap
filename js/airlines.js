@@ -66,7 +66,7 @@ window.AIRLINE_SITES = {
   // 東南・南アジア
   SQ: 'https://www.singaporeair.com/', TR: 'https://www.flyscoot.com/', TG: 'https://www.thaiairways.com/',
   MH: 'https://www.malaysiaairlines.com/', AK: 'https://www.airasia.com/', D7: 'https://www.airasia.com/',
-  FD: 'https://www.airasia.com/', VN: 'https://www.vietnamairlines.com/', VJ: 'https://www.vietjetair.com/',
+  FD: 'https://www.airasia.com/', Z2: 'https://www.airasia.com/', QZ: 'https://www.airasia.com/', VN: 'https://www.vietnamairlines.com/', VJ: 'https://www.vietjetair.com/',
   PR: 'https://www.philippineairlines.com/', '5J': 'https://www.cebupacificair.com/',
   GA: 'https://www.garuda-indonesia.com/', AI: 'https://www.airindia.com/', '6E': 'https://www.goindigo.in/',
   UL: 'https://www.srilankan.com/',
@@ -100,4 +100,16 @@ window.AIRLINE_DEEPLINKS = {
     + (ret ? `&dateIn=${ret}&isReturn=true` : '&isReturn=false') + `&originIata=${o}&destinationIata=${d}`,
   AS: ({ o, d, dep, ret, adults }) => `https://www.alaskaair.com/search/results?A=${adults}&C=0&L=0&O=${o}&D=${d}&OD=${dep}`
     + (ret ? `&DD=${ret}&RT=true` : '&RT=false'),
+  UA: ({ o, d, dep, ret, adults }) => `https://www.united.com/en/us/fsr/choose-flights?f=${o}&t=${d}&d=${dep}`
+    + (ret ? `&r=${ret}&tt=0` : '&tt=1') + `&sc=7&px=${adults}&taxng=1&newHP=True&clm=7&st=bestmatches`,
+  B6: ({ o, d, dep, ret, adults }) => `https://www.jetblue.com/booking/flights?from=${o}&to=${d}&depart=${dep}`
+    + (ret ? `&return=${ret}` : '') + `&isMultiCity=false&noOfRoute=1&lang=en&adults=${adults}&children=0&infants=0&sharedMarket=false&roundTripFaresFlag=false&usePoints=false`,
+  W6: ({ o, d, dep, ret, adults }) => `https://wizzair.com/en-gb/booking/select-flight/${o}/${d}/${dep}/${ret || 'null'}/${adults}/0/0/null`,
 };
+// AirAsia グループ（AK, D7, FD など）は同じサイト。日付は DD/MM/YYYY
+const airasia = ({ o, d, dep, ret, adults }) => {
+  const dmy = (s) => encodeURIComponent(s.split('-').reverse().join('/'));
+  return `https://www.airasia.com/flights/search/?origin=${o}&destination=${d}&departDate=${dmy(dep)}`
+    + (ret ? `&returnDate=${dmy(ret)}&tripType=R` : '&tripType=O') + `&adult=${adults}&child=0&infant=0&locale=en-gb&currency=JPY&cabinClass=economy`;
+};
+['AK', 'D7', 'FD', 'Z2', 'QZ'].forEach((c) => { window.AIRLINE_DEEPLINKS[c] = airasia; });
