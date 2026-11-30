@@ -62,7 +62,9 @@
         </div>
         <div class="grid">
           <label data-show="date">出発日<input type="date" id="dep"></label>
-          <label data-show="date rt">帰りの日<input type="date" id="ret"></label>
+          <label data-show="date rt">帰りの日 <span class="nights" id="nights"></span><input type="date" id="ret"></label>
+          <div data-show="date" class="span2 quick" id="depQuick" aria-label="出発日をすばやく選ぶ"></div>
+          <div data-show="date rt" class="span2 quick" id="stayQuick" aria-label="泊数"></div>
           <label data-show="date" class="span2">日程の柔軟性
             <select id="flex">
               <option value="0">指定日のみ</option>
@@ -71,8 +73,8 @@
               <option value="3" selected>前後 3 日</option>
             </select>
           </label>
-          <label data-show="month">出発月<input type="month" id="depMonth"></label>
-          <label data-show="month rt">帰国月（任意）<input type="month" id="retMonth"></label>
+          <div data-show="month" class="span2 mpick"><span>出発月</span><div class="quick" id="depMonths"></div><input type="hidden" id="depMonth"></div>
+          <div data-show="month rt" class="span2 mpick"><span>帰国月</span><div class="quick" id="retMonths"></div><input type="hidden" id="retMonth"></div>
           <label data-show="month any" data-show-rt class="span2">滞在日数
             <select id="stay">
               <option value="">指定なし</option>
