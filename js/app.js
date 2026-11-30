@@ -575,6 +575,7 @@
       $('searchBtn').disabled = false;
       update();
       fitToLabels();
+      showResults();
     }
   }
 
@@ -970,9 +971,29 @@
     update();
     loadRouteMonths(pr);
     map.fitBounds(L.latLngBounds([[pr.o.lat, pr.o.lon], pr.end || [pr.d.lat, pr.d.lon]]), { padding: [50, 50], maxZoom: 6 });
-    setTimeout(() => openFare(0), 300);
+    // スマートフォンでは地図が低くバルーンが収まらないので、一覧（同じ内容）だけを表示する
+    if (!isNarrow()) setTimeout(() => openFare(0), 300);
     $('results').scrollTop = 0;
+    showResults();
   }
+
+  // ================= スマートフォン =================
+  // 画面が狭いときは地図が上、条件と結果が下に縦に並ぶので、結果へ自動でスクロールし、
+  // 「結果を見る / 条件に戻る」ボタンで行き来できるようにする
+  const isNarrow = () => matchMedia('(max-width: 800px)').matches;
+  const resultsBlock = document.querySelector('.results-block');
+  function showResults() {
+    if (isNarrow()) resultsBlock.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }
+  let resultsVisible = false;
+  new IntersectionObserver((es) => {
+    resultsVisible = es[0].isIntersecting;
+    $('jumpBtn').textContent = resultsVisible ? '↑ 条件に戻る' : '↓ 検索結果を見る';
+  }).observe(resultsBlock);
+  $('jumpBtn').addEventListener('click', () => {
+    if (resultsVisible) document.querySelector('.panel').scrollIntoView({ behavior: 'smooth', block: 'start' });
+    else resultsBlock.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  });
 
   function fitToLabels() {
     const pts = [];
@@ -993,6 +1014,7 @@
     renderResults(p, buildPairs(p, fares));
     renderStatus(p);
     writeUrl(p);
+    $('jumpBtn').hidden = !state.searched;
     document.querySelectorAll('.seg-btn[data-mode]').forEach((b) => b.classList.toggle('active', b.dataset.mode === state.mode));
   }
 
@@ -1068,6 +1090,7 @@
       return;
     }
     const fr = e.target.closest('.frow[data-f]');
+    if (fr && isNarrow()) return; // 一覧に同じ内容があるのでバルーンは出さない
     if (fr) {
       const pr = view.pairs[0];
       const f = pr && pr.fareList && pr.fareList[+fr.dataset.f];
