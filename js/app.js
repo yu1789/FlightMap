@@ -337,7 +337,15 @@
   function linksHtml(oc, dc, p, fare) {
     const l = siteLinks(oc, dc, p, fare);
     const avia = fare && /^https:\/\//.test(fare.link) ? `<a class="a" href="${esc(fare.link)}" target="_blank" rel="noopener">Aviasales</a>` : '';
-    return `<div class="actions">${avia}
+    // 航空会社の公式サイト（直接予約の料金はここで確認）
+    let direct = '';
+    if (fare && fare.airline) {
+      const name = airlineName(fare.airline);
+      const url = (window.AIRLINE_SITES || {})[fare.airline]
+        || `https://www.google.com/search?q=${encodeURIComponent(`${name} ${fare.airline} 航空会社 公式サイト`)}`;
+      direct = `<a class="al" href="${esc(url)}" target="_blank" rel="noopener" title="航空会社のサイトで直接予約">${esc(name)} 公式</a>`;
+    }
+    return `<div class="actions">${avia}${direct}
       <a class="g" href="${esc(l.google)}" target="_blank" rel="noopener">Google フライト</a>
       <a class="s" href="${esc(l.sky)}" target="_blank" rel="noopener">スカイスキャナー</a>
       <a class="k" href="${esc(l.kayak)}" target="_blank" rel="noopener">KAYAK</a>

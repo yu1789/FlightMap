@@ -48,3 +48,47 @@ window.AIRLINES = {
   HX: ['香港航空', 'other'], CZ: ['中国南方航空', 'other'], HU: ['海南航空', 'other'], AZ: ['ITAエアウェイズ', 'other'],
   EI: ['エアリンガス', 'other'], JX: ['スターラックス航空', 'other'], NQ: ['エアージャパン', 'other'],
 };
+
+// 航空会社の公式サイト（直接予約）。載っていない航空会社は Google 検索へのリンクになる
+window.AIRLINE_SITES = {
+  // 日本
+  NH: 'https://www.ana.co.jp/', JL: 'https://www.jal.co.jp/', MM: 'https://www.flypeach.com/',
+  BC: 'https://www.skymark.co.jp/', GK: 'https://www.jetstar.com/jp/ja/', ZG: 'https://www.zipair.net/',
+  IJ: 'https://www.springjapan.com/', HD: 'https://www.airdo.jp/', '6J': 'https://www.solaseedair.jp/',
+  '7G': 'https://www.starflyer.jp/', FW: 'https://www.fujidream.co.jp/',
+  // 東アジア
+  KE: 'https://www.koreanair.com/', OZ: 'https://flyasiana.com/', '7C': 'https://www.jejuair.net/',
+  TW: 'https://www.twayair.com/', LJ: 'https://www.jinair.com/', BX: 'https://www.airbusan.com/',
+  CX: 'https://www.cathaypacific.com/', UO: 'https://www.hkexpress.com/', BR: 'https://www.evaair.com/',
+  CI: 'https://www.china-airlines.com/', JX: 'https://www.starlux-airlines.com/', IT: 'https://www.tigerairtw.com/',
+  CA: 'https://www.airchina.com.cn/', MU: 'https://www.ceair.com/', CZ: 'https://www.csair.com/',
+  '9C': 'https://www.ch.com/',
+  // 東南・南アジア
+  SQ: 'https://www.singaporeair.com/', TR: 'https://www.flyscoot.com/', TG: 'https://www.thaiairways.com/',
+  MH: 'https://www.malaysiaairlines.com/', AK: 'https://www.airasia.com/', D7: 'https://www.airasia.com/',
+  FD: 'https://www.airasia.com/', VN: 'https://www.vietnamairlines.com/', VJ: 'https://www.vietjetair.com/',
+  PR: 'https://www.philippineairlines.com/', '5J': 'https://www.cebupacificair.com/',
+  GA: 'https://www.garuda-indonesia.com/', AI: 'https://www.airindia.com/', '6E': 'https://www.goindigo.in/',
+  UL: 'https://www.srilankan.com/',
+  // 中東
+  EK: 'https://www.emirates.com/', QR: 'https://www.qatarairways.com/', EY: 'https://www.etihad.com/',
+  TK: 'https://www.turkishairlines.com/',
+  // ヨーロッパ
+  LH: 'https://www.lufthansa.com/', LX: 'https://www.swiss.com/', OS: 'https://www.austrian.com/',
+  AF: 'https://www.airfrance.com/', KL: 'https://www.klm.com/', BA: 'https://www.britishairways.com/',
+  AY: 'https://www.finnair.com/', IB: 'https://www.iberia.com/', SK: 'https://www.flysas.com/',
+  TP: 'https://www.flytap.com/', LO: 'https://www.lot.com/', EI: 'https://www.aerlingus.com/',
+  VS: 'https://www.virginatlantic.com/', FR: 'https://www.ryanair.com/', U2: 'https://www.easyjet.com/',
+  W6: 'https://wizzair.com/', VY: 'https://www.vueling.com/',
+  // 北米
+  UA: 'https://www.united.com/', AA: 'https://www.aa.com/', DL: 'https://www.delta.com/',
+  AS: 'https://www.alaskaair.com/', HA: 'https://www.hawaiianairlines.com/', B6: 'https://www.jetblue.com/',
+  WN: 'https://www.southwest.com/', AC: 'https://www.aircanada.com/', WS: 'https://www.westjet.com/',
+  // オセアニア
+  QF: 'https://www.qantas.com/', JQ: 'https://www.jetstar.com/', NZ: 'https://www.airnewzealand.com/',
+  FJ: 'https://www.fijiairways.com/', VA: 'https://www.virginaustralia.com/',
+  // アフリカ・中南米
+  ET: 'https://www.ethiopianairlines.com/', KQ: 'https://www.kenya-airways.com/', MS: 'https://www.egyptair.com/',
+  LA: 'https://www.latamairlines.com/', AV: 'https://www.avianca.com/', CM: 'https://www.copaair.com/',
+  AM: 'https://aeromexico.com/',
+};

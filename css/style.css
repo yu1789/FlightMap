@@ -138,6 +138,7 @@ input[type=range] { accent-color: var(--accent); }
 .actions a.s { border-color: #c3fae8; }
 .actions a.k { border-color: #ffd8c2; }
 .actions a.t { border-color: #c8d7ff; }
+.actions a.al { border-color: #b2f2bb; font-weight: 600; }
 .actions a.m { border-color: #f3d0f0; }
 .result.anywhere { border-style: dashed; border-color: var(--accent); }
 .empty-state { color: var(--muted); text-align: center; padding: 20px 8px; font-size: 13px; }
