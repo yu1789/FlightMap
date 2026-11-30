@@ -915,6 +915,7 @@
     const fares = base.filter(airlineFilter);
     renderResults(p, buildPairs(p, fares));
     renderStatus(p);
+    writeUrl(p);
     document.querySelectorAll('.seg-btn[data-mode]').forEach((b) => b.classList.toggle('active', b.dataset.mode === state.mode));
   }
 
@@ -1063,6 +1064,64 @@
   });
   qEl.addEventListener('blur', () => setTimeout(() => { sug.hidden = true; }, 100));
 
+  // ================= 検索条件を URL に残す（ブックマーク・共有用） =================
+  // 例: ?o=HND,NRT&d=ICN&t=ow&m=month&dm=2027-02&s=1  （s=1 なら開いたときに検索する）
+  function writeUrl(p) {
+    const q = new URLSearchParams();
+    if (state.origin.size) q.set('o', [...state.origin].join(','));
+    if (state.anywhere) q.set('d', '*');
+    else if (state.dest.size) q.set('d', [...state.dest].join(','));
+    q.set('t', p.rt ? 'rt' : 'ow');
+    q.set('m', p.dmode);
+    if (p.dmode === 'date') {
+      q.set('dep', p.dep);
+      if (p.rt) q.set('ret', p.ret);
+      if (p.flex) q.set('flex', p.flex);
+    } else if (p.dmode === 'month') {
+      q.set('dm', p.depMonth);
+      if (p.rt && p.retMonth) q.set('rm', p.retMonth);
+    }
+    if (p.rt && $('stay').value) q.set('stay', $('stay').value);
+    if (p.adults !== 1) q.set('ad', p.adults);
+    if (p.cabin !== 'economy') q.set('cb', p.cabin);
+    if (p.direct) q.set('dir', '1');
+    if (p.maxh < 21) q.set('mh', p.maxh);
+    if (p.minPrice) q.set('pmin', p.minPrice);
+    if (p.maxPrice) q.set('pmax', p.maxPrice);
+    if (state.tab === 'deals') q.set('tab', 'deals');
+    if (state.searched && state.priceKey === queryKey(p)) q.set('s', '1');
+    const url = `${location.pathname}?${q}`;
+    if (url !== location.pathname + location.search) history.replaceState(null, '', url);
+  }
+  function readUrl() {
+    const q = new URLSearchParams(location.search);
+    if (![...q.keys()].length) return false;
+    const codes = (v) => (v || '').split(',').map((c) => c.trim().toUpperCase()).filter((c) => byCode.has(c));
+    const setVal = (id, v) => { if (v != null && v !== '') $(id).value = v; };
+    const setRadio = (name, v) => { const el = document.querySelector(`input[name=${name}][value="${v}"]`); if (el) el.checked = true; };
+    if (q.has('o')) state.origin = new Set(codes(q.get('o')));
+    if (q.get('d') === '*') { state.anywhere = true; state.dest = new Set(); } else if (q.has('d')) state.dest = new Set(codes(q.get('d')));
+    if (q.has('t')) setRadio('trip', q.get('t'));
+    if (q.has('m')) setRadio('dmode', q.get('m'));
+    setVal('dep', q.get('dep')); setVal('ret', q.get('ret')); setVal('flex', q.get('flex'));
+    setVal('depMonth', q.get('dm')); setVal('retMonth', q.get('rm')); setVal('stay', q.get('stay'));
+    setVal('adults', q.get('ad')); setVal('cabin', q.get('cb')); setVal('maxh', q.get('mh'));
+    setVal('minPrice', q.get('pmin')); setVal('maxPrice', q.get('pmax'));
+    if (q.get('dir') === '1') $('direct').checked = true;
+    if (q.get('tab') === 'deals') state.tab = 'deals';
+    return q.get('s') === '1';
+  }
+  $('shareBtn').addEventListener('click', async () => {
+    const url = location.href;
+    try {
+      if (navigator.share && matchMedia('(pointer: coarse)').matches) await navigator.share({ title: document.title, url });
+      else { await navigator.clipboard.writeText(url); $('shareBtn').textContent = '✓ URL をコピーしました'; }
+    } catch (e) {
+      $('shareBtn').textContent = '共有できませんでした';
+    }
+    setTimeout(() => { $('shareBtn').textContent = '🔗 共有'; }, 2000);
+  });
+
   // ================= 初期化 =================
   const dep0 = addDays(today(), 30);
   $('dep').value = dep0;
@@ -1072,7 +1131,9 @@
   $('depMonth').value = ym(dep0);
   $('depMonth').min = ym(today());
   $('retMonth').min = ym(today());
+  const autoSearch = readUrl();
   update();
+  if (autoSearch) searchPrices();
 
   if (location.protocol !== 'file:') {
     fetch('/api/status').then((r) => r.json()).then((s) => {
