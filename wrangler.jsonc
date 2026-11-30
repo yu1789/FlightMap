@@ -23,7 +23,8 @@
   "triggers": { "crons": ["* * * * *"] },
   "vars": {
     "COLLECT_PER_RUN": "4",    // 1 回（1 分）あたりの最大取得数。有料プランなら増やせる
-    "COLLECT_RESERVE": "300"   // API の残り回数（1 分あたり）がこれを切ったら収集を止め、利用者の検索に残す
+    "COLLECT_RESERVE": "300",  // API の残り回数（1 分あたり）がこれを切ったら収集を止め、利用者の検索に残す
+    "COLLECT_RT_PER_RUN": "1"  // そのうち往復の取得に回す数
   },
   "observability": { "enabled": true }
 }
