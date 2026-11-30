@@ -62,14 +62,14 @@ npx wrangler d1 migrations apply sorazu --remote
 
 ### このPCでの自動収集（tools/pc-collector.mjs）
 
-ふだんの自動収集はこのPCで動かします。収集予定表を PC のデータベース（`data/collector.sqlite`）に置き、料金 API から取った運賃だけをサイトの `/api/ingest` に送るので、予定表の更新が D1 の書き込み枠を使わず、そのぶん多く集められます。何をいくつ取るかはサイトと同じ `src/collect.js` で決めます。
+ふだんの自動収集はこのPCで動かします。収集予定表を PC の**メモリ上**のデータベースに置き、料金 API から取った運賃だけをサイトの `/api/ingest` に送るので、予定表の更新が D1 の書き込み枠を使わず、そのぶん多く集められます。何をいくつ取るかはサイトと同じ `src/collect.js` で決めます。**PC のディスクには何も書きません**。
 
 - `.env` に `TRAVELPAYOUTS_TOKEN` と `INGEST_TOKEN`（サイトとの合言葉。Worker の秘密情報にも同じ値を登録）が必要です
 - `npm run collector` で起動（1 分ごと、毎分 30 秒に実行）。`--once` で 1 回だけ
-- ログオン時に自動で起動するには `powershell -ExecutionPolicy Bypass -File tools\install-pc-collector.ps1`（外すときは `-Uninstall`）。ログは `data/collector.log`
-- 利用者の検索で優先度が変わった都市・路線は、毎回サイトから受け取ります（`/api/ingest/signals`）
-- **PC が止まると**、PC からの記録が 3 分途切れた時点でサイト側の Cron が代わりに集めます。PC が戻れば自動で PC に戻ります
-- 送れなかった運賃は PC にためておき、次の回に送り直します
+- ログオン時に自動で起動するには `powershell -ExecutionPolicy Bypass -File tools\install-pc-collector.ps1`（外すときは `-Uninstall`）。状態は `/api/health` で確認します
+- 起動のたびに、サイトから予定表と最新の実行記録（今日使った書き込み枠など）を受け取ります。その後は、利用者の検索で優先度が変わった都市・路線を毎回受け取ります（`/api/ingest/signals`）
+- 送れなかった運賃はメモリにためておき、次の回に送り直します
+- **PC が止まると**、PC からの記録が 3 分途切れた時点でサイト側の Cron が代わりに集めます。PC が戻れば自動で PC に戻ります。起動し直すと予定表はサイトに残っている時点に戻るので、一部を取り直しますが、変化の無い運賃は D1 に書かないので料金 API の回数を少し使うだけです
 
 ### 動作状況の確認
 
