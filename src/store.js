@@ -150,14 +150,60 @@ export async function enrich(db, q, fares) {
  * 出発地として検索された都市を記録する（自動収集で優先される）。
  * 予定表に無いコード（単独の空港コードなど）は、今月〜5 か月先の 6 件を追加する。
  */
-export async function noteSearch(db, origin, now = Date.now()) {
-  if (!db || !/^[A-Za-z]{3}$/.test(origin || '')) return;
-  origin = origin.toUpperCase();
+export async function noteSearch(db, q, now = Date.now()) {
+  const origin = (q.origin || '').toUpperCase();
+  if (!db || !/^[A-Z]{3}$/.test(origin)) return;
   const ins = db.prepare('INSERT OR IGNORE INTO queue (origin, m, priority) VALUES (?, ?, 0)');
-  await db.batch([
+  const stmts = [
     ...[0, 1, 2, 3, 4, 5].map((m) => ins.bind(origin, m)),
     db.prepare('UPDATE queue SET hits = hits + 1, searched_at = ? WHERE origin = ?').bind(now, origin),
-  ]);
+  ];
+  // 目的地を指定した検索は、その路線を最優先の収集対象にする
+  const dest = (q.destination || '').toUpperCase();
+  if (/^[A-Z]{3}$/.test(dest) && dest !== origin) {
+    const kind = q.one_way === 'false' ? 'rt' : 'ow';
+    const dep = q.departure_at || '';
+    const months = dep ? [ym(dep)] : [0, 1, 2].map((i) => monthAfter(i));
+    for (const m of months) {
+      if (m < monthAfter(0)) continue;
+      stmts.push(db.prepare(
+        `INSERT INTO route_queue (origin, destination, kind, month, hits, searched_at) VALUES (?, ?, ?, ?, 1, ?)
+         ON CONFLICT (origin, destination, kind, month) DO UPDATE SET hits = hits + 1, searched_at = excluded.searched_at`,
+      ).bind(origin, dest, kind, m, now));
+    }
+  }
+  await db.batch(stmts);
+}
+
+/** 検索された路線を取得する（自動収集の最優先分）。取得した数と、API の残り回数を返す */
+async function collectRoutes(env, fetchLive, token, limit, now) {
+  const db = env.DB;
+  const { results: jobs = [] } = await db.prepare(
+    'SELECT origin, destination, kind, month, empty FROM route_queue WHERE next_at <= ? ORDER BY hits DESC, next_at LIMIT ?',
+  ).bind(now, limit).all();
+  let done = 0, remaining = null;
+  for (const job of jobs) {
+    let res;
+    try {
+      res = await fetchLive({ origin: job.origin, destination: job.destination, departure_at: job.month,
+        one_way: job.kind === 'rt' ? 'false' : 'true' }, false, token);
+    } catch (e) {
+      await db.prepare('UPDATE route_queue SET next_at = ? WHERE origin = ? AND destination = ? AND kind = ? AND month = ?')
+        .bind(now + 10 * 60e3, job.origin, job.destination, job.kind, job.month).run();
+      return { done, remaining: 0 };
+    }
+    const found = res.fares.length > 0;
+    if (found) await saveFares(db, job.origin, job.kind, res.fares, now);
+    // データがあれば 6 時間後、無ければ 3 時間 → 6 時間 → … 最大 7 日後に再挑戦
+    const empty = found ? 0 : job.empty + 1;
+    const wait = found ? 6 * 3600e3 : Math.min(3 * 3600e3 * 2 ** (empty - 1), 7 * 24 * 3600e3);
+    await db.prepare('UPDATE route_queue SET next_at = ?, empty = ?, fetched_at = ? WHERE origin = ? AND destination = ? AND kind = ? AND month = ?')
+      .bind(now + wait, empty, now, job.origin, job.destination, job.kind, job.month).run();
+    done++;
+    remaining = res.remaining;
+    if (remaining != null && remaining < (+env.COLLECT_RESERVE || 300)) break;
+  }
+  return { done, remaining };
 }
 
 /**
@@ -168,9 +214,13 @@ export async function collect(env, fetchLive) {
   const db = env.DB;
   const token = (env.TRAVELPAYOUTS_TOKEN || '').trim();
   if (!db || !token) return { done: 0, reason: 'no db/token' };
-  const perRun = +env.COLLECT_PER_RUN || 4;
+  let perRun = +env.COLLECT_PER_RUN || 4;
   const reserve = +env.COLLECT_RESERVE || 300;
   const now = Date.now();
+  // 0. 目的地を指定して検索された路線（検索回数の多い順）を最優先
+  const routes = await collectRoutes(env, fetchLive, token, perRun, now);
+  perRun -= routes.done;
+  if (perRun <= 0 || (routes.remaining != null && routes.remaining < reserve)) return { routes: routes.done, done: 0 };
   // 1. 利用者が出発地として検索した都市（検索回数の多い順）を優先
   const { results: hot = [] } = await db.prepare(
     'SELECT origin, m, empty, searched_at FROM queue WHERE hits > 0 AND next_at <= ? ORDER BY hits DESC LIMIT ?',
@@ -213,6 +263,9 @@ export async function collect(env, fetchLive) {
   const d = new Date(now);
   if (d.getUTCHours() === 18 && d.getUTCMinutes() === 0) {
     await db.prepare('DELETE FROM fares WHERE month < ?').bind(monthAfter(-12, d)).run();
+    // 過ぎた月と、30 日間検索されていない路線は収集をやめる
+    await db.prepare('DELETE FROM route_queue WHERE month < ? OR searched_at < ?')
+      .bind(monthAfter(0, d), now - 30 * 24 * 3600e3).run();
   }
-  return { done };
+  return { routes: routes.done, done };
 }

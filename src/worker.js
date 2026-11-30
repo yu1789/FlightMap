@@ -205,7 +205,7 @@ export default {
       }
       // クエリを正規化してキャッシュキーにする
       // 出発地として検索された都市を記録（自動収集で優先する）。キャッシュに当たった検索も数える
-      if (env.DB) ctx.waitUntil(noteSearch(env.DB, q.origin).catch((e) => console.error('note failed', e)));
+      if (env.DB) ctx.waitUntil(noteSearch(env.DB, q).catch((e) => console.error('note failed', e)));
 
       const keyUrl = new URL('https://cache.sorazu/api/prices');
       Object.keys(q).sort().forEach((k) => keyUrl.searchParams.set(k, q[k]));
