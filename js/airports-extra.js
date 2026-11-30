@@ -7,10 +7,10 @@ AAA|Anaa|Anaa|仏領ポリネシア|-17.353|-145.510|OC||Anaa
 AAC|El Arish|El Arish|エジプト|31.055|33.828|EA||El Arish
 AAE|Annaba|Annaba|アルジェリア|36.827|7.813|AF||Annaba Rabah Bitat
 AAK|Buariki|Buariki|キリバス|0.185|173.637|OC||Aranuka
-AAL|Aalborg|Aalborg|デンマーク|57.095|9.850|EU||Aalborg
-AAN|Al Ain|Al Ain|UAE|24.262|55.609|ME||Al Ain
+AAL|オールボー|Aalborg|デンマーク|57.095|9.850|EU||Aalborg
+AAN|アルアイン|Al Ain|UAE|24.262|55.609|ME||Al Ain
 AAP|Samarinda|Samarinda|インドネシア|-0.374|117.250|SEA||Aji Pangeran Tumenggung Pranoto
-AAR|Aarhus|Aarhus|デンマーク|56.303|10.618|EU||Aarhus
+AAR|オーフス|Aarhus|デンマーク|56.303|10.618|EU||Aarhus
 AAT|Altay|Altay|中国|47.750|88.086|EA||Altay Xuedu
 AAX|Araxá|Araxá|ブラジル|-19.563|-46.960|LA||Romeu Zema
 AAY|Al Ghaydah|Al Ghaydah|イエメン|16.193|52.174|ME||Al Ghaydah
@@ -23,16 +23,16 @@ ABI|Abilene|Abilene|アメリカ|32.411|-99.682|NA||Abilene Regional
 ABK|Kebri Dahar|Kebri Dahar|エチオピア|6.733|44.241|AF||Kebri Dahar
 ABL|Ambler|Ambler|アメリカ|67.106|-157.855|NA||Ambler
 ABM|Bamaga|Bamaga|オーストラリア|-10.946|142.455|OC||Northern Peninsula
-ABQ|Albuquerque|Albuquerque|アメリカ|35.040|-106.609|NA||Albuquerque International Sunport
+ABQ|アルバカーキ|Albuquerque|アメリカ|35.040|-106.609|NA||Albuquerque International Sunport
 ABR|Aberdeen|Aberdeen|アメリカ|45.449|-98.422|NA||Aberdeen Regional
 ABS|Abu Simbel|Abu Simbel|エジプト|22.376|31.612|AF||Abu Simbel
 ABT|Al-Baha|Al-Baha|サウジアラビア|20.299|41.636|ME||King Saud Bin Abdulaziz (Al Baha)
 ABU|Atambua|Atambua|インドネシア|-9.075|124.903|SEA||AA Bere Tallo (Haliwen)
 ABX|East Albury|East Albury|オーストラリア|-36.067|146.959|OC||Albury
 ABY|Albany|Albany|アメリカ|31.533|-84.196|NA||Southwest Georgia Regional
-ABZ|Aberdeen|Aberdeen|イギリス|57.202|-2.198|EU||Aberdeen
-ACA|Acapulco|Acapulco|メキシコ|16.757|-99.753|LA||General Juan N. Álvarez
-ACE|San Bartolomé|San Bartolomé|スペイン|28.945|-13.605|AF||César Manrique-Lanzarote
+ABZ|アバディーン|Aberdeen|イギリス|57.202|-2.198|EU||Aberdeen
+ACA|アカプルコ|Acapulco|メキシコ|16.757|-99.753|LA||General Juan N. Álvarez
+ACE|ランサローテ島|San Bartolomé|スペイン|28.945|-13.605|AF||César Manrique-Lanzarote
 ACF|Aral|Aral|中国|40.435|81.262|EA||Aral Tarim
 ACH|St. Gallen|St. Gallen|スイス|47.485|9.561|EU||Sankt Gallen Altenrhein
 ACI|Saint Anne|Saint Anne|ガーンジー|49.706|-2.215|EU||Alderney
@@ -41,20 +41,20 @@ ACT|Waco|Waco|アメリカ|31.611|-97.230|NA||Waco Regional
 ACV|Arcata/Eureka|Arcata/Eureka|アメリカ|40.978|-124.109|NA||California Redwood Coast-Humboldt County
 ACX|Xingyi|Xingyi|中国|25.083|104.961|EA||Xingyi Wanfenglin
 ACY|Atlantic City|Atlantic City|アメリカ|39.456|-74.578|NA||Atlantic City
-ADE|Aden|Aden|イエメン|12.830|45.030|ME||Aden
+ADE|アデン|Aden|イエメン|12.830|45.030|ME||Aden
 ADF|Adıyaman|Adıyaman|トルコ|37.731|38.469|ME||Adıyaman
-ADJ|Amman|Amman|ヨルダン|31.973|35.992|ME||Marka International (Amman Civil)
+ADJ|アンマン|Amman|ヨルダン|31.973|35.992|ME||マルカ
 ADK|Adak|Adak|アメリカ|51.884|-176.643|NA||Adak
 ADQ|Kodiak|Kodiak|アメリカ|57.750|-152.494|NA||Kodiak
 ADU|Ardabil|Ardabil|イラン|38.326|48.424|ME||Ardabil
-ADZ|San Andrés|San Andrés|コロンビア|12.584|-81.711|LA||Gustavo Rojas Pinilla
+ADZ|サン・アンドレス島|San Andrés|コロンビア|12.584|-81.711|LA||Gustavo Rojas Pinilla
 AEB|Baise (Tianyang)|Baise (Tianyang)|中国|23.721|106.960|EA||Baise (Bose) Bama
-AER|Sochi|Sochi|ロシア|43.450|39.957|EU||Sochi
+AER|ソチ|Sochi|ロシア|43.450|39.957|EU||Sochi
 AES|Ålesund|Ålesund|ノルウェー|62.560|6.111|EU||Ålesund
 AET|Allakaket|Allakaket|アメリカ|66.552|-152.622|NA||Allakaket
 AEU|Abu Musa|Abu Musa|イラン|25.876|55.033|ME||Abu Musa Island
 AEX|Alexandria|Alexandria|アメリカ|31.326|-92.547|NA||Alexandria
-AEY|Akureyri|Akureyri|アイスランド|65.657|-18.072|EU||Akureyri
+AEY|アークレイリ|Akureyri|アイスランド|65.657|-18.072|EU||Akureyri
 AFA|San Rafael|San Rafael|アルゼンチン|-34.588|-68.404|LA||Suboficial Ay Santiago Germano
 AFL|Alta Floresta|Alta Floresta|ブラジル|-9.866|-56.106|LA||Piloto Osvaldo Marques Dias
 AFZ|Sabzevar|Sabzevar|イラン|36.168|57.595|ME||Sabzevar National
@@ -65,10 +65,10 @@ AGJ|粟国島|Aguni|日本|26.593|127.240|EA||
 AGR|Agra|Agra|インド|27.158|77.961|SA||Agra Airport / Agra Air Force Station
 AGS|Augusta|Augusta|アメリカ|33.370|-81.965|NA||Augusta Regional At Bush Field
 AGT|Ciudad del Este|Ciudad del Este|パラグアイ|-25.456|-54.844|LA||Guaraní
-AGU|Aguascalientes|Aguascalientes|メキシコ|21.700|-102.318|LA||Aguascalientes
+AGU|アグアスカリエンテス|Aguascalientes|メキシコ|21.700|-102.318|LA||Aguascalientes
 AGX|Agatti|Agatti|インド|10.824|72.176|SA||Agatti
 AHA|Ambikapur|Ambikapur|インド|22.988|83.196|SA||Maa Mahamaya
-AHB|Abha|Abha|サウジアラビア|18.240|42.657|ME||Abha
+AHB|アブハー|Abha|サウジアラビア|18.240|42.657|ME||Abha
 AHE|Ahe Atoll|Ahe Atoll|仏領ポリネシア|-14.428|-146.257|OC||Ahe
 AHO|Alghero|Alghero|イタリア|40.632|8.291|EU||Alghero-Fertilia
 AHU|Al Hoceima|Al Hoceima|モロッコ|35.177|-3.840|AF||Cherif Al Idrissi
@@ -97,20 +97,20 @@ AKU|Aksu (Onsu)|Aksu (Onsu)|中国|41.263|80.292|EA||Aksu Hongqipo
 AKV|Akulivik|Akulivik|カナダ|60.819|-78.149|NA||Akulivik
 AKX|Aktobe|Aktobe|カザフスタン|50.248|57.204|SA||Aktobe
 AKY|Sittwe|Sittwe|ミャンマー (ビルマ)|20.133|92.871|SEA||Sittwe
-ALA|Almaty|Almaty|カザフスタン|43.354|77.043|SA||Almaty
-ALB|Albany|Albany|アメリカ|42.748|-73.802|NA||Albany
-ALC|Alicante|Alicante|スペイン|38.282|-0.558|EU||Alicante-Elche Miguel Hernández
+ALA|アルマトイ|Almaty|カザフスタン|43.354|77.043|SA||Almaty
+ALB|オールバニ|Albany|アメリカ|42.748|-73.802|NA||Albany
+ALC|アリカンテ|Alicante|スペイン|38.282|-0.558|EU||Alicante-Elche Miguel Hernández
 ALF|Alta|Alta|ノルウェー|69.976|23.372|EU||Alta
 ALH|Albany|Albany|オーストラリア|-34.943|117.809|OC||Albany
 ALO|Waterloo|Waterloo|アメリカ|42.557|-92.400|NA||Waterloo Regional
-ALP|Aleppo|Aleppo|シリア|36.181|37.227|ME||Aleppo
+ALP|アレッポ|Aleppo|シリア|36.181|37.227|ME||Aleppo
 ALS|Alamosa|Alamosa|アメリカ|37.435|-105.867|NA||San Luis Valley Regional Airport/Bergman Field
 ALW|Walla Walla|Walla Walla|アメリカ|46.095|-118.288|NA||Walla Walla Regional
 AMA|Amarillo|Amarillo|アメリカ|35.218|-101.706|NA||Rick Husband Amarillo
 AMH|Arba Minch|Arba Minch|エチオピア|6.039|37.590|AF||Arba Minch
-AMQ|Ambon|Ambon|インドネシア|-3.710|128.089|SEA||Pattimura
+AMQ|アンボン|Ambon|インドネシア|-3.710|128.089|SEA||Pattimura
 AMV|Amderma|Amderma|ロシア|69.764|61.557|EA||Amderma
-ANF|Antofagasta|Antofagasta|チリ|-23.445|-70.445|LA||Andrés Sabella Gálvez
+ANF|アントファガスタ|Antofagasta|チリ|-23.445|-70.445|LA||Andrés Sabella Gálvez
 ANI|Aniak|Aniak|アメリカ|61.582|-159.543|NA||Aniak
 ANR|Antwerp|Antwerp|ベルギー|51.191|4.463|EU||Antwerp International Airport (Deurne)
 ANS|Andahuaylas|Andahuaylas|ペルー|-13.706|-73.350|LA||Andahuaylas
@@ -130,8 +130,8 @@ APO|Carepa|Carepa|コロンビア|7.812|-76.716|LA||Antonio Roldán Betancur
 AQA|Araraquara|Araraquara|ブラジル|-21.812|-48.133|LA||Araraquara
 AQG|Anqing|Anqing|中国|30.582|117.050|EA||Anqing Tianzhushan Airport / Anqing North Air Base
 AQI|Qaisumah|Qaisumah|サウジアラビア|28.336|46.127|ME||Qaisumah–Hafar Al-Batin
-AQJ|Aqaba|Aqaba|ヨルダン|29.612|35.018|ME||King Hussein
-AQP|Arequipa|Arequipa|ペルー|-16.341|-71.569|LA||Rodríguez Ballón
+AQJ|アカバ|Aqaba|ヨルダン|29.612|35.018|ME||King Hussein
+AQP|アレキパ|Arequipa|ペルー|-16.341|-71.569|LA||Rodríguez Ballón
 ARC|Arctic Village|Arctic Village|アメリカ|68.115|-145.579|NA||Arctic Village
 ARD|Kabola|Kabola|インドネシア|-8.132|124.597|SEA||Alor Island - Mali
 ARH|Archangelsk|Archangelsk|ロシア|64.600|40.717|EU||Talagi
@@ -141,7 +141,7 @@ ARM|Armidale|Armidale|オーストラリア|-30.528|151.617|OC||Armidale
 ART|Watertown|Watertown|アメリカ|43.992|-76.022|NA||Watertown
 ARU|Araçatuba|Araçatuba|ブラジル|-21.141|-50.425|LA||Araçatuba
 ARW|Arad|Arad|ルーマニア|46.176|21.264|EU||Arad
-ASB|Ashgabat|Ashgabat|トルクメニスタン|37.987|58.361|SA||Ashgabat
+ASB|アシガバート|Ashgabat|トルクメニスタン|37.987|58.361|SA||Ashgabat
 ASD|Andros Town|Andros Town|バハマ|24.698|-77.796|LA||Andros Town
 ASE|Aspen|Aspen|アメリカ|39.223|-106.869|NA||Aspen-Pitkin County Airport (Sardy Field)
 ASF|Astrakhan|Astrakhan|ロシア|46.283|48.011|EU||Astrakhan Narimanovo Boris M. Kustodiev
@@ -149,13 +149,13 @@ ASI|Cat Hill|Cat Hill|セントヘレナ|-7.970|-14.393|AF||RAF Ascension Island
 ASM|Asmara|Asmara|エリトリア|15.292|38.911|AF||Asmara
 ASO|Asosa|Asosa|エチオピア|10.019|34.586|AF||Asosa
 ASP|Alice Springs|Alice Springs|オーストラリア|-23.807|133.903|OC||Alice Springs
-ASR|Kayseri|Kayseri|トルコ|38.770|35.495|ME||Kayseri Erkilet
+ASR|カイセリ|Kayseri|トルコ|38.770|35.495|ME||Kayseri Erkilet
 ASV|Ol Tukai|Ol Tukai|ケニア|-2.645|37.253|AF||Amboseli
-ASW|Aswan|Aswan|エジプト|23.961|32.820|AF||Aswan
+ASW|アスワン|Aswan|エジプト|23.961|32.820|AF||Aswan
 ATC|Arthur's Town|Arthur's Town|バハマ|24.629|-75.674|LA||Arthur's Town
 ATK|Atqasuk|Atqasuk|アメリカ|70.467|-157.436|NA||Atqasuk Edward Burnell Sr Memorial
 ATM|Altamira|Altamira|ブラジル|-3.253|-52.254|LA||Altamira Interstate
-ATQ|Amritsar|Amritsar|インド|31.710|74.797|SA||Sri Guru Ram Das Ji
+ATQ|アムリトサル|Amritsar|インド|31.710|74.797|SA||Sri Guru Ram Das Ji
 ATT|Atmautluak|Atmautluak|アメリカ|60.867|-162.273|NA||Atmautluak
 ATW|Appleton|Appleton|アメリカ|44.259|-88.519|NA||Appleton
 ATY|Watertown|Watertown|アメリカ|44.914|-97.155|NA||Watertown Regional
@@ -174,7 +174,7 @@ AVL|Asheville|Asheville|アメリカ|35.435|-82.542|NA||Asheville Regional
 AVN|Avignon|Avignon|フランス|43.907|4.902|EU||Avignon Caumont
 AVP|Wilkes-Barre/Scranton|Wilkes-Barre/Scranton|アメリカ|41.337|-75.724|NA||Wilkes-Barre/Scranton
 AVR|Amravati|Amravati|インド|20.815|77.718|SA||Amravati
-AVV|Geelong/Melbourne|Geelong/Melbourne|オーストラリア|-38.040|144.467|OC||Melbourne Avalon
+AVV|メルボルン|Geelong/Melbourne|オーストラリア|-38.040|144.467|OC||アバロン
 AWA|Hawassa|Hawassa|エチオピア|7.101|38.396|AF||Hawassa
 AWK|Wake Island|Wake Island|合衆国領有小離島|19.282|166.637|OC||Wake Island Airfield
 AWZ|Ahvaz|Ahvaz|イラン|31.336|48.764|ME||Qasem Soleimani
@@ -195,17 +195,17 @@ AZO|Kalamazoo|Kalamazoo|アメリカ|42.232|-85.550|NA||Kalamazoo/Battle Creek
 AZR|Adrar|Adrar|アルジェリア|27.838|-0.186|AF||Touat-Cheikh Sidi Mohamed Belkebir
 AZS|Samana|Samana|ドミニカ共和国|19.269|-69.737|LA||Samaná El Catey
 BAL|Batman|Batman|トルコ|37.929|41.117|ME||Batman
-BAQ|Barranquilla|Barranquilla|コロンビア|10.890|-74.781|LA||Ernesto Cortissoz
+BAQ|バランキージャ|Barranquilla|コロンビア|10.890|-74.781|LA||Ernesto Cortissoz
 BAR|Qionghai (Basuo)|Qionghai (Basuo)|中国|19.141|110.453|EA||Qionghai Bo'ao
 BAS|Ballalae|Ballalae|ソロモン諸島|-6.991|155.887|OC||Ballalae
-BAV|Baotou|Baotou|中国|40.560|109.997|EA||Baotou Donghe
+BAV|包頭|Baotou|中国|40.560|109.997|EA||Baotou Donghe
 BAX|Barnaul|Barnaul|ロシア|53.361|83.540|EA||Barnaul Gherman Titov
 BAY|Tăuții-Măgherăuș|Tăuții-Măgherăuș|ルーマニア|47.658|23.464|EU||Maramureș
 BAZ|Barcelos|Barcelos|ブラジル|-0.981|-62.919|LA||Barcelos
 BBA|Balmaceda|Balmaceda|チリ|-45.916|-71.689|LA||Balmaceda
 BBG|Butaritari|Butaritari|キリバス|3.086|172.811|OC||Butaritari
-BBI|Bhubaneswar|Bhubaneswar|インド|20.251|85.815|SA||Biju Patnaik
-BBK|Kasane|Kasane|ボツワナ|-17.832|25.166|AF||Kasane
+BBI|ブバネーシュワル|Bhubaneswar|インド|20.251|85.815|SA||Biju Patnaik
+BBK|カサネ|Kasane|ボツワナ|-17.832|25.166|AF||Kasane
 BBM|Battambang|Battambang|カンボジア|13.096|103.224|SEA||Battambang
 BBN|Bario|Bario|マレーシア|3.735|115.479|SEA||Bario
 BBO|Berbera|Berbera|ソマリア|10.385|44.937|AF||Berbera
@@ -213,7 +213,7 @@ BBQ|Codrington|Codrington|アンティグア・バーブーダ|17.621|-61.798|LA
 BBR|Basse-Terre|Basse-Terre|グアドループ|16.014|-61.743|LA||Basse-Terre Baillif
 BBU|Bucharest|Bucharest|ルーマニア|44.503|26.103|EU||Bucharest Băneasa Aurel Vlaicu
 BCA|Baracoa|Baracoa|キューバ|20.365|-74.506|LA||Gustavo Rizo
-BCD|Bacolod City|Bacolod City|フィリピン|10.776|123.019|SEA||Bacolod-Silay
+BCD|バコロド|Bacolod City|フィリピン|10.776|123.019|SEA||Bacolod-Silay
 BCH|Baucau|Baucau|東ティモール|-8.486|126.400|SEA||Baucau
 BCI|Barcaldine|Barcaldine|オーストラリア|-23.566|145.302|OC||Barcaldine
 BCM|Bacău|Bacău|ルーマニア|46.522|26.910|EU||Bacău George Enescu International
@@ -223,12 +223,12 @@ BDA|Hamilton|Hamilton|バミューダ|32.364|-64.678|NA||L.F. Wade
 BDB|Bundaberg|Bundaberg|オーストラリア|-24.905|152.323|OC||Bundaberg
 BDD|Badu Island|Badu Island|オーストラリア|-10.150|142.174|OC||Badu Island
 BDH|Bandar Lengeh|Bandar Lengeh|イラン|26.532|54.825|ME||Bandar Lengeh
-BDJ|Banjarbaru|Banjarbaru|インドネシア|-3.440|114.761|SEA||Syamsudin Noor
-BDL|Hartford|Hartford|アメリカ|41.939|-72.688|NA||Bradley
+BDJ|バンジャルマシン|Banjarbaru|インドネシア|-3.440|114.761|SEA||Syamsudin Noor
+BDL|ハートフォード|Hartford|アメリカ|41.939|-72.688|NA||Bradley
 BDO|Bandung|Bandung|インドネシア|-6.901|107.576|SEA||Husein Sastranegara
 BDP|Bhadrapur|Bhadrapur|ネパール|26.571|88.080|SA||Bhadrapur
-BDQ|Vadodara|Vadodara|インド|22.336|73.226|SA||Vadodara
-BDS|Brindisi|Brindisi|イタリア|40.658|17.947|EU||Brindisi
+BDQ|ヴァドーダラー|Vadodara|インド|22.336|73.226|SA||Vadodara
+BDS|ブリンディジ|Brindisi|イタリア|40.658|17.947|EU||Brindisi
 BDT|Gbadolite|Gbadolite|コンゴ民主共和国(キンシャサ)|4.253|20.975|AF||Gbadolite
 BDU|Målselv|Målselv|ノルウェー|69.056|18.540|EU||Bardufoss
 BEB|Balivanich, Eilean Siar|Balivanich, Eilean Siar|イギリス|57.481|-7.363|EU||Benbecula
@@ -236,7 +236,7 @@ BED|Bedford|Bedford|アメリカ|42.470|-71.289|NA||Laurence G Hanscom Field
 BEF|Bluefields|Bluefields|ニカラグア|11.991|-83.774|LA||Bluefields
 BEJ|Tanjung Redeb - Borneo Island|Tanjung Redeb - Borneo Island|インドネシア|2.148|117.431|SEA||Kalimarau
 BEK|Bareilly|Bareilly|インド|28.422|79.451|SA||Bareilly Air Force Station
-BEL|Belém|Belém|ブラジル|-1.379|-48.476|LA||Val de Cans/Júlio Cezar Ribeiro
+BEL|ベレン|Belém|ブラジル|-1.379|-48.476|LA||Val de Cans/Júlio Cezar Ribeiro
 BEM|Oulad Yaich|Oulad Yaich|モロッコ|32.402|-6.316|AF||Beni Mellal
 BEN|Benina|Benina|リビア|32.097|20.270|AF||Benina
 BES|Brest|Brest|フランス|48.448|-4.419|EU||Brest Bretagne
@@ -250,7 +250,7 @@ BFJ|Bijie|Bijie|中国|27.267|105.472|EA||Bijie Feixiong
 BFL|Bakersfield|Bakersfield|アメリカ|35.434|-119.057|NA||Meadows Field
 BFN|Bloemfontein|Bloemfontein|南アフリカ|-29.093|26.302|AF||Bram Fischer
 BFQ|Puerto Piña|Puerto Piña|パナマ|7.587|-78.180|LA||Bahia Piña
-BFS|Belfast|Belfast|イギリス|54.658|-6.216|EU||Belfast
+BFS|ベルファスト|Belfast|イギリス|54.658|-6.216|EU||Belfast
 BFV|Buriram|Buriram|タイ|15.229|103.253|SEA||Buri Ram
 BFY|Bengbu|Bengbu|中国|33.166|117.058|EA||Bengbu Tenghu
 BGA|Bucaramanga|Bucaramanga|コロンビア|7.127|-73.185|LA||Palonegro
@@ -260,23 +260,23 @@ BGG|Bingöl|Bingöl|トルコ|38.860|40.594|ME||Bingöl
 BGK|Big Creek|Big Creek|ベリーズ|16.519|-88.408|LA||Big Creek
 BGM|Binghamton|Binghamton|アメリカ|42.209|-75.980|NA||Greater Binghamton/Edwin A Link field
 BGR|Bangor|Bangor|アメリカ|44.806|-68.827|NA||Bangor
-BGW|Baghdad|Baghdad|イラク|33.263|44.235|ME||Baghdad International Airport / New Al Muthana Air Base
+BGW|バグダッド|Baghdad|イラク|33.263|44.235|ME||Baghdad International Airport / New Al Muthana Air Base
 BHB|Bar Harbor|Bar Harbor|アメリカ|44.450|-68.362|NA||Hancock County-Bar Harbor
 BHD|Belfast|Belfast|イギリス|54.618|-5.872|EU||George Best Belfast City
 BHE|Blenheim|Blenheim|ニュージーランド|-41.518|173.870|OC||Woodbourne
 BHH|Bisha|Bisha|サウジアラビア|19.984|42.621|ME||Bisha
 BHI|Bahía Blanca|Bahía Blanca|アルゼンチン|-38.725|-62.169|LA||Comandante Espora
 BHJ|Bhuj|Bhuj|インド|23.288|69.670|SA||Bhuj
-BHK|Bukhara|Bukhara|ウズベキスタン|39.775|64.482|SA||Bukhara
-BHM|Birmingham|Birmingham|アメリカ|33.563|-86.751|NA||Birmingham-Shuttlesworth
-BHO|Bhopal|Bhopal|インド|23.288|77.337|SA||Raja Bhoj
+BHK|ブハラ|Bukhara|ウズベキスタン|39.775|64.482|SA||Bukhara
+BHM|バーミングハム(米国)|Birmingham|アメリカ|33.563|-86.751|NA||Birmingham-Shuttlesworth
+BHO|ボーパール|Bhopal|インド|23.288|77.337|SA||Raja Bhoj
 BHQ|Broken Hill|Broken Hill|オーストラリア|-32.001|141.472|OC||Broken Hill
 BHR|Bharatpur|Bharatpur|ネパール|27.678|84.429|SA||Bharatpur
 BHS|Bathurst|Bathurst|オーストラリア|-33.407|149.651|OC||Bathurst
 BHU|Bhavnagar|Bhavnagar|インド|21.752|72.185|SA||Bhavnagar
 BHV|Bahawalpur|Bahawalpur|パキスタン|29.348|71.718|SA||Bahawalpur
 BHY|Beihai|Beihai|中国|21.539|109.294|EA||Beihai Fucheng
-BIA|Bastia|Bastia|フランス|42.553|9.484|EU||Bastia-Poretta
+BIA|バスティア|Bastia|フランス|42.553|9.484|EU||Bastia-Poretta
 BID|Block Island|Block Island|アメリカ|41.168|-71.579|NA||Block Island State
 BIH|Bishop|Bishop|アメリカ|37.373|-118.364|NA||Eastern Sierra Regional
 BIK|Biak|Biak|インドネシア|-1.190|136.108|SEA||Frans Kaisiepo
@@ -288,17 +288,17 @@ BIS|Bismarck|Bismarck|アメリカ|46.773|-100.747|NA||Bismarck Municipal
 BJA|Béjaïa|Béjaïa|アルジェリア|36.713|5.070|AF||Soummam–Abane Ramdane
 BJB|Bojnord|Bojnord|イラン|37.493|57.308|ME||Bojnord
 BJF|Båtsfjord|Båtsfjord|ノルウェー|70.600|29.693|EU||Båtsfjord
-BJL|Banjul (Yundum)|Banjul (Yundum)|ガンビア|13.338|-16.652|AF||Banjul
+BJL|バンジュール|Banjul (Yundum)|ガンビア|13.338|-16.652|AF||Banjul
 BJM|Bujumbura|Bujumbura|ブルンジ|-3.324|29.319|AF||Bujumbura Melchior Ndadaye
 BJR|Bahir Dar|Bahir Dar|エチオピア|11.608|37.322|AF||Bahir Dar
-BJV|Bodrum|Bodrum|トルコ|37.249|27.664|ME||Milas Bodrum
-BJX|Silao|Silao|メキシコ|20.993|-101.480|LA||Guanajuato
+BJV|ボドルム|Bodrum|トルコ|37.249|27.664|ME||Milas Bodrum
+BJX|レオン|Silao|メキシコ|20.993|-101.480|LA||バヒオ
 BJZ|Badajoz|Badajoz|スペイン|38.891|-6.821|EU||Badajoz
 BKC|Buckland|Buckland|アメリカ|65.982|-161.149|NA||Buckland
 BKG|Branson|Branson|アメリカ|36.532|-93.201|NA||Branson
 BKM|Bakalalan|Bakalalan|マレーシア|3.974|115.618|SEA||Bakalalan
 BKN|Balkanabat|Balkanabat|トルクメニスタン|39.681|54.206|SA||Balkanabat
-BKO|Bamako|Bamako|マリ|12.534|-7.950|AF||Modibo Keita
+BKO|バマコ|Bamako|マリ|12.534|-7.950|AF||Modibo Keita
 BKQ|Blackall|Blackall|オーストラリア|-24.432|145.430|OC||Blackall
 BKS|Bengkulu|Bengkulu|インドネシア|-3.864|102.339|SEA||Fatmawati Soekarno
 BKW|Beaver|Beaver|アメリカ|37.787|-81.124|NA||Raleigh County Memorial
@@ -309,12 +309,12 @@ BLD|Boulder City|Boulder City|アメリカ|35.947|-114.859|NA||Boulder City Muni
 BLE|Borlange|Borlange|スウェーデン|60.422|15.515|EU||Dala
 BLI|Bellingham|Bellingham|アメリカ|48.793|-122.538|NA||Bellingham
 BLJ|Batna|Batna|アルジェリア|35.752|6.309|AF||Batna Mostefa Ben Boulaid
-BLL|Billund|Billund|デンマーク|55.740|9.157|EU||Billund
+BLL|ビルン|Billund|デンマーク|55.740|9.157|EU||Billund
 BLV|Belleville|Belleville|アメリカ|38.545|-89.835|NA||Scott AFB/Midamerica
 BLW|Beledweyne|Beledweyne|ソマリア|4.767|45.239|AF||Beledweyne
 BLZ|Blantyre|Blantyre|マラウイ|-15.677|34.972|AF||Chileka
 BMA|Stockholm|Stockholm|スウェーデン|59.354|17.942|EU||Stockholm-Bromma
-BME|Broome|Broome|オーストラリア|-17.949|122.228|OC||Broome
+BME|ブルーム|Broome|オーストラリア|-17.949|122.228|OC||Broome
 BMI|Bloomington/Normal|Bloomington/Normal|アメリカ|40.477|-88.916|NA||Central Illinois Regional Airport at Bloomington-Normal
 BMK|Borkum|Borkum|ドイツ|53.596|6.709|EU||Borkum
 BMO|Banmaw|Banmaw|ミャンマー (ビルマ)|24.270|97.248|SEA||Banmaw
@@ -333,16 +333,16 @@ BNX|Mahovljani|Mahovljani|ボスニア・ヘルツェゴビナ|44.941|17.298|EU|
 BNY|Anua|Anua|ソロモン諸島|-11.302|159.798|OC||Bellona/Anua
 BOC|Isla Colón|Isla Colón|パナマ|9.341|-82.251|LA||Bocas del Toro "Isla Colón"
 BOH|Bournemouth|Bournemouth|イギリス|50.780|-1.840|EU||Bournemouth
-BOI|Boise|Boise|アメリカ|43.564|-116.223|NA||Boise Air Terminal/Gowen Field
-BOJ|Burgas|Burgas|ブルガリア|42.570|27.515|EU||Burgas
+BOI|ボイシ|Boise|アメリカ|43.564|-116.223|NA||Boise Air Terminal/Gowen Field
+BOJ|ブルガス|Burgas|ブルガリア|42.570|27.515|EU||Burgas
 BON|Kralendijk|Kralendijk|オランダ領カリブ|12.131|-68.269|LA||Flamingo
-BOO|Bodø|Bodø|ノルウェー|67.269|14.365|EU||Bodø
+BOO|ボードー|Bodø|ノルウェー|67.269|14.365|EU||Bodø
 BOR|Ton Phueng|Ton Phueng|ラオス|20.324|100.165|SEA||Bokeo
 BOT|Bosset|Bosset|パプアニューギニア|-7.237|141.106|OC||Bosset
 BOY|Bobo Dioulasso|Bobo Dioulasso|ブルキナファソ|11.160|-4.331|AF||Bobo Dioulasso
 BPE|Qinhuangdao (Changli)|Qinhuangdao (Changli)|中国|39.666|119.061|EA||Qinhuangdao Beidaihe
 BPL|Bole|Bole|中国|44.895|82.300|EA||Bole Alashankou
-BPN|Balikpapan|Balikpapan|インドネシア|-1.268|116.895|SEA||Sultan Aji Muhammad Sulaiman Sepinggan
+BPN|バリクパパン|Balikpapan|インドネシア|-1.268|116.895|SEA||Sultan Aji Muhammad Sulaiman Sepinggan
 BPS|Porto Seguro|Porto Seguro|ブラジル|-16.438|-39.081|LA||Porto Seguro
 BPT|Beaumont/Port Arthur|Beaumont/Port Arthur|アメリカ|29.951|-94.021|NA||Jack Brooks Regional
 BPX|Bangda|Bangda|中国|30.554|97.108|EA||Qamdo Bangda
@@ -357,10 +357,10 @@ BQS|Blagoveschensk|Blagoveschensk|ロシア|50.427|127.416|EA||Ignatyevo
 BQT|Brest|Brest|ベラルーシ|52.108|23.897|EU||Brest
 BQU|Bequia|Bequia|セントビンセント及びグレナディーン諸島|12.988|-61.262|LA||J F Mitchell
 BRA|Barreiras|Barreiras|ブラジル|-12.079|-45.009|LA||Dom Ricardo Weberberger
-BRC|San Carlos de Bariloche|San Carlos de Bariloche|アルゼンチン|-41.151|-71.158|LA||Teniente Luis Candelaria
+BRC|バリローチェ|San Carlos de Bariloche|アルゼンチン|-41.151|-71.158|LA||Teniente Luis Candelaria
 BRD|Brainerd|Brainerd|アメリカ|46.403|-94.130|NA||Brainerd Lakes Regional
-BRE|Bremen|Bremen|ドイツ|53.047|8.789|EU||Bremen
-BRI|Bari|Bari|イタリア|41.139|16.761|EU||Bari Karol Wojtyła
+BRE|ブレーメン|Bremen|ドイツ|53.047|8.789|EU||Bremen
+BRI|バーリ|Bari|イタリア|41.139|16.761|EU||Bari Karol Wojtyła
 BRK|Bourke Airport|Bourke Airport|オーストラリア|-30.039|145.952|OC||Bourke
 BRL|Burlington|Burlington|アメリカ|40.783|-91.126|NA||Southeast Iowa Regional
 BRM|Barquisimeto|Barquisimeto|ベネズエラ|10.043|-69.359|LA||Jacinto Lara
@@ -377,34 +377,34 @@ BSG|Bata|Bata|赤道ギニア|1.905|9.806|AF||Bata
 BSI|Balesin|Balesin|フィリピン|14.419|122.039|SEA||Balesin Island
 BSK|Biskra|Biskra|アルジェリア|34.793|5.739|AF||Biskra - Mohamed Khider
 BSO|Basco|Basco|フィリピン|20.451|121.980|SEA||Basco
-BSR|Basra|Basra|イラク|30.549|47.662|ME||Basra
+BSR|バスラ|Basra|イラク|30.549|47.662|ME||Basra
 BSX|Pathein|Pathein|ミャンマー (ビルマ)|16.815|94.780|SEA||Pathein
-BSZ|Bishkek|Bishkek|キルギス|43.061|74.478|SA||Manas
+BSZ|ビシュケク|Bishkek|キルギス|43.061|74.478|SA||Manas
 BTC|Batticaloa|Batticaloa|スリランカ|7.705|81.677|SA||Batticaloa
-BTH|Batam|Batam|インドネシア|1.121|104.119|SEA||Hang Nadim
+BTH|バタム島|Batam|インドネシア|1.121|104.119|SEA||Hang Nadim
 BTI|Barter Island|Barter Island|アメリカ|70.134|-143.582|NA||Barter Island Long Range Radar Station
-BTJ|Banda Aceh|Banda Aceh|インドネシア|5.525|95.420|SEA||Sultan Iskandar Muda
+BTJ|バンダアチェ|Banda Aceh|インドネシア|5.525|95.420|SEA||Sultan Iskandar Muda
 BTK|Bratsk|Bratsk|ロシア|56.370|101.702|EA||Bratsk
 BTM|Butte|Butte|アメリカ|45.955|-112.497|NA||Bert Mooney
 BTR|Baton Rouge|Baton Rouge|アメリカ|30.533|-91.150|NA||Baton Rouge Metropolitan
-BTS|Bratislava|Bratislava|スロバキア|48.170|17.213|EU||M. R. Štefánik
+BTS|ブラチスラバ|Bratislava|スロバキア|48.170|17.213|EU||M. R. Štefánik
 BTT|Bettles|Bettles|アメリカ|66.914|-151.529|NA||Bettles
 BTU|Bintulu|Bintulu|マレーシア|3.124|113.020|SEA||Bintulu
 BTV|Burlington|Burlington|アメリカ|44.472|-73.153|NA||Patrick Leahy Burlington
 BTW|Batu Licin|Batu Licin|インドネシア|-3.412|115.995|SEA||Bersujud
 BUA|Buka Island|Buka Island|パプアニューギニア|-5.422|154.673|OC||Buka
 BUC|Burketown Airport|Burketown Airport|オーストラリア|-17.749|139.534|OC||Burketown
-BUF|Buffalo|Buffalo|アメリカ|42.940|-78.732|NA||Buffalo Niagara
+BUF|バッファロー|Buffalo|アメリカ|42.940|-78.732|NA||Buffalo Niagara
 BUI|Bokondini|Bokondini|インドネシア|-3.685|138.677|SEA||Bokondini
 BUN|Buenaventura|Buenaventura|コロンビア|3.820|-76.990|LA||Gerardo Tobar López
 BUQ|Bulawayo|Bulawayo|ジンバブエ|-20.016|28.623|AF||Joshua Mqabuko Nkomo
-BUR|Burbank|Burbank|アメリカ|34.203|-118.358|NA||Hollywood Burbank/Bob Hope
-BUS|Batumi|Batumi|ジョージア|41.609|41.600|ME||Alexander Kartveli Batumi
+BUR|ロサンゼルス|Burbank|アメリカ|34.203|-118.358|NA||バーバンク
+BUS|バトゥミ|Batumi|ジョージア|41.609|41.600|ME||Alexander Kartveli Batumi
 BUT|Jakar|Jakar|ブータン|27.562|90.747|SA||Bathpalathang
 BUU|Muara Bungo|Muara Bungo|インドネシア|-1.542|102.182|SEA||Muara Bungo
 BUX|Bunia|Bunia|コンゴ民主共和国(キンシャサ)|1.566|30.221|AF||Bunia
 BUZ|Bushehr|Bushehr|イラン|28.945|50.835|ME||Bushehr
-BVA|Beauvais|Beauvais|フランス|49.454|2.113|EU||Beauvais-Tillé
+BVA|パリ|Beauvais|フランス|49.454|2.113|EU||ボーヴェ
 BVB|Boa Vista|Boa Vista|ブラジル|2.846|-60.691|LA||Atlas Brasil Cantanhede
 BVC|Rabil|Rabil|カーボベルデ|16.136|-22.889|AF||Aristides Pereira
 BVE|Brive|Brive|フランス|45.040|1.486|EU||Brive Souillac
@@ -430,7 +430,7 @@ BYN|Bayankhongor|Bayankhongor|モンゴル|46.163|100.704|EA||Bayankhongor
 BYO|Bonito|Bonito|ブラジル|-21.247|-56.452|LA||Bonito
 BYR|Læsø|Læsø|デンマーク|57.277|11.000|EU||Læsø
 BYW|Blakely Island|Blakely Island|アメリカ|48.579|-122.824|NA||Blakely Island
-BZE|Belize City|Belize City|ベリーズ|17.540|-88.304|LA||Philip S. W. Goldson
+BZE|ベリーズシティ|Belize City|ベリーズ|17.540|-88.304|LA||Philip S. W. Goldson
 BZG|Bydgoszcz|Bydgoszcz|ポーランド|53.097|17.978|EU||Ignacy Jan Paderewski Bydgoszcz
 BZI|Balıkesir|Balıkesir|トルコ|39.619|27.926|ME||Balıkesir
 BZL|Barisal|Barisal|バングラデシュ|22.801|90.301|SA||Barisal
@@ -443,7 +443,7 @@ CAB|Cabinda|Cabinda|アンゴラ|-5.598|12.188|AF||Cabinda
 CAC|Cascavel|Cascavel|ブラジル|-25.000|-53.501|LA||Coronel Adalberto Mendes da Silva
 CAE|Columbia|Columbia|アメリカ|33.938|-81.123|NA||Columbia Metropolitan
 CAF|Carauari|Carauari|ブラジル|-4.871|-66.898|LA||Carauari
-CAG|Cagliari|Cagliari|イタリア|39.251|9.054|EU||Cagliari Elmas
+CAG|カリャリ|Cagliari|イタリア|39.251|9.054|EU||Cagliari Elmas
 CAH|Ca Mau City|Ca Mau City|ベトナム|9.178|105.178|SEA||Cà Mau
 CAJ|Canaima|Canaima|ベネズエラ|6.232|-62.855|LA||Canaima
 CAK|Akron|Akron|アメリカ|40.916|-81.442|NA||Akron Canton Regional
@@ -454,7 +454,7 @@ CAU|Caruaru|Caruaru|ブラジル|-8.282|-36.014|LA||Caruaru
 CAW|Campos dos Goytacazes|Campos dos Goytacazes|ブラジル|-21.698|-41.302|LA||Bartolomeu Lisandro
 CAY|Matoury|Matoury|仏領ギアナ|4.820|-52.361|LA||Cayenne – Félix Eboué
 CAZ|Cobar Airport|Cobar Airport|オーストラリア|-31.538|145.794|OC||Cobar
-CBB|Cochabamba|Cochabamba|ボリビア|-17.421|-66.177|LA||Jorge Wilsterman
+CBB|コチャバンバ|Cochabamba|ボリビア|-17.421|-66.177|LA||Jorge Wilsterman
 CBH|Béchar|Béchar|アルジェリア|31.646|-2.270|AF||Béchar Boudghene Ben Ali Lotfi
 CBO|Datu Odin Sinsuat|Datu Odin Sinsuat|フィリピン|7.165|124.210|SEA||Cotabato (Awang)
 CBQ|Calabar|Calabar|ナイジェリア|4.976|8.347|AF||Margaret Ekpo
@@ -463,7 +463,7 @@ CCA|Chimore|Chimore|ボリビア|-16.977|-65.146|LA||Chimore
 CCC|Cayo Coco|Cayo Coco|キューバ|22.461|-78.328|LA||Jardines Del Rey
 CCE|New Cairo|New Cairo|エジプト|30.065|31.840|AF||Capital
 CCF|Carcassonne|Carcassonne|フランス|43.216|2.306|EU||Carcassonne Salvaza
-CCJ|Calicut|Calicut|インド|11.136|75.955|SA||Calicut
+CCJ|コーリコード|Calicut|インド|11.136|75.955|SA||Calicut
 CCK|West Island|West Island|ココス(キーリング)諸島|-12.192|96.834|EA||Cocos (Keeling) Islands
 CCP|Concepcion|Concepcion|チリ|-36.772|-73.063|LA||Carriel Sur
 CCR|Concord|Concord|アメリカ|37.990|-122.057|NA||Buchanan Field
@@ -491,20 +491,20 @@ CFK|Chlef|Chlef|アルジェリア|36.217|1.341|AF||Chlef Aboubakr Belkaid
 CFN|Donegal|Donegal|アイルランド|55.044|-8.341|EU||Donegal
 CFR|Caen|Caen|フランス|49.177|-0.455|EU||Caen Carpiquet
 CFS|Coffs Harbour|Coffs Harbour|オーストラリア|-30.321|153.116|OC||Coffs Harbour
-CGB|Cuiabá|Cuiabá|ブラジル|-15.653|-56.117|LA||Várzea Grande–Marechal Rondon
+CGB|クイアバ|Cuiabá|ブラジル|-15.653|-56.117|LA||Várzea Grande–Marechal Rondon
 CGD|Changde (Dingcheng)|Changde (Dingcheng)|中国|28.919|111.640|EA||Changde Taohuayuan
 CGI|Cape Girardeau|Cape Girardeau|アメリカ|37.225|-89.571|NA||Cape Girardeau Regional
 CGM|Mambajao|Mambajao|フィリピン|9.254|124.709|SEA||Camiguin
-CGP|Chattogram (Chittagong)|Chattogram (Chittagong)|バングラデシュ|22.250|91.813|SA||Shah Amanat
+CGP|チッタゴン|Chattogram (Chittagong)|バングラデシュ|22.250|91.813|SA||Shah Amanat
 CGR|Campo Grande|Campo Grande|ブラジル|-20.470|-54.674|LA||Campo Grande
-CGY|Laguindingan|Laguindingan|フィリピン|8.612|124.456|SEA||Laguindingan
+CGY|カガヤン・デ・オロ|Laguindingan|フィリピン|8.612|124.456|SEA||Laguindingan
 CHA|Chattanooga|Chattanooga|アメリカ|35.035|-85.204|NA||Chattanooga Metropolitan Airport (Lovell Field)
 CHG|Shuangta, Chaoyang|Shuangta, Chaoyang|中国|41.538|120.435|EA||Chaoyang
 CHH|Chachapoyas|Chachapoyas|ペルー|-6.202|-77.856|LA||Chachapoyas
 CHM|Chimbote|Chimbote|ペルー|-9.150|-78.524|LA||FAP Lieutenant Jaime Andres de Montreuil Morales
 CHO|Charlottesville|Charlottesville|アメリカ|38.139|-78.453|NA||Charlottesville Albemarle
-CHQ|Souda|Souda|ギリシャ|35.531|24.151|EU||Chania
-CHS|Charleston|Charleston|アメリカ|32.896|-80.038|NA||Charleston
+CHQ|ハニア|Souda|ギリシャ|35.531|24.151|EU||クレタ島
+CHS|チャールストン|Charleston|アメリカ|32.896|-80.038|NA||Charleston
 CHT|Te One|Te One|ニュージーランド|-43.812|-176.465|OC||Inia William Tuuta Memorial
 CHU|Chuathbaluk|Chuathbaluk|アメリカ|61.579|-159.216|NA||Chuathbaluk
 CHX|Changuinola|Changuinola|パナマ|9.459|-82.515|LA||Changuinola Captain Manuel Niño
@@ -514,18 +514,18 @@ CIF|Chifeng|Chifeng|中国|42.160|118.841|EA||Chifeng Yulong
 CIH|Changzhi|Changzhi|中国|36.248|113.126|EA||Changzhi Wangcun
 CIJ|Cobija|Cobija|ボリビア|-11.039|-68.783|LA||Capitán Aníbal Arab
 CIK|Chalkyitsik|Chalkyitsik|アメリカ|66.645|-143.740|NA||Chalkyitsik
-CIT|Shymkent|Shymkent|カザフスタン|42.365|69.476|SA||Shymkent
+CIT|シムケント|Shymkent|カザフスタン|42.365|69.476|SA||Shymkent
 CIU|Kincheloe|Kincheloe|アメリカ|46.242|-84.462|NA||Chippewa County
 CIW|Canouan|Canouan|セントビンセント及びグレナディーン諸島|12.699|-61.342|LA||Canouan
 CIX|Chiclayo|Chiclayo|ペルー|-6.789|-79.828|LA||Capitán FAP José A. Quiñones González
 CIY|Comiso|Comiso|イタリア|36.996|14.609|EU||Comiso
 CJA|Cajamarca|Cajamarca|ペルー|-7.139|-78.489|LA||Mayor General FAP Armando Revoredo Iglesias
-CJB|Coimbatore|Coimbatore|インド|11.030|77.043|SA||Coimbatore
+CJB|コインバトール|Coimbatore|インド|11.030|77.043|SA||Coimbatore
 CJC|Calama|Calama|チリ|-22.498|-68.904|LA||El Loa
 CJL|Chitral|Chitral|パキスタン|35.886|71.800|SA||Chitral
 CJM|Chumphon|Chumphon|タイ|10.711|99.362|SEA||Chumphon
 CJN|Cijulang|Cijulang|インドネシア|-7.720|108.489|SEA||Nusawiru
-CJS|Ciudad Juárez|Ciudad Juárez|メキシコ|31.637|-106.429|LA||Abraham González
+CJS|シウダー・フアレス|Ciudad Juárez|メキシコ|31.637|-106.429|LA||Abraham González
 CJZ|Cajazeiras|Cajazeiras|ブラジル|-6.883|-38.616|LA||Pedro Vieira Moreira
 CKB|Bridgeport|Bridgeport|アメリカ|39.297|-80.228|NA||North Central West Virginia
 CKD|Crooked Creek|Crooked Creek|アメリカ|61.870|-158.138|NA||Crooked Creek
@@ -533,12 +533,12 @@ CKH|Chokurdah|Chokurdah|ロシア|70.623|147.902|EA||Chokurdakh
 CKS|Parauapebas|Parauapebas|ブラジル|-6.118|-50.003|LA||Carajás
 CKW|Christmas Creek Mine|Christmas Creek Mine|オーストラリア|-22.354|119.643|OC||Christmas Creek
 CKX|Chicken|Chicken|アメリカ|64.066|-141.951|NA||Chicken
-CKY|Conakry|Conakry|ギニア|9.577|-13.612|AF||Ahmed Sékou Touré
+CKY|コナクリ|Conakry|ギニア|9.577|-13.612|AF||Ahmed Sékou Touré
 CKZ|Çanakkale|Çanakkale|トルコ|40.138|26.427|ME||Çanakkale
 CLD|Carlsbad|Carlsbad|アメリカ|33.128|-117.280|NA||McClellan-Palomar
-CLJ|Cluj-Napoca|Cluj-Napoca|ルーマニア|46.786|23.686|EU||Avram Iancu Cluj
+CLJ|クルジュ＝ナポカ|Cluj-Napoca|ルーマニア|46.786|23.686|EU||Avram Iancu Cluj
 CLL|College Station|College Station|アメリカ|30.589|-96.364|NA||Easterwood Field
-CLO|Cali|Cali|コロンビア|3.543|-76.382|LA||Alfonso Bonilla Aragon
+CLO|カリ|Cali|コロンビア|3.543|-76.382|LA||Alfonso Bonilla Aragon
 CLP|Clarks Point|Clarks Point|アメリカ|58.834|-158.529|NA||Clarks Point
 CLQ|Colima|Colima|メキシコ|19.277|-103.577|LA||Licenciado Miguel de la Madrid
 CLV|Caldas Novas|Caldas Novas|ブラジル|-17.725|-48.606|LA||Nelson Ribeiro Guimarães
@@ -547,7 +547,7 @@ CMA|Cunnamulla Airport|Cunnamulla Airport|オーストラリア|-28.030|145.622|
 CME|Ciudad del Carmen|Ciudad del Carmen|メキシコ|18.652|-91.799|LA||Ciudad del Carmen
 CMF|Chambéry|Chambéry|フランス|45.638|5.880|EU||Chambéry Aix les Bains
 CMG|Corumbá|Corumbá|ブラジル|-19.012|-57.673|LA||Corumbá
-CMH|Columbus|Columbus|アメリカ|39.998|-82.892|NA||John Glenn Columbus
+CMH|コロンバス|Columbus|アメリカ|39.998|-82.892|NA||John Glenn Columbus
 CMI|Savoy|Savoy|アメリカ|40.040|-88.276|NA||University of Illinois Willard
 CMU|Kundiawa|Kundiawa|パプアニューギニア|-6.024|144.971|OC||Chimbu
 CMW|Camaguey|Camaguey|キューバ|21.420|-77.848|LA||Ignacio Agramonte
@@ -564,9 +564,9 @@ CNQ|Corrientes|Corrientes|アルゼンチン|-27.445|-58.762|LA||Corrientes
 CNY|Moab|Moab|アメリカ|38.755|-109.755|NA||Canyonlands Regional
 COD|Cody|Cody|アメリカ|44.520|-109.024|NA||Yellowstone Regional
 COL|Coll Island|Coll Island|イギリス|56.602|-6.618|EU||Coll
-COO|Cotonou|Cotonou|ベナン|6.357|2.384|AF||Cotonou Cadjehoun
+COO|コトヌー|Cotonou|ベナン|6.357|2.384|AF||Cotonou Cadjehoun
 COQ|Choibalsan Airport|Choibalsan Airport|モンゴル|48.135|114.647|EA||Choibalsan
-COS|Colorado Springs|Colorado Springs|アメリカ|38.806|-104.701|NA||Colorado Springs
+COS|コロラドスプリングス|Colorado Springs|アメリカ|38.806|-104.701|NA||Colorado Springs
 COU|Columbia|Columbia|アメリカ|38.818|-92.220|NA||Columbia Regional
 COV|Tarsus|Tarsus|トルコ|36.891|35.071|ME||Çukurova
 CPC|Chapelco/San Martin de los Andes|Chapelco/San Martin de los Andes|アルゼンチン|-40.075|-71.137|LA||Aviador C. Campos
@@ -580,7 +580,7 @@ CQW|Wulong|Wulong|中国|29.466|107.694|EA||Chongqing Xiannüshan
 CRA|Craiova|Craiova|ルーマニア|44.318|23.889|EU||Craiova
 CRD|Comodoro Rivadavia|Comodoro Rivadavia|アルゼンチン|-45.787|-67.463|LA||General Enrique Mosconi
 CRI|Colonel Hill|Colonel Hill|バハマ|22.746|-74.182|LA||Colonel Hill
-CRL|Charleroi|Charleroi|ベルギー|50.462|4.460|EU||Brussels South Charleroi
+CRL|ブリュッセル|Charleroi|ベルギー|50.462|4.460|EU||シャルルロワ
 CRM|Catarman|Catarman|フィリピン|12.502|124.635|SEA||Catarman National
 CRP|Corpus Christi|Corpus Christi|アメリカ|27.770|-97.501|NA||Corpus Christi
 CRU|Carriacou Island|Carriacou Island|グレナダ|12.476|-61.473|LA||Lauriston
@@ -603,20 +603,20 @@ CUC|Cúcuta|Cúcuta|コロンビア|7.928|-72.511|LA||Camilo Daza
 CUE|Cuenca|Cuenca|エクアドル|-2.889|-78.984|LA||Mariscal Lamar
 CUF|Levaldigi (CN)|Levaldigi (CN)|イタリア|44.547|7.623|EU||Cuneo
 CUK|Caye Caulker|Caye Caulker|ベリーズ|17.735|-88.033|LA||Caye Caulker
-CUL|Culiacán|Culiacán|メキシコ|24.765|-107.475|LA||Bachigualato Federal
+CUL|クリアカン|Culiacán|メキシコ|24.765|-107.475|LA||Bachigualato Federal
 CUM|Cumaná|Cumaná|ベネズエラ|10.450|-64.130|LA||Antonio José de Sucre
 CUP|Carúpano|Carúpano|ベネズエラ|10.660|-63.262|LA||General Francisco Bermúdez
 CUQ|Coen|Coen|オーストラリア|-13.761|143.113|OC||Coen
-CUU|Chihuahua|Chihuahua|メキシコ|28.703|-105.964|LA||General Roberto Fierro Villalobos
-CVG|Cincinnati / Covington|Cincinnati / Covington|アメリカ|39.049|-84.668|NA||Cincinnati Northern Kentucky
+CUU|チワワ|Chihuahua|メキシコ|28.703|-105.964|LA||General Roberto Fierro Villalobos
+CVG|シンシナティ|Cincinnati / Covington|アメリカ|39.049|-84.668|NA||Cincinnati Northern Kentucky
 CVM|Ciudad Victoria|Ciudad Victoria|メキシコ|23.703|-98.956|LA||General Pedro Jose Mendez
 CVN|Clovis|Clovis|アメリカ|34.427|-103.079|NA||Clovis Municipal
 CVQ|Carnarvon|Carnarvon|オーストラリア|-24.884|113.666|OC||Carnarvon
 CVU|Corvo|Corvo|ポルトガル|39.672|-31.114|EU||Corvo
 CWA|Mosinee|Mosinee|アメリカ|44.777|-89.670|NA||Central Wisconsin
-CWB|Curitiba|Curitiba|ブラジル|-25.529|-49.176|LA||Curitiba-Afonso Pena
+CWB|クリチバ|Curitiba|ブラジル|-25.529|-49.176|LA||Curitiba-Afonso Pena
 CWJ|Lincang (Cangyuan)|Lincang (Cangyuan)|中国|23.276|99.373|EA||Cangyuan Washan
-CWL|Cardiff|Cardiff|イギリス|51.397|-3.343|EU||Cardiff
+CWL|カーディフ|Cardiff|イギリス|51.397|-3.343|EU||Cardiff
 CWS|Center Island|Center Island|アメリカ|48.490|-122.832|NA||Center Island
 CXB|Cox's Bazar|Cox's Bazar|バングラデシュ|21.458|91.963|SA||Cox's Bazar
 CXI|Kiritimati|Kiritimati|キリバス|1.986|-157.350|OC||Cassidy
@@ -637,13 +637,13 @@ CYZ|Cauayan City|Cauayan City|フィリピン|16.930|121.753|SEA||Cauayan
 CZE|Coro|Coro|ベネズエラ|11.415|-69.681|LA||José Leonardo Chirinos
 CZH|Corozal|Corozal|ベリーズ|18.382|-88.412|LA||Corozal
 CZL|Constantine|Constantine|アルジェリア|36.276|6.620|AF||Mohamed Boudiaf
-CZM|Cozumel|Cozumel|メキシコ|20.515|-86.929|LA||Cozumel
+CZM|コスメル島|Cozumel|メキシコ|20.515|-86.929|LA||Cozumel
 CZS|Cruzeiro Do Sul|Cruzeiro Do Sul|ブラジル|-7.600|-72.770|LA||Cruzeiro do Sul
 CZU|Corozal|Corozal|コロンビア|9.333|-75.286|LA||Las Brujas
 CZX|Changzhou|Changzhou|中国|31.920|119.775|EA||Changzhou Benniu
 DAB|Daytona Beach|Daytona Beach|アメリカ|29.183|-81.059|NA||Daytona Beach
-DAM|Damascus|Damascus|シリア|33.411|36.516|ME||Damascus
-DAT|Datong|Datong|中国|40.061|113.481|EA||Datong Yungang
+DAM|ダマスカス|Damascus|シリア|33.411|36.516|ME||Damascus
+DAT|大同|Datong|中国|40.061|113.481|EA||Datong Yungang
 DAU|Daru|Daru|パプアニューギニア|-9.087|143.208|OC||Daru
 DAV|David|David|パナマ|8.389|-82.436|LA||Enrique Malek
 DAX|Dazhou (Daxian)|Dazhou (Daxian)|中国|31.130|107.430|EA||Dachuan
@@ -662,7 +662,7 @@ DDC|Dodge City|Dodge City|アメリカ|37.763|-99.966|NA||Dodge City Regional
 DDG|Dandong (Zhenxing)|Dandong (Zhenxing)|中国|40.025|124.287|EA||Dandong Langtou
 DDR|Xigazê (Dingri)|Xigazê (Dingri)|中国|28.605|86.798|EA||Shigatse Tingri
 DEA|Dera Ghazi Khan|Dera Ghazi Khan|パキスタン|29.961|70.486|SA||Dera Ghazi Khan
-DEB|Debrecen|Debrecen|ハンガリー|47.489|21.616|EU||Debrecen
+DEB|デブレツェン|Debrecen|ハンガリー|47.489|21.616|EU||Debrecen
 DEC|Decatur|Decatur|アメリカ|39.835|-88.866|NA||Decatur
 DED|Dehradun (Jauligrant)|Dehradun (Jauligrant)|インド|30.189|78.177|SA||Dehradun Jolly Grant
 DEE|Yuzhno-Kurilsk|Yuzhno-Kurilsk|ロシア|43.961|145.685|EA||Yuzhno-Kurilsk Mendeleyevo
@@ -687,24 +687,24 @@ DIY|Diyarbakır|Diyarbakır|トルコ|37.894|40.201|ME||Diyarbakır
 DJB|Jambi|Jambi|インドネシア|-1.639|103.645|SEA||Sultan Thaha
 DJE|Mellita|Mellita|チュニジア|33.874|10.777|AF||Djerba Zarzis
 DJG|Djanet|Djanet|アルジェリア|24.285|9.464|AF||Tiska Djanet
-DJJ|Sentani|Sentani|インドネシア|-2.580|140.520|SEA||Dortheys Hiyo Eluay
-DJT|West Palm Beach|West Palm Beach|アメリカ|26.683|-80.096|NA||President Donald J. Trump
+DJJ|ジャヤプラ|Sentani|インドネシア|-2.580|140.520|SEA||Dortheys Hiyo Eluay
+DJT|ウェストパームビーチ|West Palm Beach|アメリカ|26.683|-80.096|NA||President Donald J. Trump
 DKA|Katsina|Katsina|ナイジェリア|13.008|7.660|AF||Umaru Musa Yar'adua
-DLA|Douala|Douala|カメルーン|4.006|9.719|AF||Douala
+DLA|ドゥアラ|Douala|カメルーン|4.006|9.719|AF||Douala
 DLE|Dole|Dole|フランス|47.039|5.428|EU||Dole Tavaux
 DLG|Dillingham|Dillingham|アメリカ|59.045|-158.505|NA||Dillingham
 DLH|Duluth|Duluth|アメリカ|46.842|-92.199|NA||Duluth
 DLI|Da Lat|Da Lat|ベトナム|11.751|108.367|SEA||Lien Khuong
-DLM|Dalaman|Dalaman|トルコ|36.713|28.793|ME||Dalaman
+DLM|ダラマン|Dalaman|トルコ|36.713|28.793|ME||Dalaman
 DLR|Dalnerechensk|Dalnerechensk|ロシア|45.880|133.738|EA||Dalnerechensk
 DLU|Dali (Xiaguan)|Dali (Xiaguan)|中国|25.649|100.319|EA||Dali Fengyi
 DLZ|Dalanzadgad|Dalanzadgad|モンゴル|43.609|104.368|EA||Dalanzadgad
 DMB|Taraz|Taraz|カザフスタン|42.854|71.304|SA||Taraz
 DMD|Doomadgee Airport|Doomadgee Airport|オーストラリア|-17.940|138.822|OC||Doomadgee
-DME|Moscow|Moscow|ロシア|55.409|37.906|EU|MOW|Domodedovo
+DME|モスクワ|Moscow|ロシア|55.409|37.906|EU|MOW|ドモジェドヴォ
 DMU|Dimapur|Dimapur|インド|25.884|93.771|SA||Dimapur
 DND|Dundee|Dundee|イギリス|56.452|-3.026|EU||Dundee
-DNH|Dunhuang|Dunhuang|中国|40.162|94.813|EA||Dunhuang Mogao
+DNH|敦煌|Dunhuang|中国|40.162|94.813|EA||Dunhuang Mogao
 DNZ|Denizli|Denizli|トルコ|37.786|29.701|ME||Çardak
 DOD|Dodoma|Dodoma|タンザニア|-6.171|35.756|AF||Dodoma
 DOG|Dongola|Dongola|スーダン|19.154|30.430|AF||Dongola
@@ -717,23 +717,23 @@ DPL|Dipolog|Dipolog|フィリピン|8.602|123.342|SEA||Dipolog
 DPO|Devonport|Devonport|オーストラリア|-41.170|146.430|OC||Devonport
 DPT|Deputatskiy|Deputatskiy|ロシア|69.393|139.890|EA||Deputatskiy
 DQA|Daqing|Daqing|中国|46.751|125.139|EA||Daqing Sartu
-DQM|Duqm|Duqm|オマーン|19.502|57.634|ME||Duqm
+DQM|ドゥクム|Duqm|オマーン|19.502|57.634|ME||Duqm
 DRG|Deering|Deering|アメリカ|66.069|-162.767|NA||Deering
 DRJ|Drietabbetje|Drietabbetje|スリナム|4.111|-54.673|LA||Drietabbetje
 DRO|Durango|Durango|アメリカ|37.152|-107.754|NA||Durango La Plata County
-DRP|Legazpi|Legazpi|フィリピン|13.112|123.677|SEA||Bicol
-DRS|Dresden|Dresden|ドイツ|51.134|13.768|EU||Dresden
+DRP|レガスピ|Legazpi|フィリピン|13.112|123.677|SEA||Bicol
+DRS|ドレスデン|Dresden|ドイツ|51.134|13.768|EU||Dresden
 DRV|Baa Atoll|Baa Atoll|モルディブ|5.156|73.130|SA||Dharavandhoo
 DSD|Grande Anse|Grande Anse|グアドループ|16.297|-61.084|LA||La Désirade
 DSE|Dessie|Dessie|エチオピア|11.110|39.726|AF||Kombolcha
 DSI|Destin|Destin|アメリカ|30.400|-86.471|NA||Destin Executive
-DSM|Des Moines|Des Moines|アメリカ|41.534|-93.657|NA||Des Moines
-DSN|Ordos|Ordos|中国|39.494|109.860|EA||Ordos Ejin Horo
+DSM|デモイン|Des Moines|アメリカ|41.534|-93.657|NA||Des Moines
+DSN|オルドス|Ordos|中国|39.494|109.860|EA||Ordos Ejin Horo
 DSO|Sŏndŏng-ni|Sŏndŏng-ni|北朝鮮|39.745|127.474|EA||Sondok
 DSY|Ta Noun|Ta Noun|カンボジア|10.914|103.227|SEA||Dara Sakor
 DTB|Siborong-Borong|Siborong-Borong|インドネシア|2.260|98.992|SEA||Silangit
 DTD|Datadawai-Borneo Island|Datadawai-Borneo Island|インドネシア|0.807|114.529|SEA||Datadawai
-DTM|Dortmund|Dortmund|ドイツ|51.518|7.612|EU||Dortmund
+DTM|ドルトムント|Dortmund|ドイツ|51.518|7.612|EU||Dortmund
 DTR|Decatur|Decatur|アメリカ|48.500|-122.814|NA||Decatur Shores
 DTU|Heihe|Heihe|中国|48.441|126.128|EA||Wudalianchi Dedu
 DUD|Dunedin|Dunedin|ニュージーランド|-45.929|170.198|OC||Dunedin
@@ -743,13 +743,13 @@ DUM|Dumai|Dumai|インドネシア|1.609|101.433|SEA||Pinang Kampai
 DUT|Unalaska|Unalaska|アメリカ|53.899|-166.545|NA||Tom Madsen (Dutch Harbor)
 DVL|Devils Lake|Devils Lake|アメリカ|48.115|-98.909|NA||Devils Lake Regional
 DWB|Soalala|Soalala|マダガスカル|-16.102|45.359|AF||Soalala
-DWC|Dubai(Jebel Ali)|Dubai(Jebel Ali)|UAE|24.896|55.162|ME||Al Maktoum
+DWC|ドバイ|Dubai(Jebel Ali)|UAE|24.896|55.162|ME|DXB|アール・マクトゥーム
 DWD|Dawadmi|Dawadmi|サウジアラビア|24.450|44.121|ME||Dawadmi Domestic
 DXJ|Xiangxi|Xiangxi|中国|28.497|109.522|EA||Xiangxi Biancheng
-DXN|Gautam Buddha Nagar|Gautam Buddha Nagar|インド|28.180|77.612|SA||Noida
-DYG|Zhangjiajie (Yongding)|Zhangjiajie (Yongding)|中国|29.105|110.443|EA||Zhangjiajie Hehua
+DXN|デリー|Gautam Buddha Nagar|インド|28.180|77.612|SA||ノイダ
+DYG|張家界|Zhangjiajie (Yongding)|中国|29.105|110.443|EA||Zhangjiajie Hehua
 DYR|Anadyr|Anadyr|ロシア|64.735|177.741|EA||Ugolny Yuri Ryktheu
-DYU|Dushanbe|Dushanbe|タジキスタン|38.544|68.823|SA||Dushanbe
+DYU|ドゥシャンベ|Dushanbe|タジキスタン|38.544|68.823|SA||Dushanbe
 DZA|Dzaoudzi|Dzaoudzi|マヨット|-12.809|45.282|AF||Dzaoudzi Pamandzi
 DZH|Dazhou (Dachuan)|Dazhou (Dachuan)|中国|31.049|107.436|EA||Dazhou Jinya
 DZN|Zhezkazgan|Zhezkazgan|カザフスタン|47.709|67.738|SA||Zhezkazgan National
@@ -764,21 +764,21 @@ EBA|Campo nell'Elba (LI)|Campo nell'Elba (LI)|イタリア|42.761|10.240|EU||Mar
 EBD|El-Obeid|El-Obeid|スーダン|13.153|30.233|AF||El-Obeid
 EBH|El Bayadh|El Bayadh|アルジェリア|33.722|1.093|AF||El Bayadh
 EBJ|Esbjerg|Esbjerg|デンマーク|55.526|8.553|EU||Esbjerg
-EBL|Arbil|Arbil|イラク|36.236|43.947|ME||Erbil
+EBL|アルビル|Arbil|イラク|36.236|43.947|ME||Erbil
 ECN|Tymbou (Kirklar)|Tymbou (Kirklar)|キプロス|35.153|33.507|EU||Ercan
 ECP|Panama City Beach|Panama City Beach|アメリカ|30.357|-85.795|NA||Northwest Florida Beaches
 EDL|Eldoret|Eldoret|ケニア|0.404|35.239|AF||Eldoret
 EDO|Edremit|Edremit|トルコ|39.553|27.010|ME||Balıkesir Koca Seyit
 EDR|Pormpuraaw|Pormpuraaw|オーストラリア|-14.896|141.609|OC||Pormpuraaw
 EEK|Eek|Eek|アメリカ|60.213|-162.044|NA||Eek
-EFL|Kefallinia Island|Kefallinia Island|ギリシャ|38.120|20.500|EA||Kefalonia International Airport "Anna Pollatou"
+EFL|ケファロニア島|Kefallinia Island|ギリシャ|38.120|20.500|EA||Kefalonia International Airport "Anna Pollatou"
 EGC|Bergerac|Bergerac|フランス|44.825|0.519|EU||Bergerac Dordogne-Périgord
 EGE|Eagle|Eagle|アメリカ|39.643|-106.918|NA||Eagle County Regional
 EGS|Egilsstaðir|Egilsstaðir|アイスランド|65.283|-14.401|EU||Egilsstaðir
 EGX|Egegik|Egegik|アメリカ|58.184|-157.375|NA||Egegik
-EHU|Ezhou|Ezhou|中国|30.341|115.039|EA||Ezhou Huahu
+EHU|鄂州|Ezhou|中国|30.341|115.039|EA||Ezhou Huahu
 EIE|Yeniseysk|Yeniseysk|ロシア|58.474|92.113|EA||Yeniseysk
-EIN|Eindhoven|Eindhoven|オランダ|51.450|5.375|EU||Eindhoven
+EIN|アイントホーフェン|Eindhoven|オランダ|51.450|5.375|EU||Eindhoven
 EIS|Beef Island|Beef Island|英領ヴァージン諸島|18.445|-64.542|LA||Terrance B. Lettsome
 EJA|Barrancabermeja|Barrancabermeja|コロンビア|7.024|-73.807|LA||Yariguíes
 EJH|Al Wajh|Al Wajh|サウジアラビア|26.199|36.476|ME||Al Wajh Domestic
@@ -792,11 +792,11 @@ ELG|El Menia|El Menia|アルジェリア|30.581|2.862|AF||El Golea
 ELH|North Eleuthera|North Eleuthera|バハマ|25.476|-76.681|LA||North Eleuthera
 ELI|Elim|Elim|アメリカ|64.615|-162.272|NA||Elim
 ELM|Elmira/Corning|Elmira/Corning|アメリカ|42.160|-76.892|NA||Elmira Corning Regional
-ELP|El Paso|El Paso|アメリカ|31.810|-106.376|NA||El Paso
-ELQ|Qassim|Qassim|サウジアラビア|26.303|43.774|ME||Prince Naif bin Abdulaziz
+ELP|エルパソ|El Paso|アメリカ|31.810|-106.376|NA||El Paso
+ELQ|カシーム|Qassim|サウジアラビア|26.303|43.774|ME||Prince Naif bin Abdulaziz
 ELS|East London|East London|南アフリカ|-33.036|27.826|AF||King Phalo
 ELU|Guemar|Guemar|アルジェリア|33.511|6.777|AF||Guemar Airport - مطار قمار بالوادي
-EMA|Nottingham, Leicestershire|Nottingham, Leicestershire|イギリス|52.831|-1.328|EU||East Midlands
+EMA|イースト・ミッドランズ|Nottingham, Leicestershire|イギリス|52.831|-1.328|EU||East Midlands
 EMD|Emerald|Emerald|オーストラリア|-23.567|148.179|OC||Emerald
 EME|Emden|Emden|ドイツ|53.391|7.228|EU||Emden
 EMK|Emmonak|Emmonak|アメリカ|62.786|-164.491|NA||Emmonak
@@ -827,7 +827,7 @@ ESL|Elista|Elista|ロシア|46.374|44.331|EU||Elista
 ESM|Tachina|Tachina|エクアドル|0.979|-79.627|LA||Carlos Concha Torres
 ESR|El Salvador|El Salvador|チリ|-26.311|-69.765|LA||Ricardo García Posada
 ESU|Essaouira|Essaouira|モロッコ|31.397|-9.682|AF||Essaouira-Mogador
-ETM|Eilat|Eilat|イスラエル|29.727|35.014|ME||Ramon
+ETM|エイラート|Eilat|イスラエル|29.727|35.014|ME||Ramon
 ETR|Santa Rosa|Santa Rosa|エクアドル|-3.442|-79.997|LA||Santa Rosa - Artillery Colonel Victor Larrea
 ETZ|Goin|Goin|フランス|48.982|6.251|EU||Metz-Nancy-Lorraine
 EUA|Eua Island|Eua Island|トンガ|-21.378|-174.958|OC||Kaufana
@@ -844,9 +844,9 @@ EYK|Beloyarskiy Airport|Beloyarskiy Airport|ロシア|63.687|66.699|EA||Beloyars
 EYP|Yopal|Yopal|コロンビア|5.319|-72.384|LA||El Alcaravan - Yopal
 EYW|Key West|Key West|アメリカ|24.556|-81.760|NA||Key West
 EZS|Elazığ|Elazığ|トルコ|38.598|39.283|ME||Elazığ
-FAE|Vágar|Vágar|フェロー諸島|62.063|-7.276|EU||Vágar
+FAE|フェロー諸島|Vágar|フェロー諸島|62.063|-7.276|EU||Vágar
 FAR|Fargo|Fargo|アメリカ|46.921|-96.816|NA||Hector
-FAT|Fresno|Fresno|アメリカ|36.776|-119.718|NA||Fresno Yosemite
+FAT|フレズノ|Fresno|アメリカ|36.776|-119.718|NA||Fresno Yosemite
 FAV|Fakarava Airport|Fakarava Airport|仏領ポリネシア|-16.055|-145.658|OC||Fakarava
 FAY|Fayetteville|Fayetteville|アメリカ|34.991|-78.880|NA||Fayetteville Regional Airport - Grannis Field
 FBD|Fayzabad|Fayzabad|アフガニスタン|37.122|70.520|SA||Fayzabad
@@ -855,18 +855,18 @@ FBM|Lubumbashi|Lubumbashi|コンゴ民主共和国(キンシャサ)|-11.591|27.5
 FCA|Kalispell|Kalispell|アメリカ|48.311|-114.256|NA||Glacier Park
 FCN|Wurster Nordseeküste|Wurster Nordseeküste|ドイツ|53.768|8.659|EU||Sea-Airport Cuxhaven/Nordholz / Nordholz Naval Airbase
 FDE|Førde|Førde|ノルウェー|61.391|5.757|EU||Førde Airport, Bringeland
-FDF|Fort-de-France|Fort-de-France|マルティニーク|14.591|-61.003|LA||Martinique Aimé Césaire
+FDF|マルティニーク|Fort-de-France|マルティニーク|14.591|-61.003|LA||Martinique Aimé Césaire
 FDH|Friedrichshafen|Friedrichshafen|ドイツ|47.671|9.511|EU||Bodensee Airport Friedrichshafen
 FDU|Bandundu|Bandundu|コンゴ民主共和国(キンシャサ)|-3.311|17.382|AF||Bandundu
 FEG|Fergana|Fergana|ウズベキスタン|40.359|71.745|SA||Fergana
 FEN|Fernando de Noronha|Fernando de Noronha|ブラジル|-3.855|-32.423|LA||Fernando de Noronha
-FEZ|Saïss|Saïss|モロッコ|33.927|-4.978|AF||Fes Saïss
+FEZ|フェズ|Saïss|モロッコ|33.927|-4.978|AF||Fes Saïss
 FGU|Fangatau|Fangatau|仏領ポリネシア|-15.820|-140.888|OC||Fangatau
 FHZ|Fakahina|Fakahina|仏領ポリネシア|-15.992|-140.165|OC||Fakahina
 FIE|Fair Isle|Fair Isle|イギリス|59.535|-1.629|EU||Fair Isle
-FIH|Kinshasa|Kinshasa|コンゴ民主共和国(キンシャサ)|-4.386|15.445|AF||Ndjili
+FIH|キンシャサ|Kinshasa|コンゴ民主共和国(キンシャサ)|-4.386|15.445|AF||Ndjili
 FIZ|Fitzroy Crossing Airport|Fitzroy Crossing Airport|オーストラリア|-18.184|125.560|OC||Fitzroy Crossing
-FJR|Fujairah|Fujairah|UAE|25.108|56.328|ME||Fujairah
+FJR|フジャイラ|Fujairah|UAE|25.108|56.328|ME||Fujairah
 FKB|Rheinmünster|Rheinmünster|ドイツ|48.779|8.081|EU||Karlsruhe Baden-Baden
 FKI|Kisangani|Kisangani|コンゴ民主共和国(キンシャサ)|0.482|25.338|AF||Bangoka
 FKQ|Fakfak|Fakfak|インドネシア|-2.921|132.267|SEA||Fakfak
@@ -878,13 +878,13 @@ FLW|Santa Cruz das Flores|Santa Cruz das Flores|ポルトガル|39.455|-31.131|E
 FLZ|Sibolga (Pinangsori)|Sibolga (Pinangsori)|インドネシア|1.557|98.887|SEA||Dr. Ferdinand Lumban Tobing
 FMA|Formosa|Formosa|アルゼンチン|-26.213|-58.228|LA||Formosa National
 FMI|Kalemie|Kalemie|コンゴ民主共和国(キンシャサ)|-5.876|29.250|AF||Kalemie
-FMM|Memmingen|Memmingen|ドイツ|47.988|10.238|EU||Memmingen Allgau
-FMO|Greven|Greven|ドイツ|52.134|7.688|EU||Münster Osnabrück
+FMM|メミンゲン|Memmingen|ドイツ|47.988|10.238|EU||Memmingen Allgau
+FMO|ミュンスター|Greven|ドイツ|52.134|7.688|EU||Münster Osnabrück
 FMT|Faresmaathodaa|Faresmaathodaa|モルディブ|0.193|73.197|SA||Faresmaathoda
-FNA|Freetown (Lungi-Town)|Freetown (Lungi-Town)|シエラレオネ|8.616|-13.195|AF||Lungi
+FNA|フリータウン|Freetown (Lungi-Town)|シエラレオネ|8.616|-13.195|AF||Lungi
 FND|Funadhoo|Funadhoo|モルディブ|6.162|73.288|SA||Funadhoo
 FNI|Nîmes/Garons|Nîmes/Garons|フランス|43.757|4.416|EU||Nîmes-Arles-Camargue
-FNJ|Pyongyang|Pyongyang|北朝鮮|39.224|125.670|EA||Pyongyang Sunan
+FNJ|平壌|Pyongyang|北朝鮮|39.224|125.670|EA||Pyongyang Sunan
 FNT|Flint|Flint|アメリカ|42.969|-83.743|NA||Bishop
 FOA|Foula|Foula|イギリス|60.122|-2.053|EU||Foula Airfield
 FOD|Fort Dodge|Fort Dodge|アメリカ|42.553|-94.191|NA||Fort Dodge Regional
@@ -906,7 +906,7 @@ FTA|Futuna Island|Futuna Island|バヌアツ|-19.516|170.232|OC||Futuna
 FTI|Fitiuta Village|Fitiuta Village|米領サモア|-14.216|-169.424|OC||Fitiuta
 FTU|Tôlanaro|Tôlanaro|マダガスカル|-25.038|46.956|AF||Tôlanaro
 FTW|Fort Worth|Fort Worth|アメリカ|32.820|-97.361|NA||Fort Worth Meacham
-FUE|El Matorral|El Matorral|スペイン|28.453|-13.864|AF||Fuerteventura
+FUE|フエルテベントゥラ島|El Matorral|スペイン|28.453|-13.864|AF||Fuerteventura
 FUG|Yingzhou, Fuyang|Yingzhou, Fuyang|中国|32.882|115.734|EA||Fuyang Xiguan
 FUJ|五島福江|Goto|日本|32.666|128.833|EA||
 FUN|Funafuti|Funafuti|ツバル|-8.524|179.197|OC||Funafuti
@@ -918,13 +918,13 @@ FYN|Fuyun|Fuyun|中国|46.804|89.512|EA||Fuyun Koktokay
 FYU|Fort Yukon|Fort Yukon|アメリカ|66.572|-145.250|NA||Fort Yukon
 GAL|Galena|Galena|アメリカ|64.736|-156.937|NA||Edward G. Pitka Sr
 GAM|Gambell|Gambell|アメリカ|63.768|-171.733|NA||Gambell
-GAN|Gan|Gan|モルディブ|-0.693|73.153|SA||Gan
+GAN|ガン島|Gan|モルディブ|-0.693|73.153|SA||Gan
 GAQ|Gao|Gao|マリ|16.248|-0.005|AF||Gao
-GAU|Guwahati|Guwahati|インド|26.107|91.585|SA||Lokpriya Gopinath Bordoloi
+GAU|グワーハーティー|Guwahati|インド|26.107|91.585|SA||Lokpriya Gopinath Bordoloi
 GAX|Gamba|Gamba|ガボン|-2.785|10.047|AF||Gamba
 GAY|Gaya|Gaya|インド|24.744|84.951|SA||Gaya
 GBB|Gabala|Gabala|アゼルバイジャン|40.809|47.725|ME||Gabala
-GBE|Gaborone|Gaborone|ボツワナ|-24.555|25.918|AF||Sir Seretse Khama
+GBE|ハボローネ|Gaborone|ボツワナ|-24.555|25.918|AF||Sir Seretse Khama
 GBI|Kalaburagi|Kalaburagi|インド|17.308|76.965|SA||Kalaburagi
 GBJ|Grand-Bourg|Grand-Bourg|グアドループ|15.869|-61.270|LA||Marie-Galante
 GBZ|Claris|Claris|ニュージーランド|-36.241|175.472|OC||Great Barrier Aerodrome
@@ -932,7 +932,7 @@ GCC|Gillette|Gillette|アメリカ|44.349|-105.539|NA||Northeast Wyoming Regiona
 GCH|Gachsaran|Gachsaran|イラン|30.334|50.834|ME||Gachsaran
 GCI|Saint Peter Port|Saint Peter Port|ガーンジー|49.435|-2.602|EU||Guernsey
 GCK|Garden City|Garden City|アメリカ|37.928|-100.724|NA||Garden City Regional
-GCM|George Town|George Town|ケイマン諸島|19.293|-81.358|LA||Owen Roberts
+GCM|グランドケイマン|George Town|ケイマン諸島|19.293|-81.358|LA||Owen Roberts
 GCN|Grand Canyon - Tusayan|Grand Canyon - Tusayan|アメリカ|35.952|-112.147|NA||Grand Canyon National Park
 GDB|Gondia|Gondia|インド|21.527|80.290|SA||Gondia
 GDE|Gode|Gode|エチオピア|5.935|43.579|AF||Gode
@@ -942,12 +942,12 @@ GDV|Glendive|Glendive|アメリカ|47.138|-104.807|NA||Dawson Community
 GDX|Magadan|Magadan|ロシア|59.911|150.720|EA||Sokol
 GDZ|Gelendzhik|Gelendzhik|ロシア|44.582|38.012|EU||Gelendzhik
 GEA|Nouméa|Nouméa|ニューカレドニア|-22.258|166.473|OC||Nouméa Magenta
-GEG|Spokane|Spokane|アメリカ|47.620|-117.534|NA||Spokane
+GEG|スポケーン|Spokane|アメリカ|47.620|-117.534|NA||Spokane
 GEL|Santo Ângelo|Santo Ângelo|ブラジル|-28.283|-54.170|LA||Santo Ângelo
 GEM|Mengomeyén|Mengomeyén|赤道ギニア|1.676|11.025|AF||President Obiang Nguema
-GEO|Georgetown|Georgetown|ガイアナ|6.499|-58.254|LA||Cheddi Jagan
+GEO|ジョージタウン(ガイアナ)|Georgetown|ガイアナ|6.499|-58.254|LA||Cheddi Jagan
 GER|Nueva Gerona|Nueva Gerona|キューバ|21.835|-82.784|LA||Rafael Cabrera
-GES|General Santos|General Santos|フィリピン|6.057|125.096|SEA||General Santos
+GES|ジェネラル・サントス|General Santos|フィリピン|6.057|125.096|SEA||General Santos
 GET|Moonyoonooka|Moonyoonooka|オーストラリア|-28.796|114.707|OC||Geraldton
 GEV|Gällivare|Gällivare|スウェーデン|67.132|20.815|EU||Gällivare
 GFF|Griffith|Griffith|オーストラリア|-34.251|146.067|OC||Griffith
@@ -962,7 +962,7 @@ GGW|Glasgow|Glasgow|アメリカ|48.213|-106.615|NA||Glasgow Valley County Airpo
 GHA|El Atteuf|El Atteuf|アルジェリア|32.384|3.794|AF||Noumérat - Moufdi Zakaria
 GHB|Governor's Harbour|Governor's Harbour|バハマ|25.285|-76.331|LA||Governor's Harbour
 GHV|Brașov (Ghimbav)|Brașov (Ghimbav)|ルーマニア|45.706|25.523|EU||Brașov-Ghimbav
-GIB|Gibraltar|Gibraltar|ジブラルタル|36.152|-5.350|EU||Gibraltar
+GIB|ジブラルタル|Gibraltar|ジブラルタル|36.152|-5.350|EU||Gibraltar
 GIC|Boigu Island|Boigu Island|オーストラリア|-9.233|142.218|OC||Boigu Island
 GID|Gitega|Gitega|ブルンジ|-3.417|29.911|AF||Gitega
 GIL|Gilgit|Gilgit|パキスタン|35.919|74.334|SA||Gilgit
@@ -994,31 +994,31 @@ GNS|Gunungsitoli|Gunungsitoli|インドネシア|1.166|97.705|SEA||Binaka
 GNU|Goodnews|Goodnews|アメリカ|59.118|-161.575|NA||Goodnews
 GNV|Gainesville|Gainesville|アメリカ|29.690|-82.272|NA||Gainesville Regional
 GNY|Şanlıurfa|Şanlıurfa|トルコ|37.446|38.896|ME||Şanlıurfa GAP
-GOA|Genova (GE)|Genova (GE)|イタリア|44.412|8.841|EU||Genoa Cristoforo Colombo
-GOH|Nuuk|Nuuk|グリーンランド|64.191|-51.679|NA||Nuuk
+GOA|ジェノヴァ|Genova (GE)|イタリア|44.412|8.841|EU||Genoa Cristoforo Colombo
+GOH|ヌーク|Nuuk|グリーンランド|64.191|-51.679|NA||Nuuk
 GOJ|Nizhny Novgorod|Nizhny Novgorod|ロシア|56.227|43.785|EU||Nizhny Novgorod / Strigino
 GOM|Goma|Goma|コンゴ民主共和国(キンシャサ)|-1.667|29.238|AF||Goma
 GOP|Gorakhpur|Gorakhpur|インド|26.740|83.450|SA||Gorakhpur
 GOQ|Golmud|Golmud|中国|36.401|94.786|EA||Golmud
 GOU|Garoua|Garoua|カメルーン|9.335|13.372|AF||Garoua
 GOV|Nhulunbuy|Nhulunbuy|オーストラリア|-12.269|136.818|OC||Gove
-GOX|Mopa|Mopa|インド|15.744|73.861|SA||Manohar
+GOX|ゴア|Mopa|インド|15.744|73.861|SA||モパ
 GOY|Tura|Tura|ロシア|64.334|100.433|EA||Tura Mountain
 GPA|Patras|Patras|ギリシャ|38.151|21.426|EU||Patras Araxos Agamemnon
 GPI|Guapi|Guapi|コロンビア|2.570|-77.898|LA||Guapi
 GPT|Gulfport|Gulfport|アメリカ|30.406|-89.070|NA||Gulfport Biloxi
 GRB|Green Bay|Green Bay|アメリカ|44.483|-88.131|NA||Austin Straubel
 GRI|Grand Island|Grand Island|アメリカ|40.967|-98.310|NA||Central Nebraska Regional
-GRJ|George|George|南アフリカ|-34.006|22.379|AF||George
+GRJ|ジョージ|George|南アフリカ|-34.006|22.379|AF||George
 GRK|Fort Cavazos|Fort Cavazos|アメリカ|31.067|-97.829|NA||Killeen Regional Airport / Robert Gray Army Airfield
-GRO|Girona|Girona|スペイン|41.905|2.762|EU||Girona-Costa Brava
+GRO|ジローナ|Girona|スペイン|41.905|2.762|EU||Girona-Costa Brava
 GRQ|Groningen|Groningen|オランダ|53.119|6.578|EU||Groningen Airport Eelde
 GRR|Grand Rapids|Grand Rapids|アメリカ|42.881|-85.523|NA||Gerald R. Ford
 GRV|Grozny|Grozny|ロシア|43.388|45.700|EU||Akhmat Kadyrov Grozny
 GRW|Santa Cruz da Graciosa|Santa Cruz da Graciosa|ポルトガル|39.092|-28.030|EU||Graciosa
 GRX|Granada|Granada|スペイン|37.189|-3.777|EU||F.G.L. Airport Granada-Jaén
 GRY|Grímsey/Sandvík|Grímsey/Sandvík|アイスランド|66.546|-18.017|EU||Grímsey
-GRZ|Feldkirchen bei Graz|Feldkirchen bei Graz|オーストリア|46.991|15.440|EU||Graz
+GRZ|グラーツ|Feldkirchen bei Graz|オーストリア|46.991|15.440|EU||Graz
 GSM|Qeshm(Dayrestan)|Qeshm(Dayrestan)|イラン|26.755|55.902|ME||Qeshm
 GSO|Greensboro|Greensboro|アメリカ|36.099|-79.937|NA||Piedmont Triad
 GSP|Greenville/Greer/Spartanburg|Greenville/Greer/Spartanburg|アメリカ|34.896|-82.219|NA||Greenville-Spartanburg
@@ -1044,7 +1044,7 @@ GXG|Negage|Negage|アンゴラ|-7.755|15.288|AF||Negage
 GXH|Gannan (Xiahe)|Gannan (Xiahe)|中国|34.819|102.622|EA||Gannan Xiahe
 GYA|Guayaramerín|Guayaramerín|ボリビア|-10.889|-65.381|LA||Guayaramerín
 GYM|Guaymas|Guaymas|メキシコ|27.969|-110.925|LA||General José María Yáñez
-GYN|Goiânia|Goiânia|ブラジル|-16.632|-49.221|LA||Santa Genoveva
+GYN|ゴイアニア|Goiânia|ブラジル|-16.632|-49.221|LA||Santa Genoveva
 GYS|Guangyuan (Lizhou)|Guangyuan (Lizhou)|中国|32.390|105.695|EA||Guangyuan Panlong
 GYU|Guyuan (Yuanzhou)|Guyuan (Yuanzhou)|中国|36.079|106.217|EA||Guyuan Liupanshan
 GYY|Gary|Gary|アメリカ|41.617|-87.413|NA||Gary/Chicago
@@ -1052,17 +1052,17 @@ GYZ|Cosmo Newbery|Cosmo Newbery|オーストラリア|-28.035|123.815|OC||Gruyer
 GZG|Garzê (Garzê)|Garzê (Garzê)|中国|31.758|99.554|EA||Garze Gesar
 GZO|Gizo|Gizo|ソロモン諸島|-8.098|156.864|OC||Nusatupe
 GZP|Gazipaşa|Gazipaşa|トルコ|36.299|32.297|ME||Gazipaşa-Alanya
-GZT|Gaziantep|Gaziantep|トルコ|36.947|37.479|ME||Gaziantep Oğuzeli
+GZT|ガズィアンテプ|Gaziantep|トルコ|36.947|37.479|ME||Gaziantep Oğuzeli
 HAA|Hasvik|Hasvik|ノルウェー|70.487|22.140|EU||Hasvik
 HAC|八丈島|Hachijojima|日本|33.115|139.786|EA||
 HAD|Halmstad|Halmstad|スウェーデン|56.691|12.820|EU||Halmstad
 HAH|Moroni|Moroni|コモロ|-11.534|43.272|AF||Prince Said Ibrahim
-HAJ|Hannover|Hannover|ドイツ|52.461|9.685|EU||Hannover
+HAJ|ハノーファー|Hannover|ドイツ|52.461|9.685|EU||Hannover
 HAL|Halali|Halali|ナミビア|-19.029|16.459|AF||Halali
 HAQ|Haa Dhaalu Atoll|Haa Dhaalu Atoll|モルディブ|6.743|73.167|SA||Hanimaadhoo
 HAS|Hail|Hail|サウジアラビア|27.438|41.686|ME||Hail
 HAU|Karmøy|Karmøy|ノルウェー|59.345|5.208|EU||Haugesund Airport, Karmøy
-HBE|Alexandria|Alexandria|エジプト|30.932|29.696|AF||Alexandria
+HBE|アレクサンドリア|Alexandria|エジプト|30.932|29.696|AF||Alexandria
 HBQ|Haibei (Qilian)|Haibei (Qilian)|中国|38.008|100.645|EA||Haibei Qilian
 HBX|Hubballi|Hubballi|インド|15.361|75.082|SA||Hubballi
 HCJ|Hechi (Jinchengjiang)|Hechi (Jinchengjiang)|中国|24.804|107.711|EA||Hechi Jinchengjiang
@@ -1076,14 +1076,14 @@ HDM|Hamadan|Hamadan|イラン|34.866|48.561|ME||Hamadan
 HDN|Hayden|Hayden|アメリカ|40.481|-107.218|NA||Yampa Valley
 HDO|Ghaziabad|Ghaziabad|インド|28.708|77.359|SA||Hindon Airport / Hindon Air Force Station
 HDS|Hoedspruit|Hoedspruit|南アフリカ|-24.362|31.053|AF||Eastgate Airport / Air Force Base Hoedspruit
-HDY|Hat Yai|Hat Yai|タイ|6.933|100.393|SEA||Hat Yai
+HDY|ハジャイ|Hat Yai|タイ|6.933|100.393|SEA||Hat Yai
 HEA|Guzara|Guzara|アフガニスタン|34.210|62.228|SA||Herat - Khwaja Abdullah Ansari
 HEH|Heho|Heho|ミャンマー (ビルマ)|20.747|96.792|SEA||Heho
 HEI|Oesterdeichstrich|Oesterdeichstrich|ドイツ|54.153|8.902|EU||Heide-Büsum
 HEK|Heihe|Heihe|中国|50.172|127.309|EA||Heihe Aihui
-HET|Hohhot|Hohhot|中国|40.480|111.573|EA||Hohhot Shengle
+HET|フフホト|Hohhot|中国|40.480|111.573|EA||Hohhot Shengle
 HFA|Haifa|Haifa|イスラエル|32.810|35.044|ME||Uri Michaeli Haifa
-HFE|Hefei|Hefei|中国|31.988|116.977|EA||Hefei Xinqiao
+HFE|合肥|Hefei|中国|31.988|116.977|EA||Hefei Xinqiao
 HFN|Höfn|Höfn|アイスランド|64.296|-15.227|EU||Hornafjörður
 HFS|Råda|Råda|スウェーデン|60.020|13.579|EU||Hagfors
 HFT|Hammerfest|Hammerfest|ノルウェー|70.680|23.669|EU||Hammerfest
@@ -1096,34 +1096,34 @@ HGO|Korhogo|Korhogo|コートジボワール|9.387|-5.557|AF||Korhogo
 HGR|Hagerstown|Hagerstown|アメリカ|39.709|-77.728|NA||Hagerstown Regional Richard A Henson Field
 HGU|Mount Hagen|Mount Hagen|パプアニューギニア|-5.828|144.299|OC||Mount Hagen Kagamuga
 HHH|Hilton Head Island|Hilton Head Island|アメリカ|32.224|-80.698|NA||Hilton Head
-HHN|Frankfurt am Main (Lautzenhausen)|Frankfurt am Main (Lautzenhausen)|ドイツ|49.946|7.262|EU||Frankfurt-Hahn
+HHN|フランクフルト|Frankfurt am Main (Lautzenhausen)|ドイツ|49.946|7.262|EU||ハーン
 HHQ|Hua Hin|Hua Hin|タイ|12.636|99.951|SEA||Hua Hin
 HHR|Hawthorne|Hawthorne|アメリカ|33.923|-118.335|NA||Jack Northrop Field Hawthorne Municipal
 HHZ|Hikueru|Hikueru|仏領ポリネシア|-17.548|-142.612|OC||Hikueru
-HIA|Huai'an|Huai'an|中国|33.793|119.127|EA||Huai'an Lianshui
+HIA|淮安|Huai'an|中国|33.793|119.127|EA||Huai'an Lianshui
 HIB|Hibbing|Hibbing|アメリカ|47.385|-92.837|NA||Range Regional
 HID|Horn|Horn|オーストラリア|-10.586|142.293|OC||Horn Island
 HII|Lake Havasu City|Lake Havasu City|アメリカ|34.571|-114.358|NA||Lake Havasu City
 HIL|Shilavo|Shilavo|エチオピア|6.078|44.764|AF||Shilavo
 HIN|Sacheon|Sacheon|韓国|35.089|128.072|EA||Sacheon Airport / Sacheon Air Base
-HIR|Honiara|Honiara|ソロモン諸島|-9.428|160.055|OC||Honiara
+HIR|ホニアラ|Honiara|ソロモン諸島|-9.428|160.055|OC||Honiara
 HJB|Hejing|Hejing|中国|42.976|83.996|EA||Hejing Bayinbuluke
 HJJ|Huaihua|Huaihua|中国|27.443|109.705|EA||Huaihua Zhijiang
 HJR|Khajuraho|Khajuraho|インド|24.817|79.919|SA||Khajuraho
 HKK|Hokitika Airfield|Hokitika Airfield|ニュージーランド|-42.714|170.985|OC||Hokitika Airfield
 HKN|Kimbe|Kimbe|パプアニューギニア|-5.464|150.407|OC||Hoskins
-HLA|Johannesburg|Johannesburg|南アフリカ|-25.939|27.927|AF||Lanseria
-HLD|Hailar|Hailar|中国|49.209|119.822|EA||Hulunbuir Hailar
+HLA|ヨハネスブルグ|Johannesburg|南アフリカ|-25.939|27.927|AF||ランセリア
+HLD|ハイラル|Hailar|中国|49.209|119.822|EA||Hulunbuir Hailar
 HLE|Jamestown|Jamestown|セントヘレナ|-15.959|-5.646|AF||Saint Helena
 HLH|Ulanhot|Ulanhot|中国|46.195|122.008|EA||Ulanhot Yilelite
 HLN|Helena|Helena|アメリカ|46.607|-111.983|NA||Helena Regional
-HLP|Jakarta|Jakarta|インドネシア|-6.267|106.890|SEA||Halim Perdanakusuma
+HLP|ジャカルタ|Jakarta|インドネシア|-6.267|106.890|SEA|JKT|ハリム
 HLZ|Hamilton|Hamilton|ニュージーランド|-37.867|175.332|OC||Hamilton
 HMA|Khanty-Mansiysk|Khanty-Mansiysk|ロシア|61.029|69.086|EA||Khanty Mansiysk
 HMB|Suhaj|Suhaj|エジプト|26.343|31.743|AF||Suhaj
 HME|Hassi Messaoud|Hassi Messaoud|アルジェリア|31.673|6.140|AF||Hassi Messaoud-Oued Irara Krim Belkacem
 HMI|Hami|Hami|中国|42.841|93.669|EA||Hami
-HMO|Hermosillo|Hermosillo|メキシコ|29.093|-111.053|LA||General Ignacio L. Pesqueira
+HMO|エルモシージョ|Hermosillo|メキシコ|29.093|-111.053|LA||General Ignacio L. Pesqueira
 HMS|Muara Teweh|Muara Teweh|インドネシア|-1.026|114.929|SEA||Haji Muhammad Sidik
 HMV|Hemavan|Hemavan|スウェーデン|65.806|15.083|EU||Hemavan
 HNH|Hoonah|Hoonah|アメリカ|58.096|-135.410|NA||Hoonah
@@ -1132,7 +1132,7 @@ HNS|Haines|Haines|アメリカ|59.244|-135.524|NA||Haines
 HNY|Hengyang|Hengyang|中国|26.722|112.618|EA||Hengyang Nanyue
 HOB|Hobbs|Hobbs|アメリカ|32.688|-103.217|NA||Lea County Regional
 HOF|Hofuf|Hofuf|サウジアラビア|25.285|49.485|ME||Al-Ahsa
-HOG|Holguin|Holguin|キューバ|20.785|-76.316|LA||Frank Pais
+HOG|オルギン|Holguin|キューバ|20.785|-76.316|LA||Frank Pais
 HOI|Otepa|Otepa|仏領ポリネシア|-18.075|-140.946|OC||Hao
 HOK|Lajamanu|Lajamanu|オーストラリア|-18.337|130.638|OC||Hooker Creek
 HOM|Homer|Homer|アメリカ|59.644|-151.479|NA||Homer
@@ -1152,7 +1152,7 @@ HRO|Harrison|Harrison|アメリカ|36.262|-93.155|NA||Boone County
 HSA|Turkıstan|Turkıstan|カザフスタン|43.311|68.550|SA||Hazrat Sultan
 HSC|Shaoguan|Shaoguan|中国|24.979|113.421|EA||Shaoguan Danxia
 HSL|Huslia|Huslia|アメリカ|65.698|-156.351|NA||Huslia
-HSN|Zhoushan|Zhoushan|中国|29.934|122.362|EA||Zhoushan Putuoshan
+HSN|舟山|Zhoushan|中国|29.934|122.362|EA||Zhoushan Putuoshan
 HSR|Rajkot|Rajkot|インド|22.379|71.039|SA||Rajkot
 HSS|Hisar|Hisar|インド|29.186|75.741|SA||Maharaja Agrasen
 HSV|Huntsville|Huntsville|アメリカ|34.636|-86.774|NA||Huntsville
@@ -1166,12 +1166,12 @@ HTY|Antakya|Antakya|トルコ|36.361|36.286|ME||Hatay
 HUE|Akwi|Akwi|エチオピア|13.830|36.882|AF||Humera
 HUG|Huehuetenango|Huehuetenango|グアテマラ|15.317|-91.506|LA||Huehuetenango
 HUH|Fare|Fare|仏領ポリネシア|-16.687|-151.022|OC||Huahine-Fare
-HUI|Huế|Huế|ベトナム|16.401|107.704|SEA||Phu Bai
-HUN|Hualien City|Hualien City|台湾|24.023|121.618|EA||Hualien Chiashan
+HUI|フエ|Huế|ベトナム|16.401|107.704|SEA||Phu Bai
+HUN|花蓮|Hualien City|台湾|24.023|121.618|EA||Hualien Chiashan
 HUO|Holingol|Holingol|中国|45.487|119.407|EA||Holingol Huolinhe
 HUS|Hughes|Hughes|アメリカ|66.041|-154.263|NA||Hughes
 HUU|Huánuco|Huánuco|ペルー|-9.879|-76.205|LA||Alferez Fap David Figueroa Fernandini
-HUX|Huatulco|Huatulco|メキシコ|15.775|-96.260|LA||Bahías de Huatulco
+HUX|ウアトゥルコ|Huatulco|メキシコ|15.775|-96.260|LA||Bahías de Huatulco
 HUY|Grimsby, Lincolnshire|Grimsby, Lincolnshire|イギリス|53.576|-0.350|EU||Humberside
 HUZ|Huizhou (Pingtan)|Huizhou (Pingtan)|中国|23.050|114.600|EA||Huizhou Pingtan
 HVB|Hervey Bay|Hervey Bay|オーストラリア|-25.320|152.881|OC||Hervey Bay
@@ -1193,7 +1193,7 @@ IAM|In Aménas|In Aménas|アルジェリア|28.052|9.643|AF||Zarzaitine - In Am
 IAN|Kiana|Kiana|アメリカ|66.976|-160.439|NA||Bob Baker Memorial
 IAO|Del Carmen|Del Carmen|フィリピン|9.859|126.014|SEA||Siargao
 IAR|Tunoshna|Tunoshna|ロシア|57.561|40.157|EU||Golden Ring Yaroslavl
-IAS|Iaşi|Iaşi|ルーマニア|47.180|27.621|EU||Iaşi
+IAS|ヤシ|Iaşi|ルーマニア|47.180|27.621|EU||Iaşi
 IBA|Ibadan|Ibadan|ナイジェリア|7.362|3.978|AF||Ibadan
 IBB|Puerto Villamil|Puerto Villamil|エクアドル|-0.943|-90.953|LA||General Villamil
 IBE|Ibagué|Ibagué|コロンビア|4.422|-75.133|LA||Perales
@@ -1201,10 +1201,10 @@ ICC|Isla de Coche|Isla de Coche|ベネズエラ|10.794|-63.982|LA||Andrés Migue
 ICI|Cicia|Cicia|フィジー|-17.743|-179.342|OC||Cicia
 ICT|Wichita|Wichita|アメリカ|37.650|-97.429|NA||Wichita Dwight D. Eisenhower National
 IDA|Idaho Falls|Idaho Falls|アメリカ|43.515|-112.071|NA||Idaho Falls Regional
-IDR|Indore|Indore|インド|22.721|75.801|SA||Devi Ahilya Bai Holkar
+IDR|インドール|Indore|インド|22.721|75.801|SA||Devi Ahilya Bai Holkar
 IEG|Nowe Kramsko|Nowe Kramsko|ポーランド|52.139|15.799|EU||Zielona Góra-Babimost
 IFJ|Ísafjörður|Ísafjörður|アイスランド|66.058|-23.135|EU||Ísafjörður
-IFN|Isfahan|Isfahan|イラン|32.755|51.884|ME||Isfahan Shahid Beheshti
+IFN|イスファハン|Isfahan|イラン|32.755|51.884|ME||Isfahan Shahid Beheshti
 IGA|Matthew Town|Matthew Town|バハマ|20.975|-73.667|LA||Inagua
 IGD|Iğdır|Iğdır|トルコ|39.977|43.877|ME||Iğdır
 IGG|Igiugig|Igiugig|アメリカ|59.324|-155.902|NA||Igiugig
@@ -1215,14 +1215,14 @@ IKG|Karakol|Karakol|キルギス|42.508|78.408|SA||Karakol
 IKI|壱岐|Iki|日本|33.749|129.785|EA||
 IKO|Nikolski|Nikolski|アメリカ|52.942|-168.849|NA||Nikolski Air Station
 IKS|Tiksi|Tiksi|ロシア|71.698|128.903|EA||Tiksi
-IKT|Irkutsk|Irkutsk|ロシア|52.267|104.396|EA||Irkutsk
+IKT|イルクーツク|Irkutsk|ロシア|52.267|104.396|EA||Irkutsk
 IKU|Tamchy|Tamchy|キルギス|42.586|76.701|SA||Issyk-Kul
 ILD|Lleida|Lleida|スペイン|41.728|0.535|EU||Lleida-Alguaire
 ILF|Ilford|Ilford|カナダ|56.052|-95.619|NA||Ilford
 ILG|Wilmington|Wilmington|アメリカ|39.679|-75.606|NA||Wilmington
 ILI|Iliamna|Iliamna|アメリカ|59.754|-154.911|NA||Iliamna
 ILM|Wilmington|Wilmington|アメリカ|34.272|-77.905|NA||Wilmington
-ILO|Cabatuan|Cabatuan|フィリピン|10.833|122.493|SEA||Iloilo
+ILO|イロイロ|Cabatuan|フィリピン|10.833|122.493|SEA||Iloilo
 ILP|Île des Pins|Île des Pins|ニューカレドニア|-22.589|167.456|OC||Île des Pins
 ILQ|Ilo|Ilo|ペルー|-17.695|-71.344|LA||General Jorge Fernandez Maldon
 ILR|Ilorin/Ogbomosho|Ilorin/Ogbomosho|ナイジェリア|8.440|4.494|AF||General Tunde Idiagbon
@@ -1233,12 +1233,12 @@ IMK|Simikot|Simikot|ネパール|29.971|81.819|SA||Simikot
 IMP|Imperatriz|Imperatriz|ブラジル|-5.531|-47.460|LA||Prefeito Renato Moreira
 IMT|Kingsford|Kingsford|アメリカ|45.819|-88.115|NA||Ford
 INB|Independence|Independence|ベリーズ|16.535|-88.442|LA||Independence
-INC|Yinchuan|Yinchuan|中国|38.323|106.393|EA||Yinchuan Hedong
-IND|Indianapolis|Indianapolis|アメリカ|39.717|-86.294|NA||Indianapolis
+INC|銀川|Yinchuan|中国|38.323|106.393|EA||Yinchuan Hedong
+IND|インディアナポリス|Indianapolis|アメリカ|39.717|-86.294|NA||Indianapolis
 INH|Inhambane|Inhambane|モザンビーク|-23.876|35.409|AF||Inhambane
-INI|Niš|Niš|セルビア|43.337|21.856|EU||Niš Constantine the Great
+INI|ニシュ|Niš|セルビア|43.337|21.856|EU||Niš Constantine the Great
 INL|International Falls|International Falls|アメリカ|48.566|-93.403|NA||Falls
-INN|Innsbruck|Innsbruck|オーストリア|47.260|11.344|EU||Innsbruck
+INN|インスブルック|Innsbruck|オーストリア|47.260|11.344|EU||Innsbruck
 INO|Inongo|Inongo|コンゴ民主共和国(キンシャサ)|-1.947|18.286|AF||Inongo
 INQ|Inis Oírr|Inis Oírr|アイルランド|53.065|-9.511|EU||Inisheer Aerodrome
 INU|Yaren|Yaren|ナウル|-0.548|166.920|OC||Nauru
@@ -1248,7 +1248,7 @@ IOA|Ioannina|Ioannina|ギリシャ|39.696|20.823|EU||Ioannina King Pyrrhus Natio
 IOM|Castletown, Rushen|Castletown, Rushen|マン島|54.083|-4.624|EU||Isle of Man
 IOR|Inis Mór|Inis Mór|アイルランド|53.107|-9.654|EU||Inishmore Aerodrome
 IOS|Ilhéus|Ilhéus|ブラジル|-14.816|-39.033|LA||Bahia - Jorge Amado
-IPH|Ipoh|Ipoh|マレーシア|4.567|101.092|SEA||Sultan Azlan Shah
+IPH|イポー|Ipoh|マレーシア|4.567|101.092|SEA||Sultan Azlan Shah
 IPI|Ipiales|Ipiales|コロンビア|0.862|-77.672|LA||San Luis
 IPL|Imperial|Imperial|アメリカ|32.835|-115.574|NA||Imperial County
 IPN|Ipatinga|Ipatinga|ブラジル|-19.471|-42.488|LA||Usiminas
@@ -1256,7 +1256,7 @@ IPT|Williamsport|Williamsport|アメリカ|41.242|-76.922|NA||Williamsport Regio
 IQM|Qiemo|Qiemo|中国|38.235|85.465|EA||Qiemo Yudu
 IQN|Qingyang (Xifeng)|Qingyang (Xifeng)|中国|35.803|107.599|EA||Qingyang Xifeng
 IQQ|Iquique|Iquique|チリ|-20.536|-70.181|LA||Diego Aracena
-IQT|Iquitos|Iquitos|ペルー|-3.785|-73.309|LA||Coronel FAP Francisco Secada Vignetta
+IQT|イキトス|Iquitos|ペルー|-3.785|-73.309|LA||Coronel FAP Francisco Secada Vignetta
 IRA|Kirakira|Kirakira|ソロモン諸島|-10.450|161.898|OC||Ngorangora
 IRC|Circle|Circle|アメリカ|65.828|-144.076|NA||Circle City (New)
 IRG|Lockhart River|Lockhart River|オーストラリア|-12.787|143.305|OC||Lockhart River
@@ -1275,16 +1275,16 @@ ITH|Ithaca|Ithaca|アメリカ|42.491|-76.458|NA||Ithaca Tompkins Regional
 ITU|Kurilsk|Kurilsk|ロシア|45.256|147.955|EA||Iturup
 IUE|Alofi|Alofi|ニウエ|-19.080|-169.923|OC||Niue
 IVC|Invercargill|Invercargill|ニュージーランド|-46.412|168.313|OC||Invercargill
-IVL|Ivalo|Ivalo|フィンランド|68.607|27.405|EU||Ivalo
+IVL|イヴァロ|Ivalo|フィンランド|68.607|27.405|EU||Ivalo
 IWA|Ivanovo|Ivanovo|ロシア|56.939|40.941|EU||Ivanovo South
 IWD|Ironwood|Ironwood|アメリカ|46.525|-90.132|NA||Gogebic Iron County
 IWJ|石見|Masuda|日本|34.676|131.790|EA||萩・石見
 IWK|岩国|Iwakuni|日本|34.146|132.247|EA||
 IXA|Agartala|Agartala|インド|23.887|91.240|SA||Agartala - Maharaja Bir Bikram
-IXB|Siliguri|Siliguri|インド|26.681|88.329|SA||Bagdogra
-IXC|Chandigarh|Chandigarh|インド|30.674|76.788|SA||Shaheed Bhagat Singh
+IXB|シリグリ|Siliguri|インド|26.681|88.329|SA||Bagdogra
+IXC|チャンディーガル|Chandigarh|インド|30.674|76.788|SA||Shaheed Bhagat Singh
 IXD|Allahabad|Allahabad|インド|25.440|81.734|SA||Prayagraj
-IXE|Mangaluru|Mangaluru|インド|12.955|74.887|SA||Mangaluru
+IXE|マンガロール|Mangaluru|インド|12.955|74.887|SA||Mangaluru
 IXG|Belgaum|Belgaum|インド|15.859|74.618|SA||Belagavi
 IXI|Lilabari|Lilabari|インド|27.296|94.097|SA||Lilabari North Lakhimpur
 IXJ|Jammu|Jammu|インド|32.689|74.838|SA||Jammu
@@ -1296,16 +1296,16 @@ IXR|Ranchi|Ranchi|インド|23.314|85.322|SA||Birsa Munda
 IXS|Silchar|Silchar|インド|24.913|92.979|SA||Silchar
 IXU|Aurangabad|Aurangabad|インド|19.863|75.396|SA||Aurangabad
 IXY|Kandla|Kandla|インド|23.113|70.100|SA||Kandla
-IXZ|Port Blair|Port Blair|インド|11.640|92.729|SA||Veer Savarkar International Airport / INS Utkrosh
+IXZ|ポートブレア|Port Blair|インド|11.640|92.729|SA||Veer Savarkar International Airport / INS Utkrosh
 IZA|Juiz de Fora|Juiz de Fora|ブラジル|-21.513|-43.173|LA||Presidente Itamar Franco
 IZT|Ixtepec|Ixtepec|メキシコ|16.446|-95.094|LA||General Antonio Cárdenas Rodríguez National Airport / Ixtepec Air Base
 JAC|Jackson|Jackson|アメリカ|43.607|-110.738|NA||Jackson Hole
 JAE|Jaén|Jaén|ペルー|-5.592|-78.774|LA||Shumba
-JAF|Jaffna|Jaffna|スリランカ|9.792|80.070|SA||Jaffna
+JAF|ジャフナ|Jaffna|スリランカ|9.792|80.070|SA||Jaffna
 JAN|Jackson|Jackson|アメリカ|32.311|-90.076|NA||Jackson-Medgar Wiley Evers
 JAU|Jauja|Jauja|ペルー|-11.783|-75.473|LA||Francisco Carle
 JAV|Ilulissat|Ilulissat|グリーンランド|69.246|-51.052|NA||Ilulissat
-JAX|Jacksonville|Jacksonville|アメリカ|30.492|-81.688|NA||Jacksonville
+JAX|ジャクソンビル|Jacksonville|アメリカ|30.492|-81.688|NA||Jacksonville
 JBB|Jember|Jember|インドネシア|-8.242|113.693|SEA||Notohadinegoro
 JBK|Qitai|Qitai|中国|44.166|89.550|EA||Qitai Jiangbulake
 JBQ|La Isabela|La Isabela|ドミニカ共和国|18.573|-69.986|LA||La Isabela
@@ -1324,12 +1324,12 @@ JFR|Paamiut|Paamiut|グリーンランド|62.015|-49.671|NA||Paamiut
 JGA|Jamnagar|Jamnagar|インド|22.465|70.013|SA||Jamnagar
 JGB|Jagdalpur|Jagdalpur|インド|19.074|82.037|SA||Jagdalpur
 JGD|Jiagedaqi|Jiagedaqi|中国|50.371|124.118|EA||Daxing'anling Elunchun
-JGN|Jiayuguan|Jiayuguan|中国|39.859|98.339|EA||Jiayuguan
+JGN|嘉峪関|Jiayuguan|中国|39.859|98.339|EA||Jiayuguan
 JGS|Ji'an|Ji'an|中国|26.857|114.737|EA||Jinggangshan
-JHG|Jinghong (Gasa)|Jinghong (Gasa)|中国|21.975|100.762|EA||Xishuangbanna Gasa
+JHG|景洪|Jinghong (Gasa)|中国|21.975|100.762|EA||Xishuangbanna Gasa
 JHM|Lahaina|Lahaina|アメリカ(ハワイ)|20.963|-156.673|OC||Kapalua
 JHS|Sisimiut|Sisimiut|グリーンランド|66.951|-53.729|NA||Sisimiut
-JIB|Djibouti City|Djibouti City|ジブチ|11.547|43.160|AF||Djibouti-Ambouli
+JIB|ジブチ|Djibouti City|ジブチ|11.547|43.160|AF||Djibouti-Ambouli
 JIC|Jinchang|Jinchang|中国|38.542|102.348|EA||Jinchang Jinchuan
 JIJ|Jijiga|Jijiga|エチオピア|9.332|42.912|AF||Gerad Wilwal
 JIK|Ikaria Island|Ikaria Island|ギリシャ|37.683|26.347|EU||Ikaria
@@ -1340,7 +1340,7 @@ JIU|Jiujiang|Jiujiang|中国|29.477|115.801|EA||Jiujiang Lushan
 JJD|Cruz|Cruz|ブラジル|-2.906|-40.357|LA||Comandante Ariston Pessoa
 JJG|Jaguaruna|Jaguaruna|ブラジル|-28.675|-49.060|LA||Humberto Ghizzo Bortoluzzi Regional
 JJM|Meru-Kinna|Meru-Kinna|ケニア|0.165|38.195|AF||Mulika Lodge
-JJN|Quanzhou|Quanzhou|中国|24.796|118.589|EA||Quanzhou Jinjiang
+JJN|泉州|Quanzhou|中国|24.796|118.589|EA||Quanzhou Jinjiang
 JJU|Qaqortoq|Qaqortoq|グリーンランド|60.764|-46.065|NA||Qaqortoq
 JKG|Jönköping|Jönköping|スウェーデン|57.758|14.069|EU||Jönköping
 JKH|Chios Island|Chios Island|ギリシャ|38.343|26.141|EU||Chios Island National
@@ -1363,7 +1363,7 @@ JOG|Yogyakarta|Yogyakarta|インドネシア|-7.788|110.432|SEA||Adisutjipto
 JOI|Joinville|Joinville|ブラジル|-26.225|-48.797|LA||Lauro Carneiro de Loyola
 JOL|Jolo|Jolo|フィリピン|6.054|121.011|SEA||Jolo
 JOS|Jos|Jos|ナイジェリア|9.640|8.869|AF||Yakubu Gowon
-JPA|João Pessoa|João Pessoa|ブラジル|-7.149|-34.951|LA||Presidente Castro Pinto
+JPA|ジョアン・ペソア|João Pessoa|ブラジル|-7.149|-34.951|LA||Presidente Castro Pinto
 JPE|Paragominas|Paragominas|ブラジル|-3.020|-47.316|LA||Nagib Demachki
 JPR|Ji-Paraná|Ji-Paraná|ブラジル|-10.871|-61.847|LA||Ji-Paraná
 JQA|Uummannaq|Uummannaq|グリーンランド|70.734|-52.696|NA||Qaarsut
@@ -1398,7 +1398,7 @@ KAD|Kaduna|Kaduna|ナイジェリア|10.696|7.320|AF||Kaduna
 KAI|Kaieteur Falls|Kaieteur Falls|ガイアナ|5.177|-59.489|LA||Kaieteur
 KAJ|Kajaani|Kajaani|フィンランド|64.285|27.692|EU||Kajaani
 KAL|Kaltag|Kaltag|アメリカ|64.319|-158.742|NA||Kaltag
-KAN|Kano|Kano|ナイジェリア|12.046|8.524|AF||Mallam Aminu Kano
+KAN|カノ|Kano|ナイジェリア|12.046|8.524|AF||Mallam Aminu Kano
 KAO|Kuusamo|Kuusamo|フィンランド|65.988|29.239|EU||Kuusamo
 KAT|Awanui|Awanui|ニュージーランド|-35.070|173.287|OC||Kaitaia
 KAW|Kawthoung|Kawthoung|ミャンマー (ビルマ)|10.049|98.538|SEA||Kawthoung
@@ -1433,20 +1433,20 @@ KFP|False Pass|False Pass|アメリカ|54.848|-163.407|NA||False Pass
 KFS|Kastamonu|Kastamonu|トルコ|41.314|33.796|ME||Kastamonu
 KGA|Kananga|Kananga|コンゴ民主共和国(キンシャサ)|-5.900|22.469|AF||Kananga
 KGC|Kingscote Airport|Kingscote Airport|オーストラリア|-35.714|137.521|OC||Kingscote
-KGD|Kaliningrad|Kaliningrad|ロシア|54.892|20.599|EU||Khrabrovo
+KGD|カリーニングラード|Kaliningrad|ロシア|54.892|20.599|EU||Khrabrovo
 KGE|Kagau Island|Kagau Island|ソロモン諸島|-7.330|157.585|OC||Kaghau
 KGF|Karaganda|Karaganda|カザフスタン|49.671|73.334|SA||Sary-Arka
 KGI|Broadwood|Broadwood|オーストラリア|-30.792|121.465|OC||Kalgoorlie Boulder
 KGK|Koliganek|Koliganek|アメリカ|59.727|-157.259|NA||Koliganek
 KGP|Kogalym|Kogalym|ロシア|62.190|74.534|EA||Kogalym
-KGS|Kos Island|Kos Island|ギリシャ|36.795|27.091|EA||Kos International Airport "Ippokratis"
+KGS|コス島|Kos Island|ギリシャ|36.795|27.091|EA||Kos International Airport "Ippokratis"
 KGT|Garzê (Kangding)|Garzê (Kangding)|中国|30.142|101.739|EA||Kangding
 KGX|Grayling|Grayling|アメリカ|62.895|-160.066|NA||Grayling
 KHD|Khoram Abad Airport|Khoram Abad Airport|イラン|33.435|48.283|ME||Khoram Abad
-KHG|Kashgar|Kashgar|中国|39.542|76.020|EA||Kashgar Laining
+KHG|カシュガル|Kashgar|中国|39.542|76.020|EA||Kashgar Laining
 KHK|Khark|Khark|イラン|29.261|50.322|ME||Khark
 KHM|Kanti|Kanti|ミャンマー (ビルマ)|25.988|95.674|SEA||Kanti
-KHN|Nanchang|Nanchang|中国|28.865|115.903|EA||Nanchang Changbei
+KHN|南昌|Nanchang|中国|28.865|115.903|EA||Nanchang Changbei
 KHS|Khasab|Khasab|オマーン|26.171|56.241|ME||Khasab
 KHT|Khost|Khost|アフガニスタン|33.285|69.807|SA||Khost
 KHV|Khabarovsk|Khabarovsk|ロシア|48.528|135.189|EA||Khabarovsk Novy
@@ -1454,15 +1454,15 @@ KHX|Kihihi|Kihihi|ウガンダ|-0.717|29.700|AF||Savannah Airstrip
 KHZ|Kauehi|Kauehi|仏領ポリネシア|-15.781|-145.128|OC||Kauehi
 KIE|Kieta|Kieta|パプアニューギニア|-6.306|155.728|OC||Aropa
 KIF|Kingfisher Lake|Kingfisher Lake|カナダ|53.013|-89.855|NA||Kingfisher Lake
-KIH|Kish Island|Kish Island|イラン|26.525|53.980|ME||Kish
+KIH|キーシュ島|Kish Island|イラン|26.525|53.980|ME||Kish
 KIK|Kirkuk|Kirkuk|イラク|35.470|44.349|ME||Kirkuk
 KIM|Kimberley|Kimberley|南アフリカ|-28.805|24.765|AF||Kimberley
-KIN|Kingston|Kingston|ジャマイカ|17.936|-76.787|LA||Norman Manley
+KIN|キングストン|Kingston|ジャマイカ|17.936|-76.787|LA||Norman Manley
 KIO|Kili Island|Kili Island|マーシャル諸島|5.644|169.125|OC||Kili
 KIR|Farranfore|Farranfore|アイルランド|52.181|-9.524|EU||Kerry
-KIS|Kisumu|Kisumu|ケニア|-0.086|34.729|AF||Kisumu
+KIS|キスム|Kisumu|ケニア|-0.086|34.729|AF||Kisumu
 KIT|Kithira Island|Kithira Island|ギリシャ|36.274|23.017|EU||Kithira
-KJA|Krasnoyarsk|Krasnoyarsk|ロシア|56.176|92.486|EA||Krasnoyarsk
+KJA|クラスノヤルスク|Krasnoyarsk|ロシア|56.176|92.486|EA||Krasnoyarsk
 KJB|Orvakal|Orvakal|インド|15.716|78.169|SA||Kurnool
 KJH|Kaili  (Huangping)|Kaili  (Huangping)|中国|26.972|107.988|EA||Kaili Huangping
 KJI|Burqin|Burqin|中国|48.222|86.996|EA||Burqin Kanas
@@ -1497,7 +1497,7 @@ KND|Kindu|Kindu|コンゴ民主共和国(キンシャサ)|-2.919|25.915|AF||Kind
 KNG|Kaimana|Kaimana|インドネシア|-3.645|133.695|SEA||Utarom
 KNH|Shang-I|Shang-I|台湾|24.428|118.359|EA||Kinmen
 KNK|Kokhanok|Kokhanok|アメリカ|59.433|-154.802|NA||Kokhanok
-KNO|Beringin|Beringin|インドネシア|3.638|98.871|SEA||Kualanamu
+KNO|メダン|Beringin|インドネシア|3.638|98.871|SEA||Kualanamu
 KNQ|Koné|Koné|ニューカレドニア|-21.054|164.839|OC||Koné
 KNS|King Island Airport|King Island Airport|オーストラリア|-39.877|143.878|OC||King Island
 KNU|Kanpur|Kanpur|インド|26.404|80.410|SA||Kanpur
@@ -1508,7 +1508,7 @@ KOE|Kupang|Kupang|インドネシア|-10.172|123.671|SEA||El Tari
 KOI|Kirkwall, Orkney Islands|Kirkwall, Orkney Islands|イギリス|58.958|-2.905|EU||Kirkwall
 KOK|Kokkola / Kruunupyy|Kokkola / Kruunupyy|フィンランド|63.721|23.143|EU||Kokkola-Pietarsaari
 KOP|Nakhon Phanom|Nakhon Phanom|タイ|17.384|104.643|SEA||Nakhon Phanom
-KOS|Preah Sihanouk|Preah Sihanouk|カンボジア|10.571|103.632|SEA||Sihanouk
+KOS|シアヌークビル|Preah Sihanouk|カンボジア|10.571|103.632|SEA||Sihanouk
 KOT|Kotlik|Kotlik|アメリカ|63.031|-163.533|NA||Kotlik
 KOV|Kokshetau|Kokshetau|カザフスタン|53.329|69.595|SA||Kokshetau
 KOW|Ganzhou|Ganzhou|中国|25.853|114.779|EA||Ganzhou Huangjin
@@ -1527,12 +1527,12 @@ KRE|Kirundo|Kirundo|ブルンジ|-2.545|30.095|AF||Kirundo
 KRF|Nyland|Nyland|スウェーデン|63.049|17.769|EU||Kramfors-Sollefteå Höga Kusten
 KRI|Kikori|Kikori|パプアニューギニア|-7.424|144.250|OC||Kikori
 KRL|Korla|Korla|中国|41.615|86.141|EA||Korla Licheng
-KRN|Kiruna|Kiruna|スウェーデン|67.822|20.337|EU||Kiruna
+KRN|キルナ|Kiruna|スウェーデン|67.822|20.337|EU||Kiruna
 KRO|Kurgan|Kurgan|ロシア|55.475|65.416|EA||Kurgan
 KRP|Karup|Karup|デンマーク|56.297|9.104|EU||Midtjyllands Airport / Air Base Karup
-KRR|Krasnodar|Krasnodar|ロシア|45.034|39.174|EU||Krasnodar Pashkovsky
+KRR|クラスノダール|Krasnodar|ロシア|45.034|39.174|EU||Krasnodar Pashkovsky
 KRS|Kristiansand(Kjevik)|Kristiansand(Kjevik)|ノルウェー|58.204|8.085|EU||Kristiansand
-KRT|Khartoum|Khartoum|スーダン|15.589|32.553|AF||Khartoum
+KRT|ハルツーム|Khartoum|スーダン|15.589|32.553|AF||Khartoum
 KRW|Turkmenbaşy|Turkmenbaşy|トルクメニスタン|40.063|53.005|SA||Turkmenbaşy
 KRY|Karamay|Karamay|中国|45.467|84.953|EA||Karamay
 KSA|Okat|Okat|ミクロネシア連邦|5.357|162.958|OC||Kosrae
@@ -1553,22 +1553,22 @@ KSZ|Kotlas|Kotlas|ロシア|61.236|46.697|EU||Kotlas
 KTA|Karratha|Karratha|オーストラリア|-20.712|116.773|OC||Karratha
 KTD|北大東島|Kitadaitōjima|日本|25.945|131.327|EA||
 KTG|Ketapang|Ketapang|インドネシア|-1.817|109.963|SEA||Rahadi Osman
-KTI|Phnom Penh (Boeng Khyang)|Phnom Penh (Boeng Khyang)|カンボジア|11.360|104.921|SEA||Techo
+KTI|プノンペン|Phnom Penh (Boeng Khyang)|カンボジア|11.360|104.921|SEA||テチョ
 KTN|Ketchikan|Ketchikan|アメリカ|55.356|-131.714|NA||Ketchikan
 KTP|Tinson Pen|Tinson Pen|ジャマイカ|17.989|-76.824|LA||Tinson Pen
 KTS|Brevig Mission|Brevig Mission|アメリカ|65.332|-166.468|NA||Brevig Mission
-KTT|Kittilä|Kittilä|フィンランド|67.701|24.847|EU||Kittilä
-KTW|Katowice|Katowice|ポーランド|50.476|19.081|EU||Katowice Wojciech Korfanty
+KTT|キッティラ|Kittilä|フィンランド|67.701|24.847|EU||Kittilä
+KTW|カトヴィツェ|Katowice|ポーランド|50.476|19.081|EU||Katowice Wojciech Korfanty
 KUA|Kuantan|Kuantan|マレーシア|3.775|103.209|SEA||Kuantan
 KUD|Kudat|Kudat|マレーシア|6.924|116.837|SEA||Kudat
 KUF|Samara|Samara|ロシア|53.505|50.164|EU||Kurumoch
 KUG|Kubin Island|Kubin Island|オーストラリア|-10.226|142.220|OC||Kubin Island
 KUK|Kasigluk|Kasigluk|アメリカ|60.873|-162.525|NA||Kasigluk
 KUM|屋久島|Yakushima|日本|30.386|130.659|EA||
-KUN|Kaunas|Kaunas|リトアニア|54.964|24.086|EU||Kaunas
+KUN|カウナス|Kaunas|リトアニア|54.964|24.086|EU||Kaunas
 KUO|Kuopio / Siilinjärvi|Kuopio / Siilinjärvi|フィンランド|63.007|27.798|EU||Kuopio
 KUS|Kulusuk|Kulusuk|グリーンランド|65.574|-37.124|NA||Kulusuk
-KUT|Kopitnari|Kopitnari|ジョージア|42.177|42.485|ME||David the Builder Kutaisi
+KUT|クタイシ|Kopitnari|ジョージア|42.177|42.485|ME||David the Builder Kutaisi
 KUU|Bhuntar|Bhuntar|インド|31.877|77.154|SA||Kullu Manali
 KUV|Gunsan|Gunsan|韓国|35.904|126.616|EA||Gunsan Airport / Gunsan Air Base
 KVA|Kavala|Kavala|ギリシャ|40.913|24.619|EU||Kavala Alexander the Great
@@ -1581,7 +1581,7 @@ KVO|Kraljevo|Kraljevo|セルビア|43.818|20.587|EU||Morava
 KVX|Kirov|Kirov|ロシア|58.504|49.348|EU||Pobedilovo
 KWA|Kwajalein|Kwajalein|マーシャル諸島|8.720|167.732|OC||Bucholz Army Air Field
 KWB|Karimunjawa|Karimunjawa|インドネシア|-5.801|110.478|SEA||Dewadaru
-KWE|Guiyang (Nanming)|Guiyang (Nanming)|中国|26.542|106.804|EA||Guiyang Longdongbao
+KWE|貴陽|Guiyang (Nanming)|中国|26.542|106.804|EA||Guiyang Longdongbao
 KWJ|Gwangju|Gwangju|韓国|35.123|126.805|EA||Gwangju
 KWK|Kwigillingok|Kwigillingok|アメリカ|59.876|-163.169|NA||Kwigillingok
 KWM|Kowanyama|Kowanyama|オーストラリア|-15.485|141.753|OC||Kowanyama
@@ -1592,7 +1592,7 @@ KXB|Kolaka|Kolaka|インドネシア|-4.338|121.524|SEA||Sangia Nibandera
 KXF|Koro Island|Koro Island|フィジー|-17.346|179.422|OC||Koro Island
 KXK|Komsomolsk-on-Amur|Komsomolsk-on-Amur|ロシア|50.409|136.934|EA||Komsomolsk-on-Amur
 KXO|Kisoro|Kisoro|ウガンダ|-1.284|29.720|AF||Kisoro
-KYA|Konya|Konya|トルコ|37.979|32.562|ME||Konya
+KYA|コンヤ|Konya|トルコ|37.979|32.562|ME||Konya
 KYD|Orchid Island|Orchid Island|台湾|22.027|121.535|EA||Lanyu
 KYK|Karluk|Karluk|アメリカ|57.566|-154.454|NA||Karluk
 KYP|Kyaukpyu|Kyaukpyu|ミャンマー (ビルマ)|19.426|93.535|SEA||Kyaukpyu
@@ -1600,7 +1600,7 @@ KYS|Kayes|Kayes|マリ|14.483|-11.399|AF||Kayes Dag Dag
 KYU|Koyukuk|Koyukuk|アメリカ|64.876|-157.727|NA||Koyukuk
 KYZ|Kyzyl|Kyzyl|ロシア|51.669|94.401|EA||Kyzyl
 KZI|Kozani|Kozani|ギリシャ|40.286|21.841|EU||Kozani National Airport Filippos
-KZN|Kazan|Kazan|ロシア|55.606|49.279|EU||Kazan
+KZN|カザン|Kazan|ロシア|55.606|49.279|EU||Kazan
 KZO|Kyzylorda|Kyzylorda|カザフスタン|44.707|65.592|SA||Korkyt Ata
 KZR|Altıntaş|Altıntaş|トルコ|39.111|30.130|ME||Zafer
 KZS|Kastelorizo Island|Kastelorizo Island|ギリシャ|36.142|29.576|EA||Kastelorizo
@@ -1610,13 +1610,13 @@ LAJ|Lages|Lages|ブラジル|-27.782|-50.282|LA||Lages
 LAK|Aklavik|Aklavik|カナダ|68.223|-135.006|NA||Aklavik/Freddie Carmichael
 LAL|Lakeland|Lakeland|アメリカ|27.989|-82.021|NA||Lakeland Linder
 LAN|Lansing|Lansing|アメリカ|42.778|-84.586|NA||Capital Region
-LAO|Laoag City|Laoag City|フィリピン|18.175|120.531|SEA||Laoag
+LAO|ラオアグ|Laoag City|フィリピン|18.175|120.531|SEA||Laoag
 LAP|La Paz|La Paz|メキシコ|24.072|-110.363|LA||Manuel Márquez de León
 LAQ|Al Albraq|Al Albraq|リビア|32.789|21.955|AF||Al Abraq
 LAR|Laramie|Laramie|アメリカ|41.312|-105.675|NA||Laramie Regional
 LAU|Lamu|Lamu|ケニア|-2.252|40.913|AF||Manda
 LAW|Lawton|Lawton|アメリカ|34.568|-98.417|NA||Lawton Fort Sill Regional
-LBA|Leeds, West Yorkshire|Leeds, West Yorkshire|イギリス|53.866|-1.661|EU||Leeds Bradford
+LBA|リーズ|Leeds, West Yorkshire|イギリス|53.866|-1.661|EU||Leeds Bradford
 LBB|Lubbock|Lubbock|アメリカ|33.664|-101.823|NA||Lubbock Preston Smith
 LBC|Lübeck|Lübeck|ドイツ|53.805|10.719|EU||Lübeck Blankensee
 LBD|Khujand|Khujand|タジキスタン|40.215|69.695|SA||Khujand
@@ -1628,7 +1628,7 @@ LBP|Long Banga|Long Banga|マレーシア|3.202|115.402|SEA||Long Banga
 LBR|Lábrea|Lábrea|ブラジル|-7.279|-64.770|LA||Lábrea
 LBS|Labasa|Labasa|フィジー|-16.467|179.340|OC||Labasa
 LBU|Labuan|Labuan|マレーシア|5.302|115.248|SEA||Labuan
-LBV|Libreville|Libreville|ガボン|0.459|9.412|AF||Libreville Leon M'ba
+LBV|リーブルヴィル|Libreville|ガボン|0.459|9.412|AF||Libreville Leon M'ba
 LBW|Long Bawan|Long Bawan|インドネシア|3.900|115.690|SEA||Yuvai Semaring
 LCE|La Ceiba|La Ceiba|ホンジュラス|15.742|-86.853|LA||Golosón
 LCG|Culleredo|Culleredo|スペイン|43.302|-8.377|EU||A Coruña
@@ -1648,9 +1648,9 @@ LDY|Derry, Derry and Strabane|Derry, Derry and Strabane|イギリス|55.043|-7.1
 LEA|Exmouth|Exmouth|オーストラリア|-22.235|114.090|OC||Learmonth
 LEB|Lebanon|Lebanon|アメリカ|43.626|-72.304|NA||Lebanon Municipal
 LEC|Lençóis|Lençóis|ブラジル|-12.482|-41.277|LA||Coronel Horácio de Mattos
-LED|St. Petersburg|St. Petersburg|ロシア|59.800|30.263|EU||Pulkovo
+LED|サンクトペテルブルク|St. Petersburg|ロシア|59.800|30.263|EU||Pulkovo
 LEI|Almería|Almería|スペイン|36.844|-2.370|EU||Almería
-LEJ|Schkeuditz|Schkeuditz|ドイツ|51.421|12.233|EU||Leipzig/Halle
+LEJ|ライプツィヒ|Schkeuditz|ドイツ|51.421|12.233|EU||Leipzig/Halle
 LEL|Lake Evella Airport|Lake Evella Airport|オーストラリア|-12.499|135.806|OC||Lake Evella
 LEN|La Virgen del Camino|La Virgen del Camino|スペイン|42.591|-5.653|EU||León
 LEQ|Land's End, Cornwall|Land's End, Cornwall|イギリス|50.103|-5.671|EU||Land's End
@@ -1662,8 +1662,8 @@ LEX|Lexington|Lexington|アメリカ|38.035|-84.607|NA||Blue Grass
 LFM|Lamerd|Lamerd|イラン|27.373|53.189|ME||Lamerd
 LFQ|Linfen (Yaodu)|Linfen (Yaodu)|中国|36.133|111.641|EA||Linfen Yaodu
 LFT|Lafayette|Lafayette|アメリカ|30.205|-91.988|NA||Lafayette Regional
-LFW|Lomé|Lomé|トーゴ|6.166|1.255|AF||Lomé–Tokoin
-LGB|Long Beach|Long Beach|アメリカ|33.817|-118.150|NA||Long Beach
+LFW|ロメ|Lomé|トーゴ|6.166|1.255|AF||Lomé–Tokoin
+LGB|ロングビーチ|Long Beach|アメリカ|33.817|-118.150|NA||Long Beach
 LGG|Grâce-Hollogne|Grâce-Hollogne|ベルギー|50.639|5.444|EU||Liège
 LGI|Deadman's Cay|Deadman's Cay|バハマ|23.179|-75.094|LA||Deadman's Cay
 LGL|Long Datih|Long Datih|マレーシア|3.421|115.154|SEA||Long Lellang
@@ -1671,29 +1671,29 @@ LGZ|Shannan|Shannan|中国|28.422|92.348|EA||Shannan Longzi
 LHG|Lightning Ridge Airport|Lightning Ridge Airport|オーストラリア|-29.453|147.977|OC||Lightning Ridge
 LHL|Lachin|Lachin|アゼルバイジャン|39.884|46.363|ME||Lachin
 LHS|Las Heras|Las Heras|アルゼンチン|-46.539|-68.965|LA||Las Heras
-LHW|Lanzhou (Yongdeng)|Lanzhou (Yongdeng)|中国|36.515|103.620|EA||Lanzhou Zhongchuan
+LHW|蘭州|Lanzhou (Yongdeng)|中国|36.515|103.620|EA||Lanzhou Zhongchuan
 LIF|Lifou|Lifou|ニューカレドニア|-20.775|167.239|OC||Lifou
 LIG|Limoges/Bellegarde|Limoges/Bellegarde|フランス|45.863|1.179|EU||Limoges
 LIK|Likiep Island|Likiep Island|マーシャル諸島|9.823|169.308|OC||Likiep
-LIL|Lesquin|Lesquin|フランス|50.567|3.102|EU||Lille
+LIL|リール|Lesquin|フランス|50.567|3.102|EU||Lille
 LIO|Limón|Limón|コスタリカ|9.958|-83.022|LA||Limón
 LIT|Little Rock|Little Rock|アメリカ|34.729|-92.224|NA||Bill & Hillary Clinton National Airport/Adams Field
 LIW|Loikaw|Loikaw|ミャンマー (ビルマ)|19.691|97.215|SEA||Loikaw
-LJG|Lijiang|Lijiang|中国|26.677|100.245|EA||Lijiang Sanyi
+LJG|麗江|Lijiang|中国|26.677|100.245|EA||Lijiang Sanyi
 LKA|Tiwatobi|Tiwatobi|インドネシア|-8.274|123.002|SEA||Larantuka Gewayentana
 LKB|Lakeba Island|Lakeba Island|フィジー|-18.199|-178.817|OC||Lakeba Island
 LKI|Lubang|Lubang|インドネシア|2.411|96.328|SEA||Lasikin
 LKL|Lakselv|Lakselv|ノルウェー|70.069|24.973|EU||Lakselv Airport, Banak
 LKM|Lolak|Lolak|インドネシア|0.889|124.034|SEA||Bolaang Mongondow
 LKN|Leknes|Leknes|ノルウェー|68.152|13.609|EU||Leknes
-LKO|Lucknow|Lucknow|インド|26.761|80.889|SA||Chaudhary Charan Singh
+LKO|ラクナウ|Lucknow|インド|26.761|80.889|SA||Chaudhary Charan Singh
 LLA|Luleå|Luleå|スウェーデン|65.544|22.122|EU||Luleå
 LLB|Qiannan (Libo)|Qiannan (Libo)|中国|25.453|107.962|EA||Libo
 LLF|Yongzhou|Yongzhou|中国|26.339|111.610|EA||Yongzhou Lingling
 LLK|Lankaran|Lankaran|アゼルバイジャン|38.758|48.807|ME||Lankaran
 LLO|Palopo|Palopo|インドネシア|-3.082|120.245|SEA||Bua - Palopo Lagaligo
 LLV|Lüliang|Lüliang|中国|37.683|111.143|EA||Lüliang Dawu
-LLW|Lumbadzi|Lumbadzi|マラウイ|-13.789|33.781|AF||Kamuzu
+LLW|リロングウェ|Lumbadzi|マラウイ|-13.789|33.781|AF||Kamuzu
 LMA|Minchumina|Minchumina|アメリカ|63.886|-152.302|NA||Minchumina
 LMC|La Macarena|La Macarena|コロンビア|2.176|-73.787|LA||La Macarena
 LMM|Los Mochis|Los Mochis|メキシコ|25.686|-109.081|LA||Valle del Fuerte
@@ -1710,7 +1710,7 @@ LNS|Lancaster|Lancaster|アメリカ|40.122|-76.296|NA||Lancaster
 LNU|Malinau|Malinau|インドネシア|3.575|116.620|SEA||Robert Atty Bessing
 LNV|Londolovit|Londolovit|パプアニューギニア|-3.044|152.629|OC||Londolovit
 LNY|Lanai City|Lanai City|アメリカ(ハワイ)|20.786|-156.951|OC||Lanai
-LNZ|Linz|Linz|オーストリア|48.235|14.188|EU||Linz-Hörsching
+LNZ|リンツ|Linz|オーストリア|48.235|14.188|EU||Linz-Hörsching
 LOD|Longana|Longana|バヌアツ|-15.307|167.967|OC||Longana
 LOE|Loei Airport|Loei Airport|タイ|17.439|101.722|SEA||Loei
 LOH|La Toma (Catamayo)|La Toma (Catamayo)|エクアドル|-3.996|-79.372|LA||Ciudad de Catamayo
@@ -1718,7 +1718,7 @@ LOO|Laghouat|Laghouat|アルジェリア|33.764|2.928|AF||Laghouat - Molay Ahmed
 LPD|La Pedrera|La Pedrera|コロンビア|-1.325|-69.581|LA||La Pedrera
 LPF|Liupanshui (Zhongshan)|Liupanshui (Zhongshan)|中国|26.609|104.979|EA||Liupanshui Yuezhao
 LPI|Linköping|Linköping|スウェーデン|58.405|15.684|EU||Linköping City
-LPL|Liverpool|Liverpool|イギリス|53.335|-2.850|EU||Liverpool John Lennon
+LPL|リバプール|Liverpool|イギリス|53.335|-2.850|EU||Liverpool John Lennon
 LPM|Lamap|Lamap|バヌアツ|-16.461|167.829|OC||Lamap
 LPP|Lappeenranta|Lappeenranta|フィンランド|61.045|28.145|EU||Lappeenranta
 LPS|Lopez|Lopez|アメリカ|48.484|-122.938|NA||Lopez Island
@@ -1729,7 +1729,7 @@ LQM|Puerto Leguízamo|Puerto Leguízamo|コロンビア|-0.182|-74.771|LA||Cauca
 LRD|Laredo|Laredo|アメリカ|27.544|-99.462|NA||Laredo
 LRE|Longreach|Longreach|オーストラリア|-23.432|144.277|OC||Longreach
 LRH|La Rochelle|La Rochelle|フランス|46.179|-1.195|EU||La Rochelle Île de Ré
-LRM|La Romana|La Romana|ドミニカ共和国|18.452|-68.911|LA||Casa De Campo
+LRM|ラ・ロマーナ|La Romana|ドミニカ共和国|18.452|-68.911|LA||Casa De Campo
 LRR|Lar|Lar|イラン|27.675|54.383|ME||Lar
 LRS|Leros Island|Leros Island|ギリシャ|37.185|26.800|EU||Leros
 LRU|Las Cruces|Las Cruces|アメリカ|32.289|-106.922|NA||Las Cruces
@@ -1749,7 +1749,7 @@ LTD|Ghadames|Ghadames|リビア|30.145|9.702|AF||Ghadames
 LTI|Altai|Altai|モンゴル|46.376|96.221|EA||Altai
 LTK|Latakia|Latakia|シリア|35.401|35.949|ME||Latakia
 LTM|Lethem|Lethem|ガイアナ|3.373|-59.789|LA||Lethem
-LTO|Loreto|Loreto|メキシコ|25.990|-111.348|LA||Loreto
+LTO|ロレト|Loreto|メキシコ|25.990|-111.348|LA||Loreto
 LTT|Saint-Tropez|Saint-Tropez|フランス|43.205|6.482|EU||La Môle
 LTU|Latur|Latur|インド|18.412|76.465|SA||Murod Kond
 LTX|Latacunga|Latacunga|エクアドル|-0.907|-78.616|LA||Cotopaxi
@@ -1763,7 +1763,7 @@ LUQ|San Luis|San Luis|アルゼンチン|-33.273|-66.356|LA||Brigadier Mayor D C
 LUR|Cape Lisburne|Cape Lisburne|アメリカ|68.875|-166.110|NA||Cape Lisburne LRRS
 LUV|Langgur|Langgur|インドネシア|-5.760|132.759|SEA||Karel Sadsuitubun
 LUZ|Lublin|Lublin|ポーランド|51.240|22.713|EU||Lublin
-LVI|Livingstone|Livingstone|ザンビア|-17.822|25.820|AF||Harry Mwanga Nkumbula
+LVI|リビングストン|Livingstone|ザンビア|-17.822|25.820|AF||Harry Mwanga Nkumbula
 LVO|Laverton|Laverton|オーストラリア|-28.614|122.429|OC||Laverton
 LWB|Lewisburg|Lewisburg|アメリカ|37.858|-80.400|NA||Greenbrier Valley
 LWK|Lerwick, Shetland Islands|Lerwick, Shetland Islands|イギリス|60.192|-1.244|EU||Lerwick / Tingwall
@@ -1772,12 +1772,12 @@ LWS|Lewiston|Lewiston|アメリカ|46.375|-117.015|NA||Lewiston Nez Perce County
 LWY|Lawas|Lawas|マレーシア|4.849|115.408|SEA||Lawas
 LXG|Luang Namtha|Luang Namtha|ラオス|20.967|101.400|SEA||Luang Namtha
 LXS|Limnos Island|Limnos Island|ギリシャ|39.917|25.236|EU||Limnos
-LYA|Luoyang (Laocheng)|Luoyang (Laocheng)|中国|34.741|112.388|EA||Luoyang Beijiao
+LYA|洛陽|Luoyang (Laocheng)|中国|34.741|112.388|EA||Luoyang Beijiao
 LYC|Lycksele|Lycksele|スウェーデン|64.548|18.716|EU||Lycksele
-LYG|Lianyungang|Lianyungang|中国|34.414|119.179|EA||Lianyungang Huaguoshan
+LYG|連雲港|Lianyungang|中国|34.414|119.179|EA||Lianyungang Huaguoshan
 LYH|Lynchburg|Lynchburg|アメリカ|37.327|-79.200|NA||Lynchburg Regional Airport - Preston Glenn Field
 LYI|Linyi (Hedong)|Linyi (Hedong)|中国|35.053|118.412|EA||Linyi Qiyang
-LYP|Faisalabad|Faisalabad|パキスタン|31.365|72.995|SA||Faisalabad
+LYP|ファイサラーバード|Faisalabad|パキスタン|31.365|72.995|SA||Faisalabad
 LYR|Longyearbyen|Longyearbyen|ノルウェー|78.246|15.466|EU||Svalbard Airport, Longyear
 LZG|Nanchong (Langzhong)|Nanchong (Langzhong)|中国|31.502|106.034|EA||Langzhong Gucheng
 LZH|Liuzhou (Liujiang)|Liuzhou (Liujiang)|中国|24.207|109.391|EA||Liuzhou Bailian Airport / Bailian Air Base
@@ -1787,11 +1787,11 @@ LZY|Nyingchi (Mainling)|Nyingchi (Mainling)|中国|29.303|94.335|EA||Nyingchi Ma
 MAB|Marabá|Marabá|ブラジル|-5.369|-49.138|LA||João Correa da Rocha
 MAF|Midland|Midland|アメリカ|31.942|-102.202|NA||Midland International Air and Space Port
 MAG|Madang|Madang|パプアニューギニア|-5.207|145.789|OC||Madang
-MAH|Mahón (Maó)|Mahón (Maó)|スペイン|39.863|4.219|EU||Menorca
+MAH|メノルカ島|Mahón (Maó)|スペイン|39.863|4.219|EU||Menorca
 MAK|Malakal|Malakal|南スーダン|9.559|31.652|AF||Malakal
 MAM|Matamoros|Matamoros|メキシコ|25.770|-97.525|LA||General Servando Canales
 MAQ|Mae Sot Airport|Mae Sot Airport|タイ|16.700|98.545|SEA||Mae Sot
-MAR|Maracaibo|Maracaibo|ベネズエラ|10.558|-71.729|LA||La Chinita
+MAR|マラカイボ|Maracaibo|ベネズエラ|10.558|-71.729|LA||La Chinita
 MAS|Manus Island|Manus Island|パプアニューギニア|-2.062|147.424|OC||Momote
 MAU|Maupiti Airport|Maupiti Airport|仏領ポリネシア|-16.427|-152.244|OC||Maupiti
 MAZ|Mayaguez|Mayaguez|プエルトリコ|18.256|-67.148|LA||Eugenio Maria De Hostos
@@ -1811,23 +1811,23 @@ MCP|Macapá|Macapá|ブラジル|0.051|-51.072|LA||Macapá - Alberto Alcolumbre
 MCV|McArthur River Mine|McArthur River Mine|オーストラリア|-16.442|136.084|OC||McArthur River Mine
 MCW|Mason City|Mason City|アメリカ|43.160|-93.330|NA||Mason City Municipal
 MCX|Makhachkala|Makhachkala|ロシア|42.817|47.652|EU||Makhachkala Uytash
-MCY|Maroochydore|Maroochydore|オーストラリア|-26.593|153.083|OC||Sunshine Coast
-MCZ|Maceió|Maceió|ブラジル|-9.513|-35.792|LA||Zumbi dos Palmares
-MDC|Manado|Manado|インドネシア|1.549|124.926|SEA||Sam Ratulangi
+MCY|サンシャインコースト|Maroochydore|オーストラリア|-26.593|153.083|OC||Sunshine Coast
+MCZ|マセイオ|Maceió|ブラジル|-9.513|-35.792|LA||Zumbi dos Palmares
+MDC|マナド|Manado|インドネシア|1.549|124.926|SEA||Sam Ratulangi
 MDG|Mudanjiang|Mudanjiang|中国|44.525|129.569|EA||Mudanjiang Hailang
 MDI|Makurdi|Makurdi|ナイジェリア|7.704|8.614|AF||Makurdi
 MDK|Mbandaka|Mbandaka|コンゴ民主共和国(キンシャサ)|0.023|18.289|AF||Mbandaka
 MDQ|Mar del Plata|Mar del Plata|アルゼンチン|-37.934|-57.573|LA||Ástor Piazzola
 MDT|Harrisburg|Harrisburg|アメリカ|40.193|-76.762|NA||Harrisburg
 MDU|Mendi|Mendi|パプアニューギニア|-6.148|143.657|OC||Mendi
-MDZ|Mendoza|Mendoza|アルゼンチン|-32.832|-68.793|LA||Governor Francisco Gabrielli
+MDZ|メンドーサ|Mendoza|アルゼンチン|-32.832|-68.793|LA||Governor Francisco Gabrielli
 MEB|Essendon Fields|Essendon Fields|オーストラリア|-37.728|144.902|OC||Melbourne Essendon
 MEC|Manta|Manta|エクアドル|-0.946|-80.679|LA||Eloy Alfaro
 MEE|Maré|Maré|ニューカレドニア|-21.482|168.038|OC||Maré
 MEG|Malanje|Malanje|アンゴラ|-9.525|16.312|AF||Malanje
 MEH|Mehamn|Mehamn|ノルウェー|71.030|27.827|EU||Mehamn
 MEI|Meridian|Meridian|アメリカ|32.333|-88.752|NA||Key Field / Meridian Regional
-MEM|Memphis|Memphis|アメリカ|35.044|-89.976|NA||Frederick W. Smith
+MEM|メンフィス|Memphis|アメリカ|35.044|-89.976|NA||Frederick W. Smith
 MEQ|Kuala Pesisir|Kuala Pesisir|インドネシア|4.041|96.253|SEA||Cut Nyak Dhien
 MFA|Kilindoni|Kilindoni|タンザニア|-7.917|39.669|AF||Mafia
 MFE|McAllen|McAllen|アメリカ|26.176|-98.238|NA||McAllen Miller
@@ -1836,18 +1836,18 @@ MFJ|Moala|Moala|フィジー|-18.567|179.951|OC||Moala
 MFK|Matsu (Beigan)|Matsu (Beigan)|台湾|26.224|120.003|EA||Matsu Beigan
 MFR|Medford|Medford|アメリカ|42.374|-122.873|NA||Rogue Valley International-Medford
 MFU|Mfuwe|Mfuwe|ザンビア|-13.259|31.937|AF||Mfuwe
-MGA|Managua|Managua|ニカラグア|12.142|-86.168|LA||Augusto C. Sandino (Managua)
+MGA|マナグア|Managua|ニカラグア|12.142|-86.168|LA||Augusto C. Sandino (Managua)
 MGB|Mount Gambier|Mount Gambier|オーストラリア|-37.744|140.781|OC||Mount Gambier
 MGC|Michigan City|Michigan City|アメリカ|41.703|-86.821|NA||Michigan City Municipal
 MGF|Maringá|Maringá|ブラジル|-23.476|-52.016|LA||Regional de Maringá - Sílvio Name Júnior
 MGH|Margate|Margate|南アフリカ|-30.857|30.343|AF||Margate
 MGM|Montgomery|Montgomery|アメリカ|32.301|-86.394|NA||Montgomery Regional (Dannelly Field)
-MGQ|Mogadishu|Mogadishu|ソマリア|2.014|45.305|AF||Aden Adde
+MGQ|モガディシュ|Mogadishu|ソマリア|2.014|45.305|AF||Aden Adde
 MGT|Milingimbi Island|Milingimbi Island|オーストラリア|-12.094|134.894|OC||Milingimbi
 MGW|Morgantown|Morgantown|アメリカ|39.643|-79.918|NA||Morgantown Municipal Airport Walter L. (Bill) Hart Field
 MGZ|Mkeik|Mkeik|ミャンマー (ビルマ)|12.440|98.621|SEA||Myeik
 MHC|Dalcahue|Dalcahue|チリ|-42.340|-73.716|LA||Mocopulli
-MHD|Mashhad|Mashhad|イラン|36.235|59.643|ME||Mashhad
+MHD|マシュハド|Mashhad|イラン|36.235|59.643|ME||Mashhad
 MHG|Mannheim|Mannheim|ドイツ|49.473|8.514|EU||Mannheim-City
 MHH|Marsh Harbour|Marsh Harbour|バハマ|26.511|-77.084|LA||Leonard M. Thompson
 MHK|Manhattan|Manhattan|アメリカ|39.141|-96.671|NA||Manhattan Regional
@@ -1856,7 +1856,7 @@ MHQ|Mariehamn|Mariehamn|フィンランド|60.122|19.898|EU||Mariehamn
 MHT|Manchester|Manchester|アメリカ|42.933|-71.436|NA||Manchester-Boston Regional
 MHU|Mount Hotham|Mount Hotham|オーストラリア|-37.048|147.334|OC||Mount Hotham
 MHX|Manihiki Island|Manihiki Island|クック諸島|-10.381|-160.999|OC||Manihiki Island
-MID|Mérida|Mérida|メキシコ|20.930|-89.645|LA||Manuel Crescencio Rejón
+MID|メリダ|Mérida|メキシコ|20.930|-89.645|LA||Manuel Crescencio Rejón
 MIG|Mianyang (Fucheng)|Mianyang (Fucheng)|中国|31.428|104.741|EA||Mianyang Nanjiao
 MII|Marília|Marília|ブラジル|-22.197|-49.926|LA||Frank Miloye Milenkowichi–Marília State
 MIJ|Mili Island|Mili Island|マーシャル諸島|6.085|171.731|OC||Mili Island
@@ -1866,14 +1866,14 @@ MIS|Misima Island|Misima Island|パプアニューギニア|-10.689|152.838|OC||
 MIU|Maiduguri|Maiduguri|ナイジェリア|11.854|13.081|AF||Maiduguri
 MJE|Majkin|Majkin|マーシャル諸島|8.163|168.174|OC||Majkin
 MJF|Mosjøen|Mosjøen|ノルウェー|65.784|13.215|EU||Mosjøen Airport, Kjærstad
-MJI|Tripoli|Tripoli|リビア|32.892|13.288|AF||Mitiga
+MJI|トリポリ|Tripoli|リビア|32.892|13.288|AF||Mitiga
 MJK|Denham|Denham|オーストラリア|-25.897|113.576|OC||Shark Bay
 MJM|Mbuji Mayi|Mbuji Mayi|コンゴ民主共和国(キンシャサ)|-6.121|23.569|AF||Mbuji Mayi
 MJN|Mahajanga|Mahajanga|マダガスカル|-15.667|46.351|AF||Amborovy
 MJT|Mytilene|Mytilene|ギリシャ|39.057|26.599|EU||Mytilene
 MJY|Motygino|Motygino|ロシア|58.181|94.745|EA||Motygino
 MJZ|Mirny|Mirny|ロシア|62.535|114.039|EA||Mirny
-MKE|Milwaukee|Milwaukee|アメリカ|42.947|-87.897|NA||General Mitchell
+MKE|ミルウォーキー|Milwaukee|アメリカ|42.947|-87.897|NA||General Mitchell
 MKG|Muskegon|Muskegon|アメリカ|43.169|-86.238|NA||Muskegon County
 MKK|Kaunakakai|Kaunakakai|アメリカ(ハワイ)|21.153|-157.096|OC||Molokai
 MKL|Jackson|Jackson|アメリカ|35.600|-88.916|NA||McKellar-Sipes Regional
@@ -1889,7 +1889,7 @@ MLB|Melbourne|Melbourne|アメリカ|28.102|-80.641|NA||Melbourne Orlando
 MLG|Malang|Malang|インドネシア|-7.929|112.714|SEA||Abdul Rachman Saleh
 MLI|Moline|Moline|アメリカ|41.449|-90.507|NA||Quad City
 MLL|Marshall|Marshall|アメリカ|61.864|-162.026|NA||Marshall Don Hunter Sr
-MLM|Morelia|Morelia|メキシコ|19.850|-101.025|LA||General Francisco J. Mujica
+MLM|モレリア|Morelia|メキシコ|19.850|-101.025|LA||General Francisco J. Mujica
 MLN|Melilla|Melilla|スペイン|35.280|-2.956|AF||Melilla
 MLO|Milos Island|Milos Island|ギリシャ|36.697|24.477|EU||Milos
 MLU|Monroe|Monroe|アメリカ|32.511|-92.038|NA||Monroe Regional
@@ -1902,7 +1902,7 @@ MMG|Mount Magnet Airport|Mount Magnet Airport|オーストラリア|-28.116|117.
 MMH|Mammoth Lakes|Mammoth Lakes|アメリカ|37.625|-118.843|NA||Mammoth Yosemite
 MMK|Murmansk|Murmansk|ロシア|68.782|32.751|EU||Emperor Nicholas II Murmansk
 MMO|Vila do Maio|Vila do Maio|カーボベルデ|15.156|-23.214|AF||Maio
-MMX|Malmö|Malmö|スウェーデン|55.536|13.376|EU||Malmö Sturup
+MMX|マルメ|Malmö|スウェーデン|55.536|13.376|EU||Malmö Sturup
 MNC|Nacala|Nacala|モザンビーク|-14.488|40.712|AF||Nacala
 MNF|Mana Island|Mana Island|フィジー|-17.673|177.099|OC||Mana Island
 MNG|Maningrida|Maningrida|オーストラリア|-12.056|134.234|OC||Maningrida
@@ -1928,8 +1928,8 @@ MOZ|Moorea-Maiao|Moorea-Maiao|仏領ポリネシア|-17.490|-149.762|OC||Moorea 
 MPA|Mpacha|Mpacha|ナミビア|-17.634|24.177|AF||Katima Mulilo
 MPC|Muko Muko|Muko Muko|インドネシア|-2.541|101.088|SEA||Muko Muko
 MPH|Caticlan|Caticlan|フィリピン|11.925|121.954|SEA||Godofredo P. Ramos
-MPL|Montpellier/Méditerranée|Montpellier/Méditerranée|フランス|43.576|3.963|EU||Montpellier-Méditerranée
-MPM|Maputo|Maputo|モザンビーク|-25.921|32.573|AF||Maputo
+MPL|モンペリエ|Montpellier/Méditerranée|フランス|43.576|3.963|EU||Montpellier-Méditerranée
+MPM|マプト|Maputo|モザンビーク|-25.921|32.573|AF||Maputo
 MPN|Mount Pleasant|Mount Pleasant|フォークランド諸島|-51.823|-58.446|LA||Mount Pleasant Airport / RAF Mount Pleasant
 MPY|Maripasoula|Maripasoula|仏領ギアナ|3.656|-54.039|LA||Maripasoula
 MQC|Miquelon|Miquelon|サンピエール島・ミクロン島|47.096|-56.380|NA||Miquelon
@@ -1938,7 +1938,7 @@ MQJ|Khonuu|Khonuu|ロシア|66.451|143.262|EA||Moma
 MQL|Mildura|Mildura|オーストラリア|-34.229|142.086|OC||Mildura
 MQM|Mardin|Mardin|トルコ|37.223|40.632|ME||Mardin
 MQN|Mo i Rana|Mo i Rana|ノルウェー|66.364|14.301|EU||Mo i Rana Airport, Røssvoll
-MQP|Mbombela|Mbombela|南アフリカ|-25.383|31.105|AF||Kruger Mpumalanga
+MQP|クルーガー|Mbombela|南アフリカ|-25.383|31.105|AF||ネルスプリット
 MQS|Lovell|Lovell|セントビンセント及びグレナディーン諸島|12.888|-61.180|LA||Mustique
 MQT|Gwinn|Gwinn|アメリカ|46.351|-87.396|NA||Marquette Sawyer Regional
 MQX|Mekele|Mekele|エチオピア|13.467|39.534|AF||Mekele Alula Aba Nega
@@ -1954,7 +1954,7 @@ MSJ|三沢|Misawa|日本|40.703|141.368|EA||
 MSL|Muscle Shoals|Muscle Shoals|アメリカ|34.745|-87.613|NA||Northwest Alabama Regional
 MSN|Madison|Madison|アメリカ|43.140|-89.338|NA||Dane County Regional Truax Field
 MSO|Missoula|Missoula|アメリカ|46.916|-114.091|NA||Missoula Montana
-MSQ|Minsk|Minsk|ベラルーシ|53.888|28.040|EU||Minsk National
+MSQ|ミンスク|Minsk|ベラルーシ|53.888|28.040|EU||Minsk National
 MSR|Muş|Muş|トルコ|38.748|41.661|ME||Muş
 MSS|Massena|Massena|アメリカ|44.936|-74.844|NA||Massena International Airport Richards Field
 MST|Maastricht|Maastricht|オランダ|50.911|5.769|EU||Maastricht Aachen
@@ -1966,13 +1966,13 @@ MTP|Montauk|Montauk|アメリカ|41.077|-71.921|NA||Montauk
 MTR|Montería|Montería|コロンビア|8.824|-75.826|LA||Los Garzones
 MTT|Cosoleacaque|Cosoleacaque|メキシコ|18.103|-94.581|LA||Minatitlán/Coatzacoalcos
 MUA|Munda|Munda|ソロモン諸島|-8.328|157.263|OC||Munda
-MUB|Maun|Maun|ボツワナ|-19.970|23.431|AF||Maun
+MUB|マウン|Maun|ボツワナ|-19.970|23.431|AF||Maun
 MUE|Waimea (Kamuela)|Waimea (Kamuela)|アメリカ(ハワイ)|20.001|-155.668|OC||Waimea Kohala
 MUH|Marsa Matruh|Marsa Matruh|エジプト|31.324|27.222|AF||Mersa Matruh
 MUK|Mauke Island|Mauke Island|クック諸島|-20.136|-157.345|OC||Mauke
 MUN|Maturín|Maturín|ベネズエラ|9.749|-63.153|LA||José Tadeo Monagas
 MUR|Marudi|Marudi|マレーシア|4.179|114.330|SEA||Marudi
-MUX|Multan|Multan|パキスタン|30.203|71.419|SA||Multan
+MUX|ムルターン|Multan|パキスタン|30.203|71.419|SA||Multan
 MUZ|Musoma|Musoma|タンザニア|-1.503|33.802|AF||Musoma
 MVB|Franceville|Franceville|ガボン|-1.656|13.438|AF||M'Vengue El Hadj Omar Bongo Ondimba
 MVF|Mossoró|Mossoró|ブラジル|-5.202|-37.364|LA||Dix-Sept Rosado
@@ -1984,8 +1984,8 @@ MVY|Martha's Vineyard|Martha's Vineyard|アメリカ|41.393|-70.614|NA||Martha's
 MWA|Marion|Marion|アメリカ|37.751|-89.017|NA||Veterans Airport of Southern Illinois
 MWL|Mineral Wells|Mineral Wells|アメリカ|32.782|-98.060|NA||Mineral Wells Regional
 MWQ|Magway|Magway|ミャンマー (ビルマ)|20.166|94.941|SEA||Magway
-MWX|Muan (Piseo-ri)|Muan (Piseo-ri)|韓国|34.991|126.383|EA||Muan
-MWZ|Mwanza|Mwanza|タンザニア|-2.447|32.936|AF||Mwanza
+MWX|務安|Muan (Piseo-ri)|韓国|34.991|126.383|EA||Muan
+MWZ|ムワンザ|Mwanza|タンザニア|-2.447|32.936|AF||Mwanza
 MXH|Moro|Moro|パプアニューギニア|-6.363|143.238|OC||Moro
 MXL|Mexicali|Mexicali|メキシコ|32.631|-115.243|LA||General Rodolfo Sánchez Taboada
 MXV|Mörön|Mörön|モンゴル|49.664|100.100|EA||Mörön
@@ -2001,12 +2001,12 @@ MYK|May Creek|May Creek|アメリカ|61.336|-142.687|NA||May Creek
 MYL|McCall|McCall|アメリカ|44.889|-116.101|NA||McCall Municipal
 MYP|Mary|Mary|トルクメニスタン|37.624|61.896|SA||Mary
 MYQ|Mysore|Mysore|インド|12.230|76.654|SA||Mysore
-MYR|Myrtle Beach|Myrtle Beach|アメリカ|33.680|-78.928|NA||Myrtle Beach
+MYR|マートルビーチ|Myrtle Beach|アメリカ|33.680|-78.928|NA||Myrtle Beach
 MYT|Myitkyina|Myitkyina|ミャンマー (ビルマ)|25.384|97.352|SEA||Myitkyina
 MYU|Mekoryuk|Mekoryuk|アメリカ|60.372|-166.270|NA||Mekoryuk
 MYW|Mtwara|Mtwara|タンザニア|-10.336|40.182|AF||Mtwara
 MYY|Miri|Miri|マレーシア|4.322|113.987|SEA||Miri
-MZG|Huxi|Huxi|台湾|23.569|119.628|EA||Penghu Magong
+MZG|澎湖|Huxi|台湾|23.569|119.628|EA||Penghu Magong
 MZH|Amasya|Amasya|トルコ|40.829|35.522|ME||Amasya Merzifon
 MZI|Sévaré|Sévaré|マリ|14.513|-4.080|AF||Mopti
 MZL|Manizales|Manizales|コロンビア|5.030|-75.465|LA||La Nubia
@@ -2014,34 +2014,34 @@ MZO|Manzanillo|Manzanillo|キューバ|20.289|-77.088|LA||Sierra Maestra
 MZQ|Mkuze|Mkuze|南アフリカ|-27.626|32.044|AF||Mkuze
 MZR|Mazar-i-Sharif|Mazar-i-Sharif|アフガニスタン|36.704|67.210|SA||Mazar-i-Sharif
 MZS|Moradabad|Moradabad|インド|28.817|78.922|SA||Moradabad
-MZT|Mazatlàn|Mazatlàn|メキシコ|23.163|-106.265|LA||General Rafael Buelna
+MZT|マサトラン|Mazatlàn|メキシコ|23.163|-106.265|LA||General Rafael Buelna
 MZV|Mulu|Mulu|マレーシア|4.048|114.805|SEA||Mulu
 MZW|Mecheria|Mecheria|アルジェリア|33.536|-0.242|AF||Mecheria
 NAA|Narrabri|Narrabri|オーストラリア|-30.319|149.827|OC||Narrabri
-NAG|Nagpur|Nagpur|インド|21.092|79.047|SA||Dr. Babasaheb Ambedkar
+NAG|ナーグプル|Nagpur|インド|21.092|79.047|SA||Dr. Babasaheb Ambedkar
 NAH|Tabukan Utara, Sangihe Islands|Tabukan Utara, Sangihe Islands|インドネシア|3.685|125.527|SEA||Naha
 NAJ|Nakhchivan|Nakhchivan|アゼルバイジャン|39.189|45.458|ME||Nakhchivan
 NAL|Nalchik|Nalchik|ロシア|43.513|43.637|EU||Nalchik
 NAM|Namniwel|Namniwel|インドネシア|-3.143|126.976|SEA||Namniwel
 NAO|Nanchong (Gaoping)|Nanchong (Gaoping)|中国|30.798|106.164|EA||Nanchong Gaoping
 NAQ|Qaanaaq|Qaanaaq|グリーンランド|77.489|-69.389|NA||Qaanaaq
-NAT|Natal|Natal|ブラジル|-5.770|-35.367|LA||Rio Grande do Norte/São Gonçalo do Amarante–Governador Aluízio Alves
+NAT|ナタール|Natal|ブラジル|-5.770|-35.367|LA||Rio Grande do Norte/São Gonçalo do Amarante–Governador Aluízio Alves
 NAU|Napuka Island|Napuka Island|仏領ポリネシア|-14.177|-141.266|OC||Napuka Island
-NAV|Nevşehir|Nevşehir|トルコ|38.772|34.535|ME||Nevşehir Kapadokya
+NAV|カッパドキア|Nevşehir|トルコ|38.772|34.535|ME||ネヴシェヒル
 NAW|Narathiwat Airport|Narathiwat Airport|タイ|6.520|101.743|SEA||Narathiwat
 NBC|Nizhnekamsk|Nizhnekamsk|ロシア|55.565|52.092|EU||Begishevo
 NBE|Enfidha|Enfidha|チュニジア|36.076|10.439|AF||Enfidha - Hammamet
-NBJ|Luanda (Ícolo e Bengo)|Luanda (Ícolo e Bengo)|アンゴラ|-9.051|13.499|AF||Dr. Antonio Agostinho Neto
+NBJ|ルアンダ|Luanda (Ícolo e Bengo)|アンゴラ|-9.051|13.499|AF||Dr. Antonio Agostinho Neto
 NBN|San Antonio de Palé|San Antonio de Palé|赤道ギニア|-1.409|5.624|AF||Annobón
 NBS|Baishan|Baishan|中国|42.067|127.602|EA||Changbaishan
 NCA|North Caicos|North Caicos|タークス・カイコス諸島|21.916|-71.943|LA||North Caicos
-NCL|Newcastle upon Tyne, Tyne and Wear|Newcastle upon Tyne, Tyne and Wear|イギリス|55.038|-1.690|EU||Newcastle
+NCL|ニューカッスル|Newcastle upon Tyne, Tyne and Wear|イギリス|55.038|-1.690|EU||Newcastle
 NCN|Chenega|Chenega|アメリカ|60.078|-147.995|NA||Chenega Bay
 NCU|Nukus|Nukus|ウズベキスタン|42.488|59.623|SA||Nukus
 NCY|Annecy|Annecy|フランス|45.929|6.099|EU||Annecy Meythet
 NDB|Nouadhibou|Nouadhibou|モーリタニア|20.932|-17.030|AF||Nouadhibou
 NDC|Nanded|Nanded|インド|19.183|77.317|SA||Nanded
-NDG|Qiqihar|Qiqihar|中国|47.230|123.914|EA||Qiqihar Sanjiazi
+NDG|チチハル|Qiqihar|中国|47.230|123.914|EA||Qiqihar Sanjiazi
 NDJ|N'Djamena|N'Djamena|チャド|12.134|15.034|AF||N'Djamena
 NDR|Al Aaroui|Al Aaroui|モロッコ|34.989|-3.028|AF||Nador Al Aaroui
 NDU|Rundu|Rundu|ナミビア|-17.956|19.719|AF||Rundu
@@ -2055,11 +2055,11 @@ NGK|Nogliki|Nogliki|ロシア|51.784|143.142|EA||Nogliki
 NGQ|Shiquanhe|Shiquanhe|中国|32.098|80.054|EA||Ngari Gunsa
 NHV|Nuku Hiva|Nuku Hiva|仏領ポリネシア|-8.796|-140.229|OC||Nuku Hiva
 NIB|Nikolai|Nikolai|アメリカ|63.018|-154.360|NA||Nikolai
-NIM|Niamey|Niamey|ニジェール|13.482|2.184|AF||Diori Hamani
+NIM|ニアメ|Niamey|ニジェール|13.482|2.184|AF||Diori Hamani
 NIU|Naiu Atoll|Naiu Atoll|仏領ポリネシア|-16.119|-146.369|OC||Naiu
 NJC|Nizhnevartovsk|Nizhnevartovsk|ロシア|60.949|76.484|EA||Nizhnevartovsk
-NJF|Najaf|Najaf|イラク|31.991|44.405|ME||Al Najaf
-NKC|Nouakchott|Nouakchott|モーリタニア|18.310|-15.970|AF||Nouakchott–Oumtounsy
+NJF|ナジャフ|Najaf|イラク|31.991|44.405|ME||Al Najaf
+NKC|ヌアクショット|Nouakchott|モーリタニア|18.310|-15.970|AF||Nouakchott–Oumtounsy
 NKM|名古屋|Nagoya|日本|35.256|136.924|EA|NGO|小牧
 NKT|Şırnak|Şırnak|トルコ|37.365|42.058|ME||Şırnak Şerafettin Elçi
 NLA|Ndola|Ndola|ザンビア|-12.965|28.516|AF||Simon Mwansa Kapwepwe
@@ -2070,13 +2070,13 @@ NLH|Ninglang|Ninglang|中国|27.540|100.759|EA||Ninglang Luguhu
 NLI|Nikolayevsk-na-Amure Airport|Nikolayevsk-na-Amure Airport|ロシア|53.155|140.650|EA||Nikolayevsk-na-Amure
 NLK|Burnt Pine|Burnt Pine|ノーフォーク島|-29.042|167.939|OC||Norfolk Island
 NLT|Xinyuan|Xinyuan|中国|43.432|83.379|EA||Xinyuan Nalati
-NLU|Mexico City|Mexico City|メキシコ|19.744|-99.015|LA||Felipe Ángeles
+NLU|メキシコシティ|Mexico City|メキシコ|19.744|-99.015|LA||フェリペ・アンヘレス
 NMA|Namangan|Namangan|ウズベキスタン|40.985|71.558|SA||Namangan
 NME|Nightmute|Nightmute|アメリカ|60.469|-164.704|NA||Nightmute
 NMF|Noonu Atoll|Noonu Atoll|モルディブ|5.817|73.468|SA||Maafaru
-NMI|Navi Mumbai|Navi Mumbai|インド|18.985|73.065|SA||Navi Mumbai
+NMI|ムンバイ|Navi Mumbai|インド|18.985|73.065|SA||ナビムンバイ
 NNB|Santa Ana Island|Santa Ana Island|ソロモン諸島|-10.848|162.454|OC||Santa Ana
-NNG|Nanning (Jiangnan)|Nanning (Jiangnan)|中国|22.598|108.182|EA||Nanning Wuxu
+NNG|南寧|Nanning (Jiangnan)|中国|22.598|108.182|EA||Nanning Wuxu
 NNM|Naryan Mar|Naryan Mar|ロシア|67.640|53.122|EU||Naryan Mar
 NNR|Inverin|Inverin|アイルランド|53.230|-9.468|EU||Connemara Regional
 NNT|Nan Airport|Nan Airport|タイ|18.808|100.783|SEA||Nan
@@ -2086,7 +2086,7 @@ NOC|Charlestown|Charlestown|アイルランド|53.910|-8.817|EU||Ireland West Ai
 NOD|Norddeich|Norddeich|ドイツ|53.633|7.190|EU||Norden-Norddeich
 NOJ|Noyabrsk|Noyabrsk|ロシア|63.183|75.270|EA||Noyabrsk
 NOP|Sinop|Sinop|トルコ|42.018|35.072|ME||Sinop
-NOS|Nosy Be|Nosy Be|マダガスカル|-13.312|48.315|AF||Nosy Be
+NOS|ノシ・ベ|Nosy Be|マダガスカル|-13.312|48.315|AF||Nosy Be
 NOV|Huambo|Huambo|アンゴラ|-12.809|15.761|AF||Albano Machado
 NOZ|Novokuznetsk|Novokuznetsk|ロシア|53.811|86.877|EA||Spichenkovo
 NPE|Napier|Napier|ニュージーランド|-39.466|176.870|OC||Hawke's Bay
@@ -2096,21 +2096,21 @@ NPT|Newport|Newport|アメリカ|41.532|-71.281|NA||Newport State
 NQN|Neuquén|Neuquén|アルゼンチン|-38.949|-68.156|LA||Presidente Perón
 NQU|Nuquí|Nuquí|コロンビア|5.710|-77.262|LA||Reyes Murillo
 NQY|Newquay, Cornwall|Newquay, Cornwall|イギリス|50.441|-4.995|EU||Cornwall Airport Newquay
-NQZ|Astana|Astana|カザフスタン|51.027|71.467|SA||Nursultan Nazarbayev
+NQZ|アスタナ|Astana|カザフスタン|51.027|71.467|SA||Nursultan Nazarbayev
 NRA|Narrandera|Narrandera|オーストラリア|-34.702|146.512|OC||Narrandera
 NRD|Norderney|Norderney|ドイツ|53.707|7.230|EU||Norderney
 NRK|Norrköping|Norrköping|スウェーデン|58.586|16.251|EU||Norrköping
 NRL|North Ronaldsay|North Ronaldsay|イギリス|59.368|-2.434|EU||North Ronaldsay
-NRN|Weeze|Weeze|ドイツ|51.601|6.141|EU||Weeze (Niederrhein)
+NRN|デュッセルドルフ|Weeze|ドイツ|51.601|6.141|EU||ヴェーツェ
 NRR|Ceiba|Ceiba|プエルトリコ|18.247|-65.640|LA||José Aponte de la Torre
 NSH|Nowshahr|Nowshahr|イラン|36.664|51.463|ME||Nowshahr
-NSI|Yaoundé|Yaoundé|カメルーン|3.723|11.553|AF||Yaoundé Nsimalen
+NSI|ヤウンデ|Yaoundé|カメルーン|3.723|11.553|AF||Yaoundé Nsimalen
 NSK|Norilsk|Norilsk|ロシア|69.308|87.326|EA||Alykel
 NSN|Nelson|Nelson|ニュージーランド|-41.297|173.224|OC||Nelson
 NST|Nakhon Si Thammarat|Nakhon Si Thammarat|タイ|8.540|99.945|SEA||Nakhon Si Thammarat
-NTE|Nantes|Nantes|フランス|47.153|-1.611|EU||Nantes Atlantique
+NTE|ナント|Nantes|フランス|47.153|-1.611|EU||Nantes Atlantique
 NTG|Nantong (Tongzhou)|Nantong (Tongzhou)|中国|32.074|120.980|EA||Nantong Xingdong
-NTL|Williamtown|Williamtown|オーストラリア|-32.796|151.835|OC||Newcastle
+NTL|ニューカッスル(豪州)|Williamtown|オーストラリア|-32.796|151.835|OC||Newcastle
 NTN|Normanton|Normanton|オーストラリア|-17.684|141.070|OC||Normanton
 NTQ|能登|Wajima|日本|37.293|136.962|EA||
 NTT|Niuatoputapu|Niuatoputapu|トンガ|-15.977|-173.791|OC||Kuini Lavenia
@@ -2130,16 +2130,16 @@ NYI|Sunyani|Sunyani|ガーナ|7.362|-2.329|AF||Sunyani
 NYK|Gathiuru|Gathiuru|ケニア|-0.062|37.041|AF||Nanyuki Civil
 NYM|Nadym|Nadym|ロシア|65.481|72.699|EA||Nadym
 NYO|Nyköping|Nyköping|スウェーデン|58.790|16.911|EU||Stockholm Skavsta
-NYT|Naypyitaw|Naypyitaw|ミャンマー (ビルマ)|19.624|96.201|SEA||Nay Pyi Taw
+NYT|ネピドー|Naypyitaw|ミャンマー (ビルマ)|19.624|96.201|SEA||Nay Pyi Taw
 NYU|Nyaung U|Nyaung U|ミャンマー (ビルマ)|21.179|94.930|SEA||Bagan
 NZC|Nazca|Nazca|ペルー|-14.854|-74.962|LA||Maria Reiche Neuman
 NZG|Nizhneangarsk|Nizhneangarsk|ロシア|55.801|109.595|EA||Nizhneangarsk
 NZH|Manzhouli|Manzhouli|中国|49.567|117.330|EA||Manzhouli Xijiao
 NZL|Zhalantun|Zhalantun|中国|47.866|122.769|EA||Zhalantun Genghis Khan
 OAJ|Richlands|Richlands|アメリカ|34.829|-77.612|NA||Albert J Ellis
-OAK|Oakland|Oakland|アメリカ|37.720|-122.221|NA||Oakland San Francisco Bay
+OAK|オークランド(米国)|Oakland|アメリカ|37.720|-122.221|NA||Oakland San Francisco Bay
 OAL|Cacoal|Cacoal|ブラジル|-11.496|-61.451|LA||Cacoal
-OAX|Oaxaca|Oaxaca|メキシコ|16.999|-96.726|LA||Xoxocotlán
+OAX|オアハカ|Oaxaca|メキシコ|16.999|-96.726|LA||Xoxocotlán
 OBN|North Connel|North Connel|イギリス|56.464|-5.400|EU||Oban
 OBU|Kobuk|Kobuk|アメリカ|66.912|-156.897|NA||Kobuk
 OBX|Obo|Obo|パプアニューギニア|-7.591|141.324|OC||Obo
@@ -2170,7 +2170,7 @@ OHS|Suhar|Suhar|オマーン|24.386|56.625|ME||Suhar
 OIM|伊豆大島|Izu Oshima|日本|34.782|139.360|EA||
 OIR|奥尻|Okushiri Island|日本|42.072|139.433|EA||
 OJU|Tojo Una-Una|Tojo Una-Una|インドネシア|-0.865|121.629|SEA||Tanjung Api
-OKC|Oklahoma City|Oklahoma City|アメリカ|35.393|-97.598|NA||OKC Will Rogers World
+OKC|オクラホマシティ|Oklahoma City|アメリカ|35.393|-97.598|NA||OKC Will Rogers World
 OKD|札幌|Sapporo|日本|43.117|141.381|EA|SPK|丘珠
 OKE|沖永良部|Wadomari|日本|27.432|128.706|EA||
 OKI|隠岐|Okinoshima|日本|36.178|133.324|EA||
@@ -2178,14 +2178,14 @@ OKL|Oksibil|Oksibil|インドネシア|-4.907|140.628|SEA||Oksibil
 OKR|Yorke Island|Yorke Island|オーストラリア|-9.753|143.406|OC||Yorke Island
 OKY|Oakey Army Aviation Centre|Oakey Army Aviation Centre|オーストラリア|-27.409|151.737|OC||Oakey Army Aviation Centre
 OLA|Ørland|Ørland|ノルウェー|63.699|9.604|EU||Ørland
-OLB|Olbia (SS)|Olbia (SS)|イタリア|40.899|9.518|EU||Olbia Costa Smeralda
+OLB|オルビア|Olbia (SS)|イタリア|40.899|9.518|EU||Olbia Costa Smeralda
 OLF|Wolf Point|Wolf Point|アメリカ|48.095|-105.575|NA||L M Clayton
 OLH|Old Harbor|Old Harbor|アメリカ|57.218|-153.270|NA||Old Harbor
 OLJ|Olpoi|Olpoi|バヌアツ|-14.882|166.558|OC||North West Santo
 OLM|Olympia|Olympia|アメリカ|46.969|-122.903|NA||Olympia Regional
 OLP|Olympic Dam|Olympic Dam|オーストラリア|-30.484|136.877|OC||Olympic Dam
 OLZ|Olyokminsk|Olyokminsk|ロシア|60.402|120.476|EA||Olyokminsk
-OMA|Omaha|Omaha|アメリカ|41.303|-95.894|NA||Eppley Airfield
+OMA|オマハ|Omaha|アメリカ|41.303|-95.894|NA||Eppley Airfield
 OMD|Oranjemund|Oranjemund|ナミビア|-28.585|16.446|AF||Oranjemund
 OME|Nome|Nome|アメリカ|64.512|-165.445|NA||Nome
 OMH|Urmia|Urmia|イラン|37.668|45.069|ME||Urmia
@@ -2197,7 +2197,7 @@ OND|Ondangwa|Ondangwa|ナミビア|-17.878|15.953|AF||Ondangwa
 ONG|Mornington Island Airport|Mornington Island Airport|オーストラリア|-16.663|139.178|OC||Mornington Island
 ONJ|大館能代|Kitaakita|日本|40.192|140.371|EA||
 ONQ|Zonguldak|Zonguldak|トルコ|41.506|32.089|ME||Zonguldak Çaycuma
-ONT|Ontario|Ontario|アメリカ|34.056|-117.601|NA||Ontario
+ONT|オンタリオ(米国)|Ontario|アメリカ|34.056|-117.601|NA||Ontario
 ONX|Colón|Colón|パナマ|9.357|-79.867|LA||Enrique Adolfo Jimenez
 OOD|Gudai Darri Mine|Gudai Darri Mine|オーストラリア|-22.504|119.077|OC||Gudai Darri Mine
 OOK|Toksook Bay|Toksook Bay|アメリカ|60.541|-165.087|NA||Toksook Bay
@@ -2207,11 +2207,11 @@ OPP|Salinópolis|Salinópolis|ブラジル|-0.696|-47.336|LA||Salinópolis
 OPS|Sinop|Sinop|ブラジル|-11.885|-55.586|LA||Presidente João Batista Figueiredo
 OPU|Balimo|Balimo|パプアニューギニア|-8.050|142.933|OC||Balimo
 ORB|Örebro|Örebro|スウェーデン|59.224|15.038|EU||Örebro
-ORF|Norfolk|Norfolk|アメリカ|36.895|-76.201|NA||Norfolk
+ORF|ノーフォーク|Norfolk|アメリカ|36.895|-76.201|NA||Norfolk
 ORG|Paramaribo|Paramaribo|スリナム|5.811|-55.192|LA||Zorg en Hoop
 ORH|Worcester|Worcester|アメリカ|42.267|-71.876|NA||Worcester Regional
 ORI|Port Lions|Port Lions|アメリカ|57.885|-152.848|NA||Port Lions
-ORK|Cork|Cork|アイルランド|51.841|-8.491|EU||Cork
+ORK|コーク|Cork|アイルランド|51.841|-8.491|EU||Cork
 ORN|Es-Sénia|Es-Sénia|アルジェリア|35.621|-0.622|AF||Oran Es-Sénia (Ahmed Ben Bella)
 ORT|Northway|Northway|アメリカ|62.961|-141.929|NA||Northway
 ORU|Oruro|Oruro|ボリビア|-17.956|-67.076|LA||Juan Mendoza
@@ -2220,7 +2220,7 @@ ORZ|Orange Walk|Orange Walk|ベリーズ|18.047|-88.584|LA||H.E Alfredo Martinez
 OSD|Östersund|Östersund|スウェーデン|63.194|14.504|EU||Åre Östersund
 OSI|Osijek(Klisa)|Osijek(Klisa)|クロアチア|45.462|18.811|EU||Osijek
 OSR|Mošnov|Mošnov|チェコ|49.696|18.111|EU||Leoš Janáček Airport Ostrava
-OSS|Osh|Osh|キルギス|40.609|72.793|SA||Osh
+OSS|オシュ|Osh|キルギス|40.609|72.793|SA||Osh
 OST|Oostende|Oostende|ベルギー|51.200|2.875|EU||Ostend-Bruges
 OSW|Orsk|Orsk|ロシア|51.072|58.596|EU||Orsk
 OSY|Namsos|Namsos|ノルウェー|64.472|11.579|EU||Namsos
@@ -2228,12 +2228,12 @@ OTD|Contadora Island|Contadora Island|パナマ|8.629|-79.035|LA||Raul Arias Esp
 OTH|North Bend|North Bend|アメリカ|43.417|-124.246|NA||Southwest Oregon Regional
 OTS|Anacortes|Anacortes|アメリカ|48.499|-122.663|NA||Anacortes
 OTZ|Kotzebue|Kotzebue|アメリカ|66.885|-162.599|NA||Ralph Wien Memorial
-OUA|Ouagadougou|Ouagadougou|ブルキナファソ|12.353|-1.512|AF||Ouagadougou Thomas Sankara
+OUA|ワガドゥグー|Ouagadougou|ブルキナファソ|12.353|-1.512|AF||Ouagadougou Thomas Sankara
 OUD|Ahl Angad|Ahl Angad|モロッコ|34.790|-1.926|AF||Oujda Angads
 OUI|Ushant|Ushant|フランス|48.463|-5.064|EU||Ouessant
-OUL|Oulu / Oulunsalo|Oulu / Oulunsalo|フィンランド|64.930|25.355|EU||Oulu
+OUL|オウル|Oulu / Oulunsalo|フィンランド|64.930|25.355|EU||Oulu
 OUZ|Zouérate|Zouérate|モーリタニア|22.757|-12.482|AF||Tazadit
-OVB|Novosibirsk|Novosibirsk|ロシア|55.020|82.619|EA||Novosibirsk Tolmachevo
+OVB|ノヴォシビルスク|Novosibirsk|ロシア|55.020|82.619|EA||Novosibirsk Tolmachevo
 OVD|Ranón|Ranón|スペイン|43.564|-6.035|EU||Asturias
 OVS|Sovetskiy|Sovetskiy|ロシア|61.327|63.602|EA||Sovetskiy
 OWB|Owensboro|Owensboro|アメリカ|37.740|-87.167|NA||Owensboro Daviess County
@@ -2241,23 +2241,23 @@ OXB|Bissau|Bissau|ギニアビサウ|11.894|-15.654|AF||Osvaldo Vieira
 OYE|Oyem|Oyem|ガボン|1.543|11.581|AF||Oyem
 OZC|Ozamiz|Ozamiz|フィリピン|8.179|123.842|SEA||Labo
 OZG|Zagora|Zagora|モロッコ|30.266|-5.861|AF||Zagora
-OZZ|Ouarzazate|Ouarzazate|モロッコ|30.939|-6.909|AF||Ouarzazate
+OZZ|ワルザザート|Ouarzazate|モロッコ|30.939|-6.909|AF||Ouarzazate
 PAB|Bilaspur|Bilaspur|インド|21.988|82.111|SA||Bilaspur
 PAC|Albrook|Albrook|パナマ|8.973|-79.556|LA||Marcos A. Gelabert
 PAD|Büren|Büren|ドイツ|51.613|8.617|EU||Paderborn Lippstadt
 PAE|Everett|Everett|アメリカ|47.906|-122.282|NA||Seattle Paine Field
 PAG|Pagadian|Pagadian|フィリピン|7.826|123.460|SEA||Pagadian
 PAH|Paducah|Paducah|アメリカ|37.061|-88.774|NA||Barkley Regional
-PAP|Port-au-Prince|Port-au-Prince|ハイチ|18.580|-72.293|LA||Toussaint Louverture
+PAP|ポルトープランス|Port-au-Prince|ハイチ|18.580|-72.293|LA||Toussaint Louverture
 PAS|Paros|Paros|ギリシャ|37.020|25.113|EU||Paros National
 PAT|Patna|Patna|インド|25.591|85.088|SA||Jay Prakash Narayan
 PAV|Paulo Afonso|Paulo Afonso|ブラジル|-9.401|-38.251|LA||Paulo Afonso
 PAZ|Poza Rica|Poza Rica|メキシコ|20.603|-97.461|LA||El Tajín National
-PBC|Puebla|Puebla|メキシコ|19.158|-98.372|LA||Hermanos Serdán
+PBC|プエブラ|Puebla|メキシコ|19.158|-98.372|LA||Hermanos Serdán
 PBD|Porbandar|Porbandar|インド|21.650|69.656|SA||Porbandar
 PBG|Plattsburgh|Plattsburgh|アメリカ|44.651|-73.468|NA||Plattsburgh
 PBJ|Paama Island|Paama Island|バヌアツ|-16.432|168.236|OC||Tavie
-PBM|Paramaribo|Paramaribo|スリナム|5.453|-55.188|LA||Johan Adolf Pengel
+PBM|パラマリボ|Paramaribo|スリナム|5.453|-55.188|LA||Johan Adolf Pengel
 PBO|Paraburdoo|Paraburdoo|オーストラリア|-23.171|117.745|OC||Paraburdoo
 PBR|Puerto Barrios|Puerto Barrios|グアテマラ|15.731|-88.584|LA||Puerto Barrios
 PBU|Putao|Putao|ミャンマー (ビルマ)|27.330|97.426|SEA||Putao
@@ -2267,9 +2267,9 @@ PCP|São Tomé & Príncipe|São Tomé & Príncipe|サントメ・プリンシペ
 PCR|Puerto Carreño|Puerto Carreño|コロンビア|6.185|-67.493|LA||German Olano
 PDA|Puerto Inírida|Puerto Inírida|コロンビア|3.854|-67.906|LA||Obando Cesar Gaviria Trujillo
 PDB|Pedro Bay|Pedro Bay|アメリカ|59.797|-154.130|NA||Pedro Bay
-PDG|Padang (Katapiang)|Padang (Katapiang)|インドネシア|-0.786|100.280|SEA||Minangkabau
+PDG|パダン|Padang (Katapiang)|インドネシア|-0.786|100.280|SEA||Minangkabau
 PDK|Atlanta|Atlanta|アメリカ|33.876|-84.302|NA||DeKalb Peachtree
-PDL|Ponta Delgada|Ponta Delgada|ポルトガル|37.741|-25.698|EU||João Paulo II
+PDL|ポンタ・デルガダ|Ponta Delgada|ポルトガル|37.741|-25.698|EU||João Paulo II
 PDM|Pedasí|Pedasí|パナマ|7.535|-80.043|LA||Capt. J. Montenegro
 PDO|Talang Gudang-Sumatra Island|Talang Gudang-Sumatra Island|インドネシア|-3.286|103.880|SEA||Pendopo
 PDP|Punta del Este|Punta del Este|ウルグアイ|-34.855|-55.094|LA||Capitan Corbeta CA Curbelo
@@ -2285,7 +2285,7 @@ PES|Petrozavodsk|Petrozavodsk|ロシア|61.885|34.155|EU||Petrozavodsk
 PET|Pelotas|Pelotas|ブラジル|-31.717|-52.328|LA||João Simões Lopes Neto
 PEU|Puerto Lempira|Puerto Lempira|ホンジュラス|15.262|-83.781|LA||Puerto Lempira
 PEV|Pécs|Pécs|ハンガリー|45.989|18.242|EU||Pécs-Pogány
-PEW|Peshawar|Peshawar|パキスタン|33.994|71.515|SA||Bacha Khan
+PEW|ペシャワール|Peshawar|パキスタン|33.994|71.515|SA||Bacha Khan
 PEX|Pechora|Pechora|ロシア|65.121|57.131|EU||Pechora
 PEZ|Penza|Penza|ロシア|53.111|45.021|EU||Penza
 PFB|Passo Fundo|Passo Fundo|ブラジル|-28.244|-52.328|LA||Lauro Kurtz
@@ -2302,11 +2302,11 @@ PGU|Khiyaroo|Khiyaroo|イラン|27.380|52.738|ME||Persian Gulf
 PGV|Greenville|Greenville|アメリカ|35.636|-77.384|NA||Pitt-Greenville
 PGZ|Ponta Grossa|Ponta Grossa|ブラジル|-25.184|-50.144|LA||Ponta Grossa Airport - Comandante Antonio Amilton Beraldo
 PHB|Parnaíba|Parnaíba|ブラジル|-2.894|-41.732|LA||Parnaíba - Prefeito Doutor João Silva Filho
-PHC|Port Harcourt|Port Harcourt|ナイジェリア|5.015|6.950|AF||Port Harcourt
+PHC|ポートハーコート|Port Harcourt|ナイジェリア|5.015|6.950|AF||Port Harcourt
 PHE|Port Hedland|Port Hedland|オーストラリア|-20.383|118.630|OC||Port Hedland
 PHF|Newport News|Newport News|アメリカ|37.132|-76.493|NA||Newport News Williamsburg
 PHG|Port Harcourt|Port Harcourt|ナイジェリア|4.846|7.021|AF||Port Harcourt City Airport / Port Harcourt Air Force Base
-PHH|Pokhara|Pokhara|ネパール|28.184|84.015|SA||Pokhara
+PHH|ポカラ|Pokhara|ネパール|28.184|84.015|SA||Pokhara
 PHO|Point Hope|Point Hope|アメリカ|68.349|-166.799|NA||Point Hope
 PHS|Phitsanulok|Phitsanulok|タイ|16.783|100.279|SEA||Phitsanulok
 PHW|Phalaborwa|Phalaborwa|南アフリカ|-23.937|31.155|AF||Hendrik Van Eck
@@ -2326,7 +2326,7 @@ PJA|Pajala|Pajala|スウェーデン|67.245|23.075|EU||Pajala
 PJM|Puerto Jimenez|Puerto Jimenez|コスタリカ|8.533|-83.300|LA||Puerto Jimenez
 PKA|Napaskiak|Napaskiak|アメリカ|60.703|-161.778|NA||Napaskiak
 PKB|Parkersburg (Williamstown)|Parkersburg (Williamstown)|アメリカ|39.345|-81.439|NA||Mid Ohio Valley Regional
-PKC|Petropavlovsk-Kamchatsky|Petropavlovsk-Kamchatsky|ロシア|53.169|158.451|EA||Yelizovo
+PKC|ペトロパブロフスク・カムチャツキー|Petropavlovsk-Kamchatsky|ロシア|53.169|158.451|EA||Yelizovo
 PKE|Parkes|Parkes|オーストラリア|-33.131|148.239|OC||Parkes
 PKG|Pangkor Island|Pangkor Island|マレーシア|4.245|100.553|SEA||Pulau Pangkor
 PKN|Pangkalanbun|Pangkalanbun|インドネシア|-2.705|111.673|SEA||Iskandar
@@ -2335,32 +2335,32 @@ PKR|Pokhara|Pokhara|ネパール|28.201|83.981|SA||Pokhara Domestic
 PKU|Pekanbaru|Pekanbaru|インドネシア|0.459|101.444|SEA||Sultan Syarif Kasim II International Airport / Roesmin Nurjadin AFB
 PKV|Pskov|Pskov|ロシア|57.781|28.394|EU||Princess Olga Pskov
 PKY|Palangkaraya|Palangkaraya|インドネシア|-2.227|113.943|SEA||Tjilik Riwut
-PKZ|Pakse|Pakse|ラオス|15.134|105.780|SEA||Pakse
+PKZ|パクセー|Pakse|ラオス|15.134|105.780|SEA||Pakse
 PLJ|Placencia|Placencia|ベリーズ|16.537|-88.362|LA||Placencia
 PLM|Palembang|Palembang|インドネシア|-2.898|104.698|SEA||Sultan Mahmud Badaruddin II
 PLN|Pellston|Pellston|アメリカ|45.571|-84.797|NA||Pellston Regional Airport of Emmet County
 PLO|Port Lincoln|Port Lincoln|オーストラリア|-34.605|135.880|OC||Port Lincoln
 PLQ|Palanga|Palanga|リトアニア|55.973|21.094|EU||Palanga
-PLS|Providenciales|Providenciales|タークス・カイコス諸島|21.774|-72.268|LA||Providenciales
+PLS|タークス・カイコス諸島|Providenciales|タークス・カイコス諸島|21.774|-72.268|LA||Providenciales
 PLW|Palu|Palu|インドネシア|-0.916|119.909|SEA||Mutiara - SIS Al-Jufrie
 PLX|Semey|Semey|カザフスタン|50.351|80.234|SA||Semei
-PLZ|Gqeberha (Port Elizabeth)|Gqeberha (Port Elizabeth)|南アフリカ|-33.990|25.617|AF||Chief Dawid Stuurman
-PMC|Puerto Montt|Puerto Montt|チリ|-41.443|-73.094|LA||El Tepual
+PLZ|ポートエリザベス|Gqeberha (Port Elizabeth)|南アフリカ|-33.990|25.617|AF||Chief Dawid Stuurman
+PMC|プエルト・モント|Puerto Montt|チリ|-41.443|-73.094|LA||El Tepual
 PMF|Parma (PR)|Parma (PR)|イタリア|44.826|10.297|EU||Parma
 PMG|Ponta Porã|Ponta Porã|ブラジル|-22.550|-55.703|LA||Ponta Porã
 PMK|Palm Island Airport|Palm Island Airport|オーストラリア|-18.755|146.581|OC||Palm Island
 PMQ|Perito Moreno|Perito Moreno|アルゼンチン|-46.538|-70.979|LA||Perito Moreno Jalil Hamer
 PMR|Palmerston North|Palmerston North|ニュージーランド|-40.321|175.617|OC||Palmerston North
-PMV|Isla Margarita|Isla Margarita|ベネズエラ|10.913|-63.967|LA||Del Caribe Santiago Mariño
+PMV|マルガリータ島|Isla Margarita|ベネズエラ|10.913|-63.967|LA||Del Caribe Santiago Mariño
 PMW|Palmas|Palmas|ブラジル|-10.291|-48.357|LA||Brigadeiro Lysias Rodrigues
 PMY|Puerto Madryn|Puerto Madryn|アルゼンチン|-42.759|-65.103|LA||El Tehuelche
 PNA|Pamplona|Pamplona|スペイン|42.770|-1.646|EU||Pamplona
 PND|Punta Gorda|Punta Gorda|ベリーズ|16.102|-88.808|LA||Punta Gorda
 PNI|Pohnpei Island|Pohnpei Island|ミクロネシア連邦|6.985|158.210|OC||Pohnpei
-PNK|Pontianak|Pontianak|インドネシア|-0.152|109.404|SEA||Supadio
+PNK|ポンティアナック|Pontianak|インドネシア|-0.152|109.404|SEA||Supadio
 PNL|Pantelleria (TP)|Pantelleria (TP)|イタリア|36.817|11.969|EU||Pantelleria
 PNP|Popondetta|Popondetta|パプアニューギニア|-8.805|148.309|OC||Girua
-PNQ|Pune|Pune|インド|18.582|73.920|SA||Pune
+PNQ|プネー|Pune|インド|18.582|73.920|SA||Pune
 PNR|Pointe Noire|Pointe Noire|コンゴ共和国(ブラザビル)|-4.816|11.887|AF||Antonio Agostinho-Neto
 PNS|Pensacola|Pensacola|アメリカ|30.473|-87.187|NA||Pensacola
 PNT|Puerto Natales|Puerto Natales|チリ|-51.671|-72.529|LA||Lieutenant Julio Gallardo
@@ -2370,11 +2370,11 @@ POG|Port Gentil|Port Gentil|ガボン|-0.712|8.754|AF||Port Gentil
 POL|Pemba|Pemba|モザンビーク|-12.993|40.525|AF||Pemba
 POP|Puerto Plata|Puerto Plata|ドミニカ共和国|19.758|-70.570|LA||Gregorio Luperon
 POR|Pori|Pori|フィンランド|61.462|21.800|EU||Pori
-POS|Port of Spain|Port of Spain|トリニダード・トバゴ|10.595|-61.338|LA||Piarco
-POZ|Poznań|Poznań|ポーランド|52.422|16.823|EU||Poznań-Ławica
+POS|ポート・オブ・スペイン|Port of Spain|トリニダード・トバゴ|10.595|-61.338|LA||Piarco
+POZ|ポズナン|Poznań|ポーランド|52.422|16.823|EU||Poznań-Ławica
 PPB|Presidente Prudente|Presidente Prudente|ブラジル|-22.175|-51.425|LA||Presidente Prudente
 PPE|Puerto Peñasco|Puerto Peñasco|メキシコ|31.352|-113.305|LA||Mar de Cortés
-PPG|Pago Pago|Pago Pago|米領サモア|-14.331|-170.710|OC||Pago Pago
+PPG|パゴパゴ|Pago Pago|米領サモア|-14.331|-170.710|OC||Pago Pago
 PPK|Petropavl|Petropavl|カザフスタン|54.776|69.187|SA||Petropavl
 PPN|Popayán|Popayán|コロンビア|2.454|-76.609|LA||Guillermo León Valencia
 PPP|Proserpine|Proserpine|オーストラリア|-20.494|148.554|OC||Proserpine Whitsunday Coast
@@ -2386,14 +2386,14 @@ PRA|Parana|Parana|アルゼンチン|-31.795|-60.480|LA||General Urquiza
 PRC|Prescott|Prescott|アメリカ|34.654|-112.420|NA||Prescott Regional Airport - Ernest A. Love Field
 PRI|Praslin Island|Praslin Island|セーシェル|-4.319|55.692|AF||Praslin Island
 PRM|Portimão|Portimão|ポルトガル|37.149|-8.584|EU||Portimão
-PRN|Prishtina|Prishtina|コソボ|42.573|21.036|EU||Priština Adem Jashari
+PRN|プリシュティナ|Prishtina|コソボ|42.573|21.036|EU||Priština Adem Jashari
 PSC|Pasco|Pasco|アメリカ|46.265|-119.119|NA||Tri Cities
 PSD|Port Said|Port Said|エジプト|31.279|32.241|AF||Port Said
 PSE|Ponce|Ponce|プエルトリコ|18.008|-66.563|LA||Mercedita
 PSG|Petersburg|Petersburg|アメリカ|56.802|-132.945|NA||Petersburg James A Johnson
 PSM|Portsmouth|Portsmouth|アメリカ|43.078|-70.823|NA||Portsmouth International Airport at Pease
 PSO|Chachagüí|Chachagüí|コロンビア|1.397|-77.291|LA||Antonio Nariño
-PSP|Palm Springs|Palm Springs|アメリカ|33.830|-116.507|NA||Palm Springs
+PSP|パームスプリングス|Palm Springs|アメリカ|33.830|-116.507|NA||Palm Springs
 PSR|Pescara|Pescara|イタリア|42.431|14.183|EU||Abruzzo
 PSS|Posadas|Posadas|アルゼンチン|-27.386|-55.971|LA||Libertador Gral D Jose De San Martin
 PSU|Putussibau-Borneo Island|Putussibau-Borneo Island|インドネシア|0.835|112.940|SEA||Pangsuma
@@ -2405,7 +2405,7 @@ PTG|Polokwane|Polokwane|南アフリカ|-23.845|29.459|AF||Polokwane
 PTH|Port Heiden|Port Heiden|アメリカ|56.958|-158.630|NA||Port Heiden
 PTJ|Portland Airport|Portland Airport|オーストラリア|-38.318|141.471|OC||Portland
 PTO|Pato Branco|Pato Branco|ブラジル|-26.217|-52.694|LA||Juvenal Loureiro Cardoso
-PTP|Pointe-à-Pitre|Pointe-à-Pitre|グアドループ|16.265|-61.533|LA||Maryse Condé
+PTP|グアドループ|Pointe-à-Pitre|グアドループ|16.265|-61.533|LA||Maryse Condé
 PTU|Platinum|Platinum|アメリカ|59.018|-161.828|NA||Platinum
 PUB|Pueblo|Pueblo|アメリカ|38.289|-104.497|NA||Pueblo Memorial
 PUD|Puerto Deseado|Puerto Deseado|アルゼンチン|-47.735|-65.904|LA||Puerto Deseado
@@ -2413,15 +2413,15 @@ PUF|Pau/Pyrénées (Uzein)|Pau/Pyrénées (Uzein)|フランス|43.380|-0.419|EU|
 PUG|Port Augusta Airport|Port Augusta Airport|オーストラリア|-32.507|137.717|OC||Port Augusta
 PUU|Puerto Asís|Puerto Asís|コロンビア|0.505|-76.501|LA||Tres De Mayo
 PUW|Pullman|Pullman|アメリカ|46.742|-117.112|NA||Pullman-Moscow Regional
-PUY|Pula|Pula|クロアチア|44.894|13.922|EU||Pula
+PUY|プーラ|Pula|クロアチア|44.894|13.922|EU||Pula
 PUZ|Puerto Cabezas|Puerto Cabezas|ニカラグア|14.047|-83.387|LA||Puerto Cabezas
 PVA|Providencia|Providencia|コロンビア|13.357|-81.358|LA||El Embrujo
-PVD|Providence/Warwick|Providence/Warwick|アメリカ|41.725|-71.426|NA||Rhode Island T. F. Green
+PVD|プロビデンス|Providence/Warwick|アメリカ|41.725|-71.426|NA||Rhode Island T. F. Green
 PVH|Porto Velho|Porto Velho|ブラジル|-8.708|-63.902|LA||Governador Jorge Teixeira de Oliveira
 PVK|Preveza|Preveza|ギリシャ|38.925|20.765|EU||Aktion National
 PVU|Provo|Provo|アメリカ|40.219|-111.722|NA||Provo Municipal
 PWE|Apapelgino|Apapelgino|ロシア|69.783|170.597|EA||Pevek
-PWM|Portland|Portland|アメリカ|43.646|-70.309|NA||Portland International Jetport
+PWM|ポートランド(メイン州)|Portland|アメリカ|43.646|-70.309|NA||Portland International Jetport
 PWQ|Pavlodar|Pavlodar|カザフスタン|52.195|77.073|SA||Pavlodar
 PXH|Mount Eba|Mount Eba|オーストラリア|-29.716|135.524|OC||Prominent Hill
 PXM|Puerto Escondido|Puerto Escondido|メキシコ|15.877|-97.089|LA||Puerto Escondido
@@ -2438,7 +2438,7 @@ PZO|Guyana City|Guyana City|ベネズエラ|8.289|-62.760|LA||General Manuel Car
 PZU|Port Sudan|Port Sudan|スーダン|19.435|37.234|AF||Port Sudan New
 QBC|Bella Coola|Bella Coola|カナダ|52.388|-126.596|NA||Bella Coola
 QOW|Owerri|Owerri|ナイジェリア|5.427|7.206|AF||Sam Mbakwe International Cargo
-QRO|Querétaro|Querétaro|メキシコ|20.619|-100.186|LA||Querétaro Intercontinental
+QRO|ケレタロ|Querétaro|メキシコ|20.619|-100.186|LA||Querétaro Intercontinental
 QRW|Okpe|Okpe|ナイジェリア|5.598|5.819|AF||Warri
 QSF|Sétif|Sétif|アルジェリア|36.178|5.330|AF||Ain Arnat
 QSR|Salerno|Salerno|イタリア|40.620|14.911|EU||Salerno Costa d'Amalfi
@@ -2447,12 +2447,12 @@ QUO|Uyo|Uyo|ナイジェリア|4.872|8.093|AF||Akwa Ibom
 RAB|Kokopo|Kokopo|パプアニューギニア|-4.340|152.380|OC||Tokua
 RAE|Arar|Arar|サウジアラビア|30.907|41.138|ME||Arar Domestic
 RAH|Rafha|Rafha|サウジアラビア|29.626|43.491|ME||Rafha Domestic
-RAI|Praia|Praia|カーボベルデ|14.941|-23.485|AF||Nelson Mandela
+RAI|プライア|Praia|カーボベルデ|14.941|-23.485|AF||Nelson Mandela
 RAM|Ramingining Airport|Ramingining Airport|オーストラリア|-12.356|134.898|OC||Ramingining
 RAO|Ribeirão Preto|Ribeirão Preto|ブラジル|-21.134|-47.774|LA||Leite Lopes
 RAP|Rapid City|Rapid City|アメリカ|44.045|-103.057|NA||Rapid City Regional
 RAS|Rasht|Rasht|イラン|37.323|49.618|ME||Sardar-e-Jangal
-RBA|Rabat|Rabat|モロッコ|34.051|-6.752|AF||Rabat-Salé
+RBA|ラバト|Rabat|モロッコ|34.051|-6.752|AF||Rabat-Salé
 RBB|Borba|Borba|ブラジル|-4.406|-59.602|LA||Borba
 RBQ|Rurrenabaque|Rurrenabaque|ボリビア|-14.428|-67.497|LA||Rurrenabaque
 RBR|Rio Branco|Rio Branco|ブラジル|-9.869|-67.894|LA||Rio Branco-Plácido de Castro
@@ -2488,7 +2488,7 @@ RHI|Rhinelander|Rhinelander|アメリカ|45.631|-89.467|NA||Rhinelander Oneida C
 RHT|Badanjilin|Badanjilin|中国|39.225|101.546|EA||Alxa Right Banner Badanjilin
 RIA|Santa Maria|Santa Maria|ブラジル|-29.711|-53.688|LA||Santa Maria
 RIB|Riberalta|Riberalta|ボリビア|-11.009|-66.075|LA||Capitán Av. Selin Zeitun Lopez
-RIC|Richmond|Richmond|アメリカ|37.505|-77.320|NA||Richmond
+RIC|リッチモンド|Richmond|アメリカ|37.505|-77.320|NA||Richmond
 RIH|Río Hato|Río Hato|パナマ|8.376|-80.128|LA||Scarlett Martinez
 RIS|利尻|Rishiri|日本|45.242|141.186|EA||
 RIW|Riverton|Riverton|アメリカ|43.064|-108.460|NA||Central Wyoming Regional
@@ -2504,16 +2504,16 @@ RKD|Rockland|Rockland|アメリカ|44.060|-69.099|NA||Knox County Regional
 RKE|Roskilde|Roskilde|デンマーク|55.586|12.131|EU||Copenhagen Roskilde
 RKI|Sipura Island|Sipura Island|インドネシア|-2.100|99.704|SEA||Mentawai
 RKS|Rock Springs|Rock Springs|アメリカ|41.594|-109.065|NA||Southwest Wyoming Regional
-RKT|Ras Al Khaimah|Ras Al Khaimah|UAE|25.614|55.939|ME||Ras Al Khaimah
+RKT|ラス・アル・ハイマ|Ras Al Khaimah|UAE|25.614|55.939|ME||Ras Al Khaimah
 RKV|Reykjavík|Reykjavík|アイスランド|64.129|-21.938|EU||Reykjavík Domestic
-RKZ|Xigazê (Samzhubzê)|Xigazê (Samzhubzê)|中国|29.351|89.299|EA||Xigaze Peace Airport / Shigatse Air Base
+RKZ|シガツェ|Xigazê (Samzhubzê)|中国|29.351|89.299|EA||Xigaze Peace Airport / Shigatse Air Base
 RLG|Laage|Laage|ドイツ|53.918|12.278|EU||Rostock-Laage
 RLK|Bayannur|Bayannur|中国|40.926|107.741|EA||Bayannur Tianjitai
 RMA|Roma|Roma|オーストラリア|-26.545|148.775|OC||Roma
-RMF|Marsa Alam|Marsa Alam|エジプト|25.556|34.592|AF||Marsa Alam
+RMF|マルサ・アラム|Marsa Alam|エジプト|25.556|34.592|AF||Marsa Alam
 RMI|Rimini (RN)|Rimini (RN)|イタリア|44.020|12.612|EU||Federico Fellini
-RML|Colombo|Colombo|スリランカ|6.822|79.886|SA||Colombo Ratmalana
-RMO|Chişinău|Chişinău|モルドバ|46.928|28.932|EU||Chişinău
+RML|コロンボ|Colombo|スリランカ|6.822|79.886|SA||ラトマラーナ
+RMO|キシナウ|Chişinău|モルドバ|46.928|28.932|EU||Chişinău
 RMP|Rampart|Rampart|アメリカ|65.508|-150.141|NA||Rampart
 RMT|Rimatara Island|Rimatara Island|仏領ポリネシア|-22.637|-152.806|OC||Rimatara
 RMU|Corvera|Corvera|スペイン|37.803|-1.125|EU||Region of Murcia
@@ -2523,17 +2523,17 @@ RNI|Corn Island|Corn Island|ニカラグア|12.175|-83.059|LA||Corn Island
 RNJ|与論島|Yoron|日本|27.044|128.402|EA||
 RNL|Rennell Island|Rennell Island|ソロモン諸島|-11.550|160.063|OC||Rennell/Tingoa
 RNN|Rønne|Rønne|デンマーク|55.063|14.760|EU||Bornholm
-RNO|Reno|Reno|アメリカ|39.499|-119.768|NA||Reno Tahoe
+RNO|リノ|Reno|アメリカ|39.499|-119.768|NA||Reno Tahoe
 RNP|Rongelap Island|Rongelap Island|マーシャル諸島|11.157|166.887|OC||Rongelap Island
 RNS|Saint-Jacques-de-la-Lande, Ille-et-Vilaine|Saint-Jacques-de-la-Lande, Ille-et-Vilaine|フランス|48.069|-1.735|EU||Rennes-Saint-Jacques
 ROA|Roanoke|Roanoke|アメリカ|37.325|-79.975|NA||Roanoke–Blacksburg Regional
-ROB|Monrovia|Monrovia|リベリア|6.234|-10.362|AF||Roberts
+ROB|モンロビア|Monrovia|リベリア|6.234|-10.362|AF||Roberts
 ROC|Rochester|Rochester|アメリカ|43.119|-77.672|NA||Frederick Douglass Greater Rochester
 ROI|Roi Et|Roi Et|タイ|16.117|103.774|SEA||Roi Et
 ROK|Rockhampton|Rockhampton|オーストラリア|-23.380|150.475|OC||Rockhampton
 ROO|Rondonópolis|Rondonópolis|ブラジル|-16.584|-54.725|LA||Maestro Marinho Franco
-ROP|Rota Island|Rota Island|北マリアナ諸島|14.173|145.241|OC||Rota
-ROS|Rosario|Rosario|アルゼンチン|-32.904|-60.785|LA||Rosario Islas Malvinas
+ROP|ロタ島|Rota Island|北マリアナ諸島|14.173|145.241|OC||Rota
+ROS|ロサリオ|Rosario|アルゼンチン|-32.904|-60.785|LA||Rosario Islas Malvinas
 ROT|Rotorua|Rotorua|ニュージーランド|-38.109|176.317|OC||Rotorua Regional
 ROW|Roswell|Roswell|アメリカ|33.302|-104.531|NA||Roswell Air Center
 RPR|Raipur|Raipur|インド|21.180|81.739|SA||Swami Vivekananda
@@ -2547,12 +2547,12 @@ RSH|Russian Mission|Russian Mission|アメリカ|61.775|-161.319|NA||Russian Mis
 RSI|Hanak|Hanak|サウジアラビア|25.628|37.089|ME||Red Sea
 RST|Rochester|Rochester|アメリカ|43.908|-92.500|NA||Rochester
 RSU|Yeosu|Yeosu|韓国|34.842|127.617|EA||Yeosu
-RSW|Fort Myers|Fort Myers|アメリカ|26.535|-81.753|NA||Southwest Florida
+RSW|フォートマイヤーズ|Fort Myers|アメリカ|26.535|-81.753|NA||Southwest Florida
 RTA|Rotuma|Rotuma|フィジー|-12.483|177.071|OC||Rotuma
 RTB|Coxen Hole|Coxen Hole|ホンジュラス|16.317|-86.523|LA||Juan Manuel Gálvez
 RTG|Satar Tacik, Manggarai|Satar Tacik, Manggarai|インドネシア|-8.596|120.478|SEA||Frans Sales Lega
 RTI|Ba'a - Rote Island|Ba'a - Rote Island|インドネシア|-10.766|123.076|SEA||David Constantijn Saudale
-RTM|Rotterdam|Rotterdam|オランダ|51.957|4.437|EU||Rotterdam The Hague
+RTM|ロッテルダム|Rotterdam|オランダ|51.957|4.437|EU||Rotterdam The Hague
 RUA|Arua|Arua|ウガンダ|3.049|30.912|AF||Arua
 RUL|Maavaarulu|Maavaarulu|モルディブ|0.338|73.513|SA||Maavaarulaa
 RUR|Rurutu Airport|Rurutu Airport|仏領ポリネシア|-22.434|-151.361|OC||Rurutu
@@ -2571,10 +2571,10 @@ RZV|Rize|Rize|トルコ|41.180|40.849|ME||Rize–Artvin
 SAB|Zion's Hill|Zion's Hill|オランダ領カリブ|17.645|-63.221|LA||Juancho E. Yrausquin
 SAF|Santa Fe|Santa Fe|アメリカ|35.617|-106.089|NA||Santa Fe Municipal
 SAG|Kakadi|Kakadi|インド|19.689|74.374|SA||Shirdi
-SAH|Sanaa|Sanaa|イエメン|15.476|44.220|ME||Sanaa
-SAP|San Pedro Sula|San Pedro Sula|ホンジュラス|15.453|-87.924|LA||Ramón Villeda Morales
+SAH|サヌア|Sanaa|イエメン|15.476|44.220|ME||Sanaa
+SAP|サン・ペドロ・スーラ|San Pedro Sula|ホンジュラス|15.453|-87.924|LA||Ramón Villeda Morales
 SAQ|Andros Island|Andros Island|バハマ|25.054|-78.049|LA||San Andros
-SAV|Savannah|Savannah|アメリカ|32.127|-81.200|NA||Savannah Hilton Head
+SAV|サバンナ|Savannah|アメリカ|32.127|-81.200|NA||Savannah Hilton Head
 SBA|Santa Barbara|Santa Barbara|アメリカ|34.426|-119.840|NA||Santa Barbara Municipal
 SBD|San Bernardino|San Bernardino|アメリカ|34.097|-117.237|NA||San Bernardino
 SBH|Gustavia|Gustavia|サン・バルテルミー|17.904|-62.843|LA||St. Jean
@@ -2591,17 +2591,17 @@ SCK|Stockton|Stockton|アメリカ|37.893|-121.238|NA||Stockton Metropolitan
 SCM|Scammon Bay|Scammon Bay|アメリカ|61.845|-165.575|NA||Scammon Bay
 SCN|Saarbrücken|Saarbrücken|ドイツ|49.215|7.110|EU||Saarbrücken
 SCO|Aktau|Aktau|カザフスタン|43.860|51.091|SA||Aktau
-SCQ|Santiago de Compostela|Santiago de Compostela|スペイン|42.896|-8.415|EU||Santiago-Rosalía de Castro
+SCQ|サンティアゴ・デ・コンポステーラ|Santiago de Compostela|スペイン|42.896|-8.415|EU||Santiago-Rosalía de Castro
 SCR|Malung-Sälen|Malung-Sälen|スウェーデン|61.165|12.834|EU||Scandinavian Mountains
 SCT|Mori|Mori|イエメン|12.632|53.906|ME||Socotra
-SCU|Santiago|Santiago|キューバ|19.975|-75.836|LA||Antonio Maceo
+SCU|サンティアゴ・デ・クーバ|Santiago|キューバ|19.975|-75.836|LA||Antonio Maceo
 SCV|Suceava|Suceava|ルーマニア|47.688|26.354|EU||Suceava Ștefan cel Mare
 SCW|Syktyvkar|Syktyvkar|ロシア|61.647|50.845|EU||Syktyvkar
 SCY|Puerto Baquerizo Moreno|Puerto Baquerizo Moreno|エクアドル|-0.910|-89.617|LA||San Cristóbal
 SCZ|Santa Cruz/Graciosa Bay/Luova|Santa Cruz/Graciosa Bay/Luova|ソロモン諸島|-10.720|165.795|OC||Santa Cruz/Graciosa Bay/Luova
 SDD|Lubango|Lubango|アンゴラ|-14.925|13.577|AF||Lubango Mukanka
 SDE|Santiago del Estero|Santiago del Estero|アルゼンチン|-27.766|-64.310|LA||Vicecomodoro Angel D. La Paz Aragonés
-SDF|Louisville|Louisville|アメリカ|38.171|-85.735|NA||Louisville Muhammad Ali
+SDF|ルイビル|Louisville|アメリカ|38.171|-85.735|NA||Louisville Muhammad Ali
 SDG|Sanandaj Airport|Sanandaj Airport|イラン|35.246|47.009|ME||Sanandaj
 SDK|Sandakan|Sandakan|マレーシア|5.901|118.059|SEA||Sandakan
 SDL|Sundsvall/ Härnösand|Sundsvall/ Härnösand|スウェーデン|62.528|17.444|EU||Sundsvall-Härnösand
@@ -2617,13 +2617,13 @@ SEN|Southend-on-Sea, Essex|Southend-on-Sea, Essex|イギリス|51.571|0.694|EU||
 SET|Serra Talhada|Serra Talhada|ブラジル|-8.061|-38.329|LA||Santa Magalhães
 SEU|Seronera|Seronera|タンザニア|-2.458|34.822|AF||Seronera
 SFA|Sfax|Sfax|チュニジア|34.718|10.691|AF||Sfax Thyna
-SFB|Orlando|Orlando|アメリカ|28.774|-81.235|NA||Orlando Sanford
+SFB|オーランド|Orlando|アメリカ|28.774|-81.235|NA||サンフォード
 SFC|St-François|St-François|グアドループ|16.258|-61.263|LA||St-François
 SFG|Grand Case|Grand Case|サン・マルタン|18.100|-63.047|LA||Grand Case-l'Espérance
 SFJ|Kangerlussuaq|Kangerlussuaq|グリーンランド|67.010|-50.715|NA||Kangerlussuaq
 SFL|São Filipe|São Filipe|カーボベルデ|14.885|-24.480|AF||São Filipe
 SFN|Santa Fe|Santa Fe|アルゼンチン|-31.712|-60.812|LA||Sauce Viejo
-SFS|Olongapo|Olongapo|フィリピン|14.795|120.272|SEA||Subic Bay International Airport / Naval Air Station Cubi Point
+SFS|スービック|Olongapo|フィリピン|14.795|120.272|SEA||Subic Bay International Airport / Naval Air Station Cubi Point
 SFT|Skellefteå|Skellefteå|スウェーデン|64.625|21.077|EU||Skellefteå
 SGC|Surgut|Surgut|ロシア|61.341|73.406|EA||Surgut
 SGD|Sønderborg|Sønderborg|デンマーク|54.964|9.792|EU||Sønderborg
@@ -2657,25 +2657,25 @@ SJK|São José Dos Campos|São José Dos Campos|ブラジル|-23.229|-45.861|LA|
 SJL|São Gabriel da Cachoeira|São Gabriel da Cachoeira|ブラジル|-0.148|-66.986|LA||São Gabriel da Cachoeira
 SJP|São José do Rio Preto|São José do Rio Preto|ブラジル|-20.817|-49.407|LA||Prof. Eribelto Manoel Reino State
 SJT|San Angelo|San Angelo|アメリカ|31.358|-100.496|NA||San Angelo Regional Mathis Field
-SJW|Shijiazhuang|Shijiazhuang|中国|38.281|114.697|EA||Shijiazhuang Zhengding
+SJW|石家荘|Shijiazhuang|中国|38.281|114.697|EA||Shijiazhuang Zhengding
 SJZ|Velas|Velas|ポルトガル|38.666|-28.176|EU||São Jorge
 SKB|Basseterre|Basseterre|セントクリストファー・ネーヴィス|17.311|-62.719|LA||Robert L. Bradshaw
-SKD|Samarkand|Samarkand|ウズベキスタン|39.702|66.981|SA||Samarkand
+SKD|サマルカンド|Samarkand|ウズベキスタン|39.702|66.981|SA||Samarkand
 SKH|Surkhet|Surkhet|ネパール|28.586|81.636|SA||Surkhet
 SKK|Shaktoolik|Shaktoolik|アメリカ|64.371|-161.224|NA||Shaktoolik
 SKN|Hadsel|Hadsel|ノルウェー|68.579|15.033|EU||Stokmarknes Airport, Skagen
 SKO|Sokoto|Sokoto|ナイジェリア|12.916|5.208|AF||Sadiq Abubakar III
-SKT|Sialkot|Sialkot|パキスタン|32.536|74.365|SA||Sialkot
+SKT|シアールコート|Sialkot|パキスタン|32.536|74.365|SA||Sialkot
 SKU|Skiros Island|Skiros Island|ギリシャ|38.968|24.487|EU||Skiros
 SKX|Saransk|Saransk|ロシア|54.125|45.212|EU||Saransk
 SKZ|Sukkur|Sukkur|パキスタン|27.722|68.792|SA||Begum Nusrat Bhutto International Airport Sukkur
-SLA|Salta|Salta|アルゼンチン|-24.856|-65.486|LA||Martín Miguel de Güemes
+SLA|サルタ|Salta|アルゼンチン|-24.856|-65.486|LA||Martín Miguel de Güemes
 SLD|Sliač|Sliač|スロバキア|48.638|19.134|EU||Sliač
 SLE|Salem|Salem|アメリカ|44.910|-123.003|NA||Salem-Willamette Valley Airport/McNary Field
 SLH|Sola|Sola|バヌアツ|-13.852|167.537|OC||Sola
 SLI|Solwesi|Solwesi|ザンビア|-12.174|26.365|AF||Solwesi
 SLK|Saranac Lake|Saranac Lake|アメリカ|44.387|-74.205|NA||Adirondack Regional
-SLL|Salalah|Salalah|オマーン|17.039|54.091|ME||Salalah
+SLL|サラーラ|Salalah|オマーン|17.039|54.091|ME||Salalah
 SLM|Salamanca|Salamanca|スペイン|40.952|-5.502|EU||Salamanca
 SLN|Salina|Salina|アメリカ|38.791|-97.652|NA||Salina Municipal
 SLP|San Luis Potosí|San Luis Potosí|メキシコ|22.262|-100.936|LA||Ponciano Arriaga
@@ -2684,7 +2684,7 @@ SLU|Castries|Castries|セントルシア|14.020|-60.993|LA||George F. L. Charles
 SLW|Saltillo|Saltillo|メキシコ|25.538|-100.928|LA||Plan de Guadalupe
 SLX|Salt Cay|Salt Cay|タークス・カイコス諸島|21.333|-71.200|LA||Salt Cay
 SLY|Salekhard|Salekhard|ロシア|66.591|66.611|EA||Salekhard
-SLZ|São Luís|São Luís|ブラジル|-2.586|-44.235|LA||Marechal Cunha Machado
+SLZ|サン・ルイス|São Luís|ブラジル|-2.586|-44.235|LA||Marechal Cunha Machado
 SMA|Vila do Porto|Vila do Porto|ポルトガル|36.971|-25.171|EU||Santa Maria
 SMI|Samos Island|Samos Island|ギリシャ|37.690|26.912|EU||Samos
 SMK|St Michael|St Michael|アメリカ|63.490|-162.110|NA||St Michael
@@ -2696,11 +2696,11 @@ SMS|Vohilava|Vohilava|マダガスカル|-17.094|49.816|AF||Sainte Marie
 SMT|Sorriso|Sorriso|ブラジル|-12.479|-55.672|LA||Adolino Bedin Regional
 SMW|Smara|Smara|西サハラ|26.732|-11.684|AF||Smara
 SMX|Santa Maria|Santa Maria|アメリカ|34.899|-120.457|NA||Santa Maria Public Airport Captain G Allan Hancock Field
-SNA|Santa Ana|Santa Ana|アメリカ|33.675|-117.869|NA||John Wayne Orange County
+SNA|サンタアナ|Santa Ana|アメリカ|33.675|-117.869|NA||オレンジカウンティ
 SNB|Milikapiti|Milikapiti|オーストラリア|-11.418|130.648|OC||Snake Bay
 SNC|Salinas/La Libertad|Salinas/La Libertad|エクアドル|-2.210|-80.985|LA||General Ulpiano Paez
 SNE|Preguiça|Preguiça|カーボベルデ|16.589|-24.284|AF||Preguiça
-SNN|Shannon|Shannon|アイルランド|52.702|-8.925|EU||Shannon
+SNN|シャノン|Shannon|アイルランド|52.702|-8.925|EU||Shannon
 SNO|Sakon Nakhon Airport|Sakon Nakhon Airport|タイ|17.195|104.119|SEA||Sakon Nakhon
 SNP|St Paul Island|St Paul Island|アメリカ|57.166|-170.223|NA||St Paul Island
 SNU|Santa Clara|Santa Clara|キューバ|22.492|-79.943|LA||Abel Santamaria
@@ -2708,7 +2708,7 @@ SNV|Santa Elena de Uairén|Santa Elena de Uairén|ベネズエラ|4.555|-61.145|
 SNW|Thandwe|Thandwe|ミャンマー (ビルマ)|18.461|94.300|SEA||Thandwe
 SNX|Semnan|Semnan|イラン|35.591|53.495|ME||Semnan Municipal
 SOB|Sármellék|Sármellék|ハンガリー|46.686|17.159|EU||Hévíz–Balaton
-SOC|Surakarta|Surakarta|インドネシア|-7.516|110.757|SEA||Adisoemarmo
+SOC|ソロ|Surakarta|インドネシア|-7.516|110.757|SEA||Adisoemarmo
 SOD|Sorocaba|Sorocaba|ブラジル|-23.478|-47.490|LA||Sorocaba
 SOG|Sogndal|Sogndal|ノルウェー|61.156|7.138|EU||Sogndal Airport, Haukåsen
 SOJ|Sørkjosen|Sørkjosen|ノルウェー|69.787|20.959|EU||Sørkjosen
@@ -2725,15 +2725,15 @@ SPI|Springfield|Springfield|アメリカ|39.844|-89.678|NA||Abraham Lincoln Capi
 SPP|Menongue|Menongue|アンゴラ|-14.658|17.720|AF||Menongue
 SPR|San Pedro|San Pedro|ベリーズ|17.914|-87.971|LA||John Greif II
 SPS|Wichita Falls|Wichita Falls|アメリカ|33.989|-98.492|NA||Wichita Falls Municipal Airport / Sheppard Air Force Base
-SPX|Al Jiza|Al Jiza|エジプト|30.108|30.896|AF||Sphinx
+SPX|カイロ|Al Jiza|エジプト|30.108|30.896|AF||スフィンクス
 SPY|San Pedro Airport|San Pedro Airport|コートジボワール|4.747|-6.661|AF||San Pedro
 SQD|Shangrao (Hengfeng)|Shangrao (Hengfeng)|中国|28.380|117.964|EA||Shangrao Sanqingshan
 SQG|Sintang|Sintang|インドネシア|-0.045|111.458|SEA||Tebelian
 SQJ|Sanming (Sha)|Sanming (Sha)|中国|26.426|117.834|EA||Sanming Shaxian
 SQL|San Carlos|San Carlos|アメリカ|37.513|-122.251|NA||San Carlos
 SRA|Santa Rosa|Santa Rosa|ブラジル|-27.907|-54.521|LA||Luis Alberto Lehr
-SRE|Sucre|Sucre|ボリビア|-19.247|-65.150|LA||Alcantarí
-SRG|Semarang|Semarang|インドネシア|-6.971|110.373|SEA||Jenderal Ahmad Yani
+SRE|スクレ|Sucre|ボリビア|-19.247|-65.150|LA||Alcantarí
+SRG|スマラン|Semarang|インドネシア|-6.971|110.373|SEA||Jenderal Ahmad Yani
 SRL|Mulegé|Mulegé|メキシコ|27.093|-112.099|LA||Palo Verde
 SRP|Leirvik|Leirvik|ノルウェー|59.792|5.341|EU||Stord Airport, Sørstokken
 SRQ|Sarasota/Bradenton|Sarasota/Bradenton|アメリカ|27.395|-82.554|NA||Sarasota Bradenton
@@ -2741,7 +2741,7 @@ SRT|Soroti|Soroti|ウガンダ|1.728|33.623|AF||Soroti
 SRV|Stony River|Stony River|アメリカ|61.790|-156.589|NA||Stony River 2
 SRY|Sari|Sari|イラン|36.644|53.189|ME||Sari Dasht-e Naz
 SRZ|Santa Cruz|Santa Cruz|ボリビア|-17.812|-63.172|LA||El Trompillo
-SSG|Malabo|Malabo|赤道ギニア|3.755|8.709|AF||Malabo
+SSG|マラボ|Malabo|赤道ギニア|3.755|8.709|AF||Malabo
 SSJ|Alstahaug|Alstahaug|ノルウェー|65.957|12.469|EU||Sandnessjøen Airport, Stokka
 SSR|Pentecost Island|Pentecost Island|バヌアツ|-15.471|168.152|OC||Sara
 SST|Santa Teresita|Santa Teresita|アルゼンチン|-36.542|-56.722|LA||Santa Teresita
@@ -2753,44 +2753,44 @@ STG|St George|St George|アメリカ|56.577|-169.664|NA||St George
 STI|Santiago|Santiago|ドミニカ共和国|19.404|-70.604|LA||Cibao
 STM|Santarém|Santarém|ブラジル|-2.422|-54.793|LA||Santarém - Maestro Wilson Fonseca
 STS|Santa Rosa|Santa Rosa|アメリカ|38.509|-122.813|NA||Charles M. Schulz Sonoma County
-STT|Charlotte Amalie|Charlotte Amalie|米領ヴァージン諸島|18.337|-64.973|LA||Cyril E. King
-STV|Surat|Surat|インド|21.116|72.743|SA||Surat
+STT|セント・トーマス島|Charlotte Amalie|米領ヴァージン諸島|18.337|-64.973|LA||Cyril E. King
+STV|スーラト|Surat|インド|21.116|72.743|SA||Surat
 STW|Stavropol|Stavropol|ロシア|45.109|42.113|EU||Stavropol Shpakovskoye
 STX|Christiansted|Christiansted|米領ヴァージン諸島|17.701|-64.803|LA||Henry E. Rohlsen
-SUF|Lamezia Terme (CZ)|Lamezia Terme (CZ)|イタリア|38.906|16.246|EU||Lamezia Terme Sant'Eufemia
+SUF|ラメツィア・テルメ|Lamezia Terme (CZ)|イタリア|38.906|16.246|EU||Lamezia Terme Sant'Eufemia
 SUG|Surigao City|Surigao City|フィリピン|9.756|125.481|SEA||Surigao
 SUI|Sukhumi|Sukhumi|ジョージア|42.858|41.128|ME||Vladislav Ardzinba Sukhum
 SUJ|Satu Mare|Satu Mare|ルーマニア|47.703|22.886|EU||Satu Mare
 SUK|Batagay-Alyta|Batagay-Alyta|ロシア|67.792|130.394|EA||Sakkyryr
 SUN|Hailey|Hailey|アメリカ|43.504|-114.296|NA||Friedman Memorial
 SUR|Summer Beaver|Summer Beaver|カナダ|52.709|-88.542|NA||Summer Beaver
-SUV|Nausori|Nausori|フィジー|-18.044|178.561|OC||Nausori
+SUV|スバ|Nausori|フィジー|-18.044|178.561|OC||Nausori
 SUX|Sioux City|Sioux City|アメリカ|42.398|-96.382|NA||Sioux Gateway Airport / Brigadier General Bud Day Field
 SUY|Suntar|Suntar|ロシア|62.185|117.635|EA||Suntar
 SVA|Savoonga|Savoonga|アメリカ|63.686|-170.493|NA||Savoonga
 SVB|Sambava|Sambava|マダガスカル|-14.279|50.175|AF||Sambava
 SVC|Silver City|Silver City|アメリカ|32.637|-108.155|NA||Grant County
 SVD|Kingstown|Kingstown|セントビンセント及びグレナディーン諸島|13.160|-61.149|LA||Argyle
-SVG|Stavanger|Stavanger|ノルウェー|58.877|5.638|EU||Stavanger Airport, Sola
+SVG|スタヴァンゲル|Stavanger|ノルウェー|58.877|5.638|EU||Stavanger Airport, Sola
 SVI|San Vicente Del Caguán|San Vicente Del Caguán|コロンビア|2.152|-74.766|LA||Eduardo Falla Solano
 SVJ|Svolvær|Svolvær|ノルウェー|68.243|14.669|EU||Svolvær Airport, Helle
 SVL|Savonlinna|Savonlinna|フィンランド|61.943|28.945|EU||Savonlinna
-SVO|Moscow|Moscow|ロシア|55.977|37.387|EU|MOW|Sheremetyevo
+SVO|モスクワ|Moscow|ロシア|55.977|37.387|EU|MOW|シェレメーチエヴォ
 SVS|Stevens Village|Stevens Village|アメリカ|66.017|-149.057|NA||Stevens Village
 SVU|Savusavu|Savusavu|フィジー|-16.803|179.341|OC||Savusavu
-SVX|Yekaterinburg|Yekaterinburg|ロシア|56.743|60.803|EA||Koltsovo
+SVX|エカテリンブルク|Yekaterinburg|ロシア|56.743|60.803|EA||Koltsovo
 SVZ|San Antonio del Tachira|San Antonio del Tachira|ベネズエラ|7.841|-72.440|LA||Juan Vicente Gómez
-SWA|Jieyang (Rongcheng)|Jieyang (Rongcheng)|中国|23.552|116.503|EA||Jieyang Chaoshan
+SWA|掲陽|Jieyang (Rongcheng)|中国|23.552|116.503|EA||汕頭
 SWF|Newburgh|Newburgh|アメリカ|41.504|-74.109|NA||New York Stewart
 SWL|San Vicente|San Vicente|フィリピン|10.524|119.273|SEA||San Vicente
 SWO|Stillwater|Stillwater|アメリカ|36.162|-97.086|NA||Stillwater Regional
 SWQ|Sumbawa Besar|Sumbawa Besar|インドネシア|-8.489|117.412|SEA||Sultan Muhammad Kaharuddin III
 SWX|Shakawe|Shakawe|ボツワナ|-18.374|21.833|AF||Shakawe
-SXB|Strasbourg|Strasbourg|フランス|48.538|7.628|EU||Strasbourg
+SXB|ストラスブール|Strasbourg|フランス|48.538|7.628|EU||Strasbourg
 SXK|Saumlaki-Yamdena Island|Saumlaki-Yamdena Island|インドネシア|-7.848|131.337|SEA||Mathilda Batlayeri
-SXM|Sint Maarten|Sint Maarten|シント・マールテン|18.041|-63.109|LA||Princess Juliana
+SXM|セント・マーチン島|Sint Maarten|シント・マールテン|18.041|-63.109|LA||Princess Juliana
 SXP|Nunam Iqua|Nunam Iqua|アメリカ|62.521|-164.848|NA||Nunam Iqua
-SXR|Srinagar|Srinagar|インド|33.987|74.774|SA||Srinagar
+SXR|シュリーナガル|Srinagar|インド|33.987|74.774|SA||Srinagar
 SYM|Pu'er|Pu'er|中国|22.793|100.959|EA||Pu'er Simao
 SYO|庄内|Shonai|日本|38.812|139.787|EA||
 SYQ|San Jose|San Jose|コスタリカ|9.957|-84.140|LA||Tobías Bolaños
@@ -2798,9 +2798,9 @@ SYR|Syracuse|Syracuse|アメリカ|43.111|-76.106|NA||Syracuse Hancock
 SYS|Saskylakh|Saskylakh|ロシア|71.928|114.080|EA||Saskylakh
 SYU|Sue Islet|Sue Islet|オーストラリア|-10.208|142.825|OC||Warraber Island
 SYY|Stornoway, Western Isles|Stornoway, Western Isles|イギリス|58.216|-6.331|EU||Stornoway
-SYZ|Shiraz|Shiraz|イラン|29.539|52.590|ME||Shiraz Shahid Dastghaib
+SYZ|シーラーズ|Shiraz|イラン|29.539|52.590|ME||Shiraz Shahid Dastghaib
 SZA|Soyo|Soyo|アンゴラ|-6.141|12.372|AF||Soyo
-SZB|Subang|Subang|マレーシア|3.131|101.549|SEA||Sultan Abdul Aziz Shah
+SZB|クアラルンプール|Subang|マレーシア|3.131|101.549|SEA|KUL|スバン
 SZE|Semera|Semera|エチオピア|11.787|40.992|AF||Semera
 SZF|Samsun|Samsun|トルコ|41.254|36.568|ME||Samsun-Çarşamba
 SZH|Shuozhou|Shuozhou|中国|39.273|112.692|EA||Shuozhou Zirun
@@ -2810,13 +2810,13 @@ SZY|Szymany|Szymany|ポーランド|53.482|20.938|EU||Olsztyn-Mazury
 SZZ|Szczecin(Glewice)|Szczecin(Glewice)|ポーランド|53.585|14.902|EU||Solidarity Szczecin–Goleniów
 TAB|Scarborough|Scarborough|トリニダード・トバゴ|11.150|-60.831|LA||A.N.R. Robinson
 TAC|Tacloban City|Tacloban City|フィリピン|11.228|125.028|SEA||Daniel Z. Romualdez
-TAG|Panglao|Panglao|フィリピン|9.573|123.770|SEA||Bohol-Panglao
+TAG|ボホール島|Panglao|フィリピン|9.573|123.770|SEA||パングラオ
 TAH|Tanna Island|Tanna Island|バヌアツ|-19.455|169.224|OC||Whitegrass
 TAI|Taiz|Taiz|イエメン|13.686|44.139|ME||Taiz
 TAL|Tanana|Tanana|アメリカ|65.174|-152.109|NA||Ralph M Calhoun Memorial
 TAM|Ciudad Madero|Ciudad Madero|メキシコ|22.293|-97.867|LA||General Francisco Javier Mina
 TAP|Tapachula|Tapachula|メキシコ|14.795|-92.370|LA||Tapachula
-TAS|Tashkent|Tashkent|ウズベキスタン|41.258|69.281|SA||Tashkent
+TAS|タシケント|Tashkent|ウズベキスタン|41.258|69.281|SA||Tashkent
 TAT|Poprad|Poprad|スロバキア|49.071|20.241|EU||Poprad-Tatry
 TAY|Tartu|Tartu|エストニア|58.307|26.686|EU||Tartu
 TAZ|Daşoguz|Daşoguz|トルクメニスタン|41.760|59.836|SA||Dashoguz
@@ -2830,7 +2830,7 @@ TBN|Fort Leonard Wood|Fort Leonard Wood|アメリカ|37.742|-92.141|NA||Waynesvi
 TBO|Tabora|Tabora|タンザニア|-5.076|32.833|AF||Tabora
 TBP|Tumbes|Tumbes|ペルー|-3.552|-80.381|LA||Captain Pedro Canga Rodríguez
 TBT|Tabatinga|Tabatinga|ブラジル|-4.256|-69.936|LA||Tabatinga
-TBZ|Tabriz|Tabriz|イラン|38.134|46.235|ME||Tabriz
+TBZ|タブリーズ|Tabriz|イラン|38.134|46.235|ME||Tabriz
 TCA|Tennant Creek|Tennant Creek|オーストラリア|-19.634|134.183|OC||Tennant Creek
 TCB|Treasure Cay|Treasure Cay|バハマ|26.745|-77.391|LA||Treasure Cay
 TCD|Tarapacá|Tarapacá|コロンビア|-2.896|-69.750|LA||Tarapacá
@@ -2856,8 +2856,8 @@ TEX|Telluride|Telluride|アメリカ|37.954|-107.908|NA||Telluride Regional
 TEZ|Tezpur Airport|Tezpur Airport|インド|26.709|92.785|SA||Tezpur
 TFF|Tefé|Tefé|ブラジル|-3.383|-64.724|LA||Tefé
 TFI|Tufi|Tufi|パプアニューギニア|-9.076|149.320|OC||Tufi
-TFN|Tenerife|Tenerife|スペイン|28.483|-16.342|AF||Tenerife Norte-Ciudad de La Laguna
-TGD|Podgorica|Podgorica|モンテネグロ|42.359|19.252|EU||Podgorica Airport / Podgorica Golubovci Airbase
+TFN|テネリフェ島|Tenerife|スペイン|28.483|-16.342|AF|TCI|北空港
+TGD|ポドゴリツァ|Podgorica|モンテネグロ|42.359|19.252|EU||Podgorica Airport / Podgorica Golubovci Airbase
 TGG|Kuala Terengganu|Kuala Terengganu|マレーシア|5.383|103.103|SEA||Sultan Mahmud
 TGH|Tongoa Island|Tongoa Island|バヌアツ|-16.891|168.551|OC||Tongoa
 TGJ|Tiga|Tiga|ニューカレドニア|-21.096|167.804|OC||Tiga
@@ -2875,13 +2875,13 @@ THL|Tachileik|Tachileik|ミャンマー (ビルマ)|20.484|99.935|SEA||Tachileik
 THN|Trollhättan|Trollhättan|スウェーデン|58.318|12.345|EU||Trollhättan-Vänersborg
 THO|Þórshöfn|Þórshöfn|アイスランド|66.218|-15.335|EU||Þórshöfn
 THQ|Tianshui (Maiji)|Tianshui (Maiji)|中国|34.560|105.860|EA||Tianshui Maijishan
-THR|Tehran|Tehran|イラン|35.689|51.314|ME||Mehrabad
+THR|テヘラン|Tehran|イラン|35.689|51.314|ME||メヘラーバード
 THS|Sukhothai Airport|Sukhothai Airport|タイ|17.238|99.818|SEA||Sukhothai
 THX|Turukhansk|Turukhansk|ロシア|65.797|87.935|EA||Turukhansk
 TIE|Tippi|Tippi|エチオピア|7.202|35.415|AF||Tippi
-TIF|Taif|Taif|サウジアラビア|21.485|40.544|ME||Taif
+TIF|ターイフ|Taif|サウジアラビア|21.485|40.544|ME||Taif
 TIH|Tuherahera|Tuherahera|仏領ポリネシア|-15.120|-148.231|OC||Tikehau
-TIJ|Tijuana|Tijuana|メキシコ|32.541|-116.970|LA||General Abelardo L. Rodriguez
+TIJ|ティフアナ|Tijuana|メキシコ|32.541|-116.970|LA||General Abelardo L. Rodriguez
 TIM|Timika|Timika|インドネシア|-4.530|136.887|SEA||Mozes Kilangin
 TIN|Tindouf|Tindouf|アルジェリア|27.700|-8.167|AF||Tindouf
 TIQ|Tinian Island|Tinian Island|北マリアナ諸島|14.999|145.619|OC||Francisco Manglona Borja / Tinian
@@ -2903,16 +2903,16 @@ TKD|Sekondi-Takoradi|Sekondi-Takoradi|ガーナ|4.896|-1.775|AF||Takoradi
 TKF|Truckee|Truckee|アメリカ|39.319|-120.141|NA||Truckee Tahoe
 TKG|Bandar Lampung|Bandar Lampung|インドネシア|-5.247|105.183|SEA||Radin Inten II
 TKJ|Tok|Tok|アメリカ|63.329|-142.954|NA||Tok Junction
-TKK|Weno Island|Weno Island|ミクロネシア連邦|7.462|151.843|OC||Chuuk
+TKK|チューク|Weno Island|ミクロネシア連邦|7.462|151.843|OC||Chuuk
 TKM|Taksimo|Taksimo|ロシア|56.362|114.930|EA||Taksimo
 TKN|徳之島|Amagi|日本|27.836|128.881|EA||
 TKP|Takapoto Airport|Takapoto Airport|仏領ポリネシア|-14.710|-145.246|OC||Takapoto
 TKQ|Kigoma|Kigoma|タンザニア|-4.886|29.671|AF||Kigoma
-TKU|Turku|Turku|フィンランド|60.514|22.263|EU||Turku
+TKU|トゥルク|Turku|フィンランド|60.514|22.263|EU||Turku
 TKV|Tatakoto|Tatakoto|仏領ポリネシア|-17.355|-138.447|OC||Tatakoto
 TKX|Takaroa Airport|Takaroa Airport|仏領ポリネシア|-14.456|-145.025|OC||Takaroa
 TLA|Teller|Teller|アメリカ|65.240|-166.339|NA||Teller
-TLC|Toluca|Toluca|メキシコ|19.337|-99.566|LA||Adolfo López Mateos
+TLC|トルーカ|Toluca|メキシコ|19.337|-99.566|LA||Adolfo López Mateos
 TLE|Toliara|Toliara|マダガスカル|-23.383|43.728|AF||Toliara
 TLH|Tallahassee|Tallahassee|アメリカ|30.401|-84.354|NA||Tallahassee
 TLI|Toli Toli-Celebes Island|Toli Toli-Celebes Island|インドネシア|1.123|120.794|SEA||Sultan Bantilan
@@ -2931,21 +2931,21 @@ TMI|Tumling Tar|Tumling Tar|ネパール|27.315|87.193|SA||Tumling Tar
 TMJ|Termez|Termez|ウズベキスタン|37.287|67.312|SA||Termez
 TML|Tamale|Tamale|ガーナ|9.554|-0.866|AF||Yakubu Tali
 TMM|Toamasina|Toamasina|マダガスカル|-18.114|49.392|AF||Toamasina Ambalamanasy
-TMP|Tampere / Pirkkala|Tampere / Pirkkala|フィンランド|61.414|23.604|EU||Tampere-Pirkkala
+TMP|タンペレ|Tampere / Pirkkala|フィンランド|61.414|23.604|EU||Tampere-Pirkkala
 TMR|Tamanrasset|Tamanrasset|アルジェリア|22.811|5.451|AF||Aguenar – Hadj Bey Akhamok
-TMS|São Tomé|São Tomé|サントメ・プリンシペ|0.378|6.712|AF||São Tomé
+TMS|サントメ|São Tomé|サントメ・プリンシペ|0.378|6.712|AF||São Tomé
 TMT|Oriximiná|Oriximiná|ブラジル|-1.490|-56.397|LA||Trombetas
 TMW|Tamworth|Tamworth|オーストラリア|-31.078|150.845|OC||Tamworth
 TMX|Timimoun|Timimoun|アルジェリア|29.237|0.276|AF||Timimoun
-TNA|Jinan (Licheng)|Jinan (Licheng)|中国|36.857|117.216|EA||Jinan Yaoqiang
+TNA|済南|Jinan (Licheng)|中国|36.857|117.216|EA||Jinan Yaoqiang
 TNC|Tin City|Tin City|アメリカ|65.563|-167.922|NA||Tin City Long Range Radar Station
 TND|Trinidad|Trinidad|キューバ|21.788|-79.997|LA||Alberto Delgado
 TNE|種子島|Tanegashima|日本|30.605|130.991|EA||
-TNG|Tangier|Tangier|モロッコ|35.732|-5.921|AF||Tangier Ibn Battuta
+TNG|タンジェ|Tangier|モロッコ|35.732|-5.921|AF||Tangier Ibn Battuta
 TNH|Tonghua|Tonghua|中国|42.048|125.734|EA||Tonghua Sanyuanpu
 TNJ|Tanjung Pinang-Bintan Island|Tanjung Pinang-Bintan Island|インドネシア|0.924|104.533|SEA||Raja Haji Fisabilillah
 TNK|Tununak|Tununak|アメリカ|60.570|-165.247|NA||Tununak
-TNN|Tainan (Rende)|Tainan (Rende)|台湾|22.950|120.206|EA||Tainan International Airport / Tainan Air Base
+TNN|台南|Tainan (Rende)|台湾|22.950|120.206|EA||Tainan International Airport / Tainan Air Base
 TOD|Tioman Island|Tioman Island|マレーシア|2.818|104.160|SEA||Tioman
 TOE|Tozeur|Tozeur|チュニジア|33.940|8.111|AF||Tozeur Nefta
 TOF|Tomsk|Tomsk|ロシア|56.380|85.208|EA||Tomsk Kamov
@@ -2959,27 +2959,27 @@ TPJ|Taplejung|Taplejung|ネパール|27.351|87.695|SA||Taplejung
 TPP|Tarapoto|Tarapoto|ペルー|-6.509|-76.373|LA||Cadete FAP Guillermo Del Castillo Paredes
 TPQ|Tepic|Tepic|メキシコ|21.420|-104.842|LA||Amado Nervo National
 TPS|Trapani (TP)|Trapani (TP)|イタリア|37.911|12.488|EU||Vincenzo Florio Airport Trapani-Birgi
-TQO|Tulum|Tulum|メキシコ|20.172|-87.660|LA||Felipe Carrillo Puerto International Airport Tulum
+TQO|トゥルム|Tulum|メキシコ|20.172|-87.660|LA||Felipe Carrillo Puerto International Airport Tulum
 TRA|多良間島|Tarama|日本|24.654|124.675|EA||
 TRC|Torreón|Torreón|メキシコ|25.562|-103.405|LA||Francisco Sarabia Tinoco
-TRD|Trondheim|Trondheim|ノルウェー|63.458|10.924|EU||Trondheim Airport, Værnes
+TRD|トロンハイム|Trondheim|ノルウェー|63.458|10.924|EU||Trondheim Airport, Værnes
 TRE|Balemartine, Argyll and Bute|Balemartine, Argyll and Bute|イギリス|56.499|-6.869|EU||Tiree
 TRF|Sandefjord(Torp)|Sandefjord(Torp)|ノルウェー|59.187|10.259|EU||Sandefjord Airport, Torp
 TRG|Tauranga|Tauranga|ニュージーランド|-37.672|176.196|OC||Tauranga
 TRI|Blountville|Blountville|アメリカ|36.475|-82.407|NA||Tri-Cities Regional TN/VA
 TRK|Tarakan|Tarakan|インドネシア|3.325|117.564|SEA||Juwata International Airport / Suharnoko Harbani AFB
-TRN|Caselle Torinese (TO)|Caselle Torinese (TO)|イタリア|45.201|7.650|EU||Turin
+TRN|トリノ|Caselle Torinese (TO)|イタリア|45.201|7.650|EU||Turin
 TRR|Trincomalee|Trincomalee|スリランカ|8.539|81.181|SA||China Bay
-TRS|Ronchi dei Legionari/Trieste|Ronchi dei Legionari/Trieste|イタリア|45.828|13.467|EU||Trieste
+TRS|トリエステ|Ronchi dei Legionari/Trieste|イタリア|45.828|13.467|EU||Trieste
 TRT|Toraja|Toraja|インドネシア|-3.184|119.919|SEA||Toraja
-TRU|Trujillo|Trujillo|ペルー|-8.082|-79.109|LA||Capitán FAP Carlos Martínez de Pinillos
-TRV|Thiruvananthapuram|Thiruvananthapuram|インド|8.482|76.920|SA||Thiruvananthapuram
-TRW|South Tarawa|South Tarawa|キリバス|1.382|173.147|OC||Bonriki
-TRZ|Tiruchirappalli|Tiruchirappalli|インド|10.763|78.718|SA||Tiruchirappalli
-TSF|Treviso (TV)|Treviso (TV)|イタリア|45.648|12.194|EU||Treviso
+TRU|トルヒーヨ|Trujillo|ペルー|-8.082|-79.109|LA||Capitán FAP Carlos Martínez de Pinillos
+TRV|ティルヴァナンタプラム|Thiruvananthapuram|インド|8.482|76.920|SA||Thiruvananthapuram
+TRW|タラワ|South Tarawa|キリバス|1.382|173.147|OC||Bonriki
+TRZ|ティルチラーパッリ|Tiruchirappalli|インド|10.763|78.718|SA||Tiruchirappalli
+TSF|トレヴィーゾ|Treviso (TV)|イタリア|45.648|12.194|EU||Treviso
 TSJ|対馬|Tsushima|日本|34.285|129.331|EA||
 TSM|Taos|Taos|アメリカ|36.452|-105.677|NA||Taos Regional
-TSR|Timişoara|Timişoara|ルーマニア|45.810|21.338|EU||Timișoara Traian Vuia
+TSR|ティミショアラ|Timişoara|ルーマニア|45.810|21.338|EU||Timișoara Traian Vuia
 TST|Trang|Trang|タイ|7.509|99.617|SEA||Trang
 TSV|Townsville|Townsville|オーストラリア|-19.253|146.767|OC||Townsville Airport / RAAF Base Townsville
 TTA|Tan Tan|Tan Tan|モロッコ|28.448|-11.162|AF||Tan Tan
@@ -2995,12 +2995,12 @@ TUF|Tours, Indre-et-Loire|Tours, Indre-et-Loire|フランス|47.432|0.728|EU||To
 TUG|Tuguegarao City|Tuguegarao City|フィリピン|17.643|121.733|SEA||Tuguegarao
 TUI|Turaif|Turaif|サウジアラビア|31.692|38.732|ME||Turaif Domestic
 TUK|Turbat|Turbat|パキスタン|25.985|63.029|SA||Turbat
-TUL|Tulsa|Tulsa|アメリカ|36.197|-95.886|NA||Tulsa
+TUL|タルサ|Tulsa|アメリカ|36.197|-95.886|NA||Tulsa
 TUO|Taupo|Taupo|ニュージーランド|-38.740|176.084|OC||Taupo
 TUP|Tupelo|Tupelo|アメリカ|34.268|-88.770|NA||Tupelo Regional
 TUR|Tucuruí|Tucuruí|ブラジル|-3.786|-49.720|LA||Tucuruí
-TUS|Tucson|Tucson|アメリカ|32.115|-110.938|NA||Tucson
-TUU|Tabuk|Tabuk|サウジアラビア|28.371|36.625|ME||Prince Sultan bin Abdulaziz
+TUS|ツーソン|Tucson|アメリカ|32.115|-110.938|NA||Tucson
+TUU|タブーク|Tabuk|サウジアラビア|28.371|36.625|ME||Prince Sultan bin Abdulaziz
 TVC|Traverse City|Traverse City|アメリカ|44.741|-85.582|NA||Cherry Capital
 TVF|Thief River Falls|Thief River Falls|アメリカ|48.066|-96.185|NA||Thief River Falls Regional
 TVS|Tangshan (Fengrun)|Tangshan (Fengrun)|中国|39.718|118.003|EA||Tangshan Sannühe
@@ -3014,10 +3014,10 @@ TWT|Bongao|Bongao|フィリピン|5.048|119.743|SEA||Sanga Sanga
 TWU|Tawau|Tawau|マレーシア|4.313|118.122|SEA||Tawau
 TXE|Takengon|Takengon|インドネシア|4.721|96.852|SEA||Rembele
 TXK|Texarkana|Texarkana|アメリカ|33.454|-93.991|NA||Texarkana Regional Airport (Webb Field)
-TXN|Huangshan|Huangshan|中国|29.733|118.256|EA||Huangshan Tunxi
+TXN|黄山|Huangshan|中国|29.733|118.256|EA||Huangshan Tunxi
 TYF|Torsby|Torsby|スウェーデン|60.158|12.991|EU||Torsby
 TYL|Talara|Talara|ペルー|-4.577|-81.254|LA||Captain Victor Montes Arias
-TYN|Taiyuan|Taiyuan|中国|37.747|112.628|EA||Taiyuan Wusu
+TYN|太原|Taiyuan|中国|37.747|112.628|EA||Taiyuan Wusu
 TYR|Tyler|Tyler|アメリカ|32.354|-95.402|NA||Tyler Pounds Regional
 TYS|Knoxville/Maryville|Knoxville/Maryville|アメリカ|35.811|-83.994|NA||McGhee Tyson
 TZA|Belize City|Belize City|ベリーズ|17.517|-88.196|LA||Sir Barry Bowen Municipal
@@ -3038,10 +3038,10 @@ UDI|Uberlândia|Uberlândia|ブラジル|-18.884|-48.226|LA||Ten. Cel. Aviador C
 UDR|Udaipur|Udaipur|インド|24.618|73.896|SA||Maharana Pratap
 UEL|Quelimane|Quelimane|モザンビーク|-17.855|36.869|AF||Quelimane
 UEO|久米島|Kumejima|日本|26.363|126.714|EA||
-UET|Quetta|Quetta|パキスタン|30.251|66.938|SA||Quetta
-UFA|Ufa|Ufa|ロシア|54.557|55.874|EU||Ufa
+UET|クエッタ|Quetta|パキスタン|30.251|66.938|SA||Quetta
+UFA|ウファ|Ufa|ロシア|54.557|55.874|EU||Ufa
 UGA|Bulgan|Bulgan|モンゴル|48.855|103.476|EA||Bulgan
-UGC|Urgench|Urgench|ウズベキスタン|41.583|60.643|SA||Urgench
+UGC|ウルゲンチ|Urgench|ウズベキスタン|41.583|60.643|SA||Urgench
 UGU|Bilogai|Bilogai|インドネシア|-3.740|137.031|SEA||Bilorai
 UIB|Quibdó|Quibdó|コロンビア|5.691|-76.641|LA||El Caraño
 UIH|Quy Nohn|Quy Nohn|ベトナム|13.955|109.042|SEA||Phu Cat
@@ -3054,7 +3054,7 @@ UKG|Ust-Kuyga|Ust-Kuyga|ロシア|70.011|135.645|EA||Ust-Kuyga
 UKK|Ust-Kamenogorsk (Oskemen)|Ust-Kamenogorsk (Oskemen)|カザフスタン|50.035|82.496|SA||Oskemen
 UKX|Ust-Kut|Ust-Kut|ロシア|56.857|105.730|EA||Ust-Kut
 ULG|Ölgii|Ölgii|モンゴル|48.993|89.923|EA||Ölgii Mongolei
-ULH|Al-Ula|Al-Ula|サウジアラビア|26.484|38.117|ME||Al-Ula
+ULH|アルウラー|Al-Ula|サウジアラビア|26.484|38.117|ME||Al-Ula
 ULK|Lensk|Lensk|ロシア|60.724|114.825|EA||Lensk
 ULO|Ulaangom|Ulaangom|モンゴル|50.067|91.938|EA||Ulaangom
 ULP|Quilpie Airport|Quilpie Airport|オーストラリア|-26.609|144.254|OC||Quilpie
@@ -3085,15 +3085,15 @@ USN|Ulsan|Ulsan|韓国|35.593|129.352|EA||Ulsan
 USR|Ust-Nera|Ust-Nera|ロシア|64.550|143.115|EA||Ust-Nera
 UST|St Augustine|St Augustine|アメリカ|29.959|-81.340|NA||Northeast Florida Regional
 USU|Coron|Coron|フィリピン|12.122|120.101|SEA||Francisco B. Reyes (Busuanga)
-UTH|Udon Thani|Udon Thani|タイ|17.386|102.789|SEA||Udon Thani
+UTH|ウドンタニ|Udon Thani|タイ|17.386|102.789|SEA||Udon Thani
 UTK|Utirik Island|Utirik Island|マーシャル諸島|11.222|169.851|OC||Utirik
 UTN|Upington|Upington|南アフリカ|-28.400|21.264|AF||Upington
 UTO|Utopia Creek|Utopia Creek|アメリカ|65.993|-153.704|NA||Indian Mountain LRRS
-UTP|Rayong|Rayong|タイ|12.680|101.005|SEA||U-Tapao–Rayong–Pattaya
+UTP|パタヤ|Rayong|タイ|12.680|101.005|SEA||ウタパオ
 UTT|Mthatha|Mthatha|南アフリカ|-31.546|28.673|AF||K. D. Matanzima
 UUA|Bugulma|Bugulma|ロシア|54.641|52.800|EU||Bugulma
 UUD|Ulan Ude|Ulan Ude|ロシア|51.809|107.440|EA||Baikal
-UUS|Yuzhno-Sakhalinsk|Yuzhno-Sakhalinsk|ロシア|46.885|142.717|EA||Yuzhno-Sakhalinsk
+UUS|ユジノサハリンスク|Yuzhno-Sakhalinsk|ロシア|46.885|142.717|EA||Yuzhno-Sakhalinsk
 UVE|Ouvéa|Ouvéa|ニューカレドニア|-20.641|166.573|OC||Ouvéa
 UVF|Vieux Fort|Vieux Fort|セントルシア|13.733|-60.953|LA||Hewanorra
 UVI|União da Vitória|União da Vitória|ブラジル|-26.233|-51.067|LA||José Cleto
@@ -3109,14 +3109,14 @@ VAM|Maamigili|Maamigili|モルディブ|3.472|72.833|SA||Villa International Air
 VAN|Van|Van|トルコ|38.468|43.332|ME||Van Ferit Melen
 VAO|Suavanao|Suavanao|ソロモン諸島|-7.586|158.731|OC||Suavanao
 VAQ|Vanavara|Vanavara|ロシア|60.356|102.310|EA||Vanavara
-VAR|Varna|Varna|ブルガリア|43.232|27.825|EU||Varna
+VAR|ヴァルナ|Varna|ブルガリア|43.232|27.825|EU||Varna
 VAS|Sivas|Sivas|トルコ|39.814|36.904|ME||Sivas Nuri Demirağ
-VAV|Vava'u Island|Vava'u Island|トンガ|-18.585|-173.962|OC||Vava'u
+VAV|ババウ島|Vava'u Island|トンガ|-18.585|-173.962|OC||Vava'u
 VAW|Vardø|Vardø|ノルウェー|70.355|31.045|EU||Vardø Airport, Svartnes
 VBS|Montichiari (BS)|Montichiari (BS)|イタリア|45.429|10.331|EU||Brescia Gabriele d'Annunzio
 VBV|Vanua Balavu|Vanua Balavu|フィジー|-17.269|-178.976|OC||Vanua Balavu
 VBY|Visby|Visby|スウェーデン|57.663|18.346|EU||Visby
-VCA|Can Tho|Can Tho|ベトナム|10.083|105.709|SEA||Can Tho
+VCA|カントー|Can Tho|ベトナム|10.083|105.709|SEA||Can Tho
 VCL|Tam Nghĩa|Tam Nghĩa|ベトナム|15.403|108.706|SEA||Chu Lai
 VCS|Con Dao|Con Dao|ベトナム|8.732|106.633|SEA||Con Dao
 VCT|Victoria|Victoria|アメリカ|28.853|-96.919|NA||Victoria Regional
@@ -3130,7 +3130,7 @@ VDZ|Valdez|Valdez|アメリカ|61.133|-146.247|NA||Valdez Pioneer Field
 VEE|Venetie|Venetie|アメリカ|67.009|-146.366|NA||Venetie
 VEL|Vernal|Vernal|アメリカ|40.436|-109.512|NA||Vernal Regional
 VEO|Severo-Yeniseysk|Severo-Yeniseysk|ロシア|60.373|93.012|EA||Severo-Yeniseysk
-VER|Veracruz|Veracruz|メキシコ|19.140|-96.189|LA||General Heriberto Jara
+VER|ベラクルス|Veracruz|メキシコ|19.140|-96.189|LA||General Heriberto Jara
 VGA|Vijayawada|Vijayawada|インド|16.530|80.805|SA||Vijayawada
 VGO|Vigo|Vigo|スペイン|42.232|-8.627|EU||Vigo
 VHM|Vilhelmina|Vilhelmina|スウェーデン|64.579|16.834|EU||Vilhelmina South Lapland
@@ -3140,10 +3140,10 @@ VII|Vinh|Vinh|ベトナム|18.738|105.671|SEA||Vinh
 VIJ|Spanish Town|Spanish Town|英領ヴァージン諸島|18.447|-64.428|LA||Virgin Gorda
 VIL|Dakhla|Dakhla|西サハラ|23.718|-15.932|AF||Dakhla
 VIT|Alava|Alava|スペイン|42.883|-2.724|EU||Vitoria
-VIX|Vitória|Vitória|ブラジル|-20.258|-40.285|LA||Eurico de Aguiar Salles
+VIX|ヴィトーリア|Vitória|ブラジル|-20.258|-40.285|LA||Eurico de Aguiar Salles
 VJB|Xai-Xai|Xai-Xai|モザンビーク|-24.893|33.753|AF||Xai-Xai Chongoene
 VKG|Rach Gia|Rach Gia|ベトナム|9.958|105.132|SEA||Rach Gia
-VKO|Moscow|Moscow|ロシア|55.591|37.262|EU|MOW|Vnukovo
+VKO|モスクワ|Moscow|ロシア|55.591|37.262|EU|MOW|ヴヌーコヴォ
 VKT|Vorkuta|Vorkuta|ロシア|67.489|63.993|EA||Vorkuta
 VLD|Valdosta|Valdosta|アメリカ|30.782|-83.277|NA||Valdosta Regional
 VLL|Valladolid|Valladolid|スペイン|41.706|-4.852|EU||Valladolid
@@ -3151,7 +3151,7 @@ VLN|Valencia|Valencia|ベネズエラ|10.150|-67.928|LA||Arturo Michelena
 VLS|Epi Island|Epi Island|バヌアツ|-16.796|168.177|OC||Valesdir
 VLV|Valera|Valera|ベネズエラ|9.340|-70.584|LA||Dr. Antonio Nicolás Briceño
 VMU|Baimuru|Baimuru|パプアニューギニア|-7.497|144.822|OC||Baimuru
-VNS|Varanasi|Varanasi|インド|25.452|82.863|SA||Lal Bahadur Shastri
+VNS|ヴァラナシ|Varanasi|インド|25.452|82.863|SA||Lal Bahadur Shastri
 VNX|Vilanculo|Vilanculo|モザンビーク|-22.018|35.313|AF||Vilankulo
 VOG|Volgograd|Volgograd|ロシア|48.781|44.339|EU||Volgograd
 VOL|Nea Anchialos|Nea Anchialos|ギリシャ|39.220|22.794|EU||Nea Anchialos National
@@ -3161,21 +3161,21 @@ VPN|Vopnafjörður|Vopnafjörður|アイスランド|65.721|-14.851|EU||Vopnafj�
 VPS|Valparaiso|Valparaiso|アメリカ|30.481|-86.516|NA||Destin-Fort Walton Beach
 VPY|Chimoio|Chimoio|モザンビーク|-19.151|33.429|AF||Chimoio
 VQS|Vieques|Vieques|プエルトリコ|18.135|-65.494|LA||Antonio Rivera Rodriguez
-VRA|Matanzas|Matanzas|キューバ|23.034|-81.435|LA||Juan Gualberto Gomez
+VRA|バラデロ|Matanzas|キューバ|23.034|-81.435|LA||Juan Gualberto Gomez
 VRB|Vero Beach|Vero Beach|アメリカ|27.656|-80.418|NA||Vero Beach Regional
 VRC|Virac|Virac|フィリピン|13.576|124.206|SEA||Virac
 VRL|Vila Real|Vila Real|ポルトガル|41.274|-7.720|EU||Vila Real
-VRN|Caselle (VR)|Caselle (VR)|イタリア|45.395|10.887|EU||Verona Villafranca Valerio Catullo
-VSA|Villahermosa|Villahermosa|メキシコ|17.994|-92.818|LA||Carlos Rovirosa Pérez
+VRN|ヴェローナ|Caselle (VR)|イタリア|45.395|10.887|EU||Verona Villafranca Valerio Catullo
+VSA|ビジャエルモサ|Villahermosa|メキシコ|17.994|-92.818|LA||Carlos Rovirosa Pérez
 VSE|Viseu|Viseu|ポルトガル|40.725|-7.889|EU||Aerodromo Goncalves Lobato (Viseu Airport)
 VST|Stockholm / Västerås|Stockholm / Västerås|スウェーデン|59.589|16.634|EU||Stockholm Västerås
 VSV|Shravasti|Shravasti|インド|27.500|82.033|SA||Shravasti
 VTU|Las Tunas|Las Tunas|キューバ|20.988|-76.936|LA||Hermanos Ameijeiras
-VTZ|Visakhapatnam|Visakhapatnam|インド|17.972|83.504|SA||Alluri Sitarama Raju International Airport (Vizag)
+VTZ|ヴィシャーカパトナム|Visakhapatnam|インド|17.972|83.504|SA||Alluri Sitarama Raju International Airport (Vizag)
 VUP|Valledupar|Valledupar|コロンビア|10.435|-73.249|LA||Alfonso López Pumarejo
 VUS|Velikiy Ustyug|Velikiy Ustyug|ロシア|60.788|46.260|EU||Velikiy Ustyug
 VVC|Villavicencio|Villavicencio|コロンビア|4.168|-73.614|LA||Vanguardia
-VVO|Artyom|Artyom|ロシア|43.396|132.148|EA||Vladivostok
+VVO|ウラジオストク|Artyom|ロシア|43.396|132.148|EA||Vladivostok
 VVZ|Illizi|Illizi|アルジェリア|26.723|8.623|AF||Illizi Takhamalt
 VXC|Lichinga|Lichinga|モザンビーク|-13.274|35.266|AF||Lichinga
 VXE|São Pedro|São Pedro|カーボベルデ|16.833|-25.055|AF||Cesaria Evora
@@ -3208,7 +3208,7 @@ WKK|Aleknagik|Aleknagik|アメリカ|59.283|-158.618|NA||Aleknagik / New
 WLH|Walaha|Walaha|バヌアツ|-15.412|167.691|OC||Walaha
 WLK|Selawik|Selawik|アメリカ|66.600|-159.986|NA||Selawik
 WLS|Wallis Island|Wallis Island|ウォリス・フツナ|-13.239|-176.199|OC||Hihifo
-WMI|Nowy Dwór Mazowiecki|Nowy Dwór Mazowiecki|ポーランド|52.451|20.652|EU||Warsaw Modlin
+WMI|ワルシャワ|Nowy Dwór Mazowiecki|ポーランド|52.451|20.652|EU||モドリン
 WMN|Maroantsetra|Maroantsetra|マダガスカル|-15.438|49.689|AF||Maroantsetra
 WMO|White Mountain|White Mountain|アメリカ|64.689|-163.413|NA||White Mountain
 WMT|Zunyi|Zunyi|中国|27.962|106.435|EA||Zunyi Maotai
@@ -3220,13 +3220,13 @@ WNN|Wunnumin Lake|Wunnumin Lake|カナダ|52.894|-89.289|NA||Wunnumin Lake
 WNP|Naga|Naga|フィリピン|13.585|123.270|SEA||Naga
 WNR|Windorah|Windorah|オーストラリア|-25.411|142.668|OC||Windorah
 WNS|Nawabashah|Nawabashah|パキスタン|26.219|68.390|SA||Shaheed Benazirabad
-WNZ|Wenzhou (Longwan)|Wenzhou (Longwan)|中国|27.911|120.853|EA||Wenzhou Longwan
+WNZ|温州|Wenzhou (Longwan)|中国|27.911|120.853|EA||Wenzhou Longwan
 WOS|Wonsan|Wonsan|北朝鮮|39.165|127.488|EA||Wonsan Kalma
 WRE|Whangarei|Whangarei|ニュージーランド|-35.769|174.364|OC||Whangarei
 WRG|Wrangell|Wrangell|アメリカ|56.484|-132.370|NA||Wrangell
-WRO|Wrocław|Wrocław|ポーランド|51.104|16.882|EU||Copernicus Wrocław
+WRO|ヴロツワフ|Wrocław|ポーランド|51.104|16.882|EU||Copernicus Wrocław
 WRY|Westray, Orkney Islands|Westray, Orkney Islands|イギリス|59.350|-2.950|EU||Westray
-WSI|Sydney|Sydney|オーストラリア|-33.883|150.713|OC||Western Sydney International (Nancy-Bird Walton)
+WSI|シドニー|Sydney|オーストラリア|-33.883|150.713|OC||西シドニー
 WSK|Wushan|Wushan|中国|31.069|109.709|EA||Chongqing Wushan
 WSN|South Naknek|South Naknek|アメリカ|58.702|-157.005|NA||South Naknek Number 2
 WST|Westerly|Westerly|アメリカ|41.350|-71.803|NA||Westerly State
@@ -3242,9 +3242,9 @@ WUN|Wiluna Airport|Wiluna Airport|オーストラリア|-26.633|120.222|OC||Wilu
 WUS|Wuyishan|Wuyishan|中国|27.702|118.001|EA||Nanping Wuyishan
 WUT|Xinzhou|Xinzhou|中国|38.597|112.969|EA||Xinzhou Wutaishan
 WUU|Wau|Wau|南スーダン|7.726|27.975|AF||Wau
-WUX|Wuxi|Wuxi|中国|31.497|120.430|EA||Sunan Shuofang
+WUX|無錫|Wuxi|中国|31.497|120.430|EA||Sunan Shuofang
 WUZ|Tangbu|Tangbu|中国|23.403|111.093|EA||Wuzhou Xijiang
-WVB|Walvis Bay(Rooikop)|Walvis Bay(Rooikop)|ナミビア|-22.979|14.647|AF||Walvis Bay
+WVB|ウォルビスベイ|Walvis Bay(Rooikop)|ナミビア|-22.979|14.647|AF||Walvis Bay
 WWK|Wewak|Wewak|パプアニューギニア|-3.584|143.669|OC||Wewak
 WWT|Mertarvik|Mertarvik|アメリカ|60.810|-164.500|NA||Mertarvik
 WXN|Wanzhou|Wanzhou|中国|30.802|108.433|EA||Wanzhou Wuqiao
@@ -3267,7 +3267,7 @@ XMH|Manihi Airport|Manihi Airport|仏領ポリネシア|-14.435|-146.068|OC||Man
 XMS|Macas|Macas|エクアドル|-2.299|-78.121|LA||Coronel E Carvajal
 XMY|Yam Island|Yam Island|オーストラリア|-9.899|142.774|OC||Yam Island
 XNA|Fayetteville/Springdale/Rogers|Fayetteville/Springdale/Rogers|アメリカ|36.282|-94.307|NA||Northwest Arkansas National
-XNN|Haidong (Huzhu Tu Autonomous County)|Haidong (Huzhu Tu Autonomous County)|中国|36.528|102.040|EA||Xining Caojiabao
+XNN|西寧|Haidong (Huzhu Tu Autonomous County)|中国|36.528|102.040|EA||Xining Caojiabao
 XPK|Pukatawagan|Pukatawagan|カナダ|55.749|-101.266|NA||Pukatawagan
 XPL|Palmerola|Palmerola|ホンジュラス|14.382|-87.621|LA||Palmerola
 XQP|Quepos|Quepos|コスタリカ|9.443|-84.130|LA||Quepos Managua
@@ -3288,7 +3288,7 @@ YAG|Fort Frances|Fort Frances|カナダ|48.656|-93.443|NA||Fort Frances Municipa
 YAK|Yakutat|Yakutat|アメリカ|59.509|-139.660|NA||Yakutat
 YAL|Alert Bay|Alert Bay|カナダ|50.582|-126.916|NA||Alert Bay
 YAM|Sault Ste Marie|Sault Ste Marie|カナダ|46.483|-84.508|NA||Sault Ste Marie
-YAP|Yap Island|Yap Island|ミクロネシア連邦|9.499|138.083|OC||Yap
+YAP|ヤップ島|Yap Island|ミクロネシア連邦|9.499|138.083|OC||Yap
 YAS|Yasawa Island|Yasawa Island|フィジー|-16.759|177.545|OC||Yasawa Island
 YAT|Attawapiskat|Attawapiskat|カナダ|52.928|-82.432|NA||Attawapiskat
 YAX|Angling Lake|Angling Lake|カナダ|53.849|-89.579|NA||Wapekeka
@@ -3315,7 +3315,7 @@ YCM|Niagara-on-the-Lake|Niagara-on-the-Lake|カナダ|43.192|-79.172|NA||Niagara
 YCO|Kugluktuk|Kugluktuk|カナダ|67.816|-115.143|NA||Kugluktuk
 YCR|Cross Lake|Cross Lake|カナダ|54.610|-97.762|NA||Cross Lake (Charlie Sinclair Memorial)
 YCS|Chesterfield Inlet|Chesterfield Inlet|カナダ|63.347|-90.731|NA||Chesterfield Inlet
-YCU|Yuncheng (Yanhu)|Yuncheng (Yanhu)|中国|35.118|111.034|EA||Yuncheng Yanhu
+YCU|運城|Yuncheng (Yanhu)|中国|35.118|111.034|EA||Yuncheng Yanhu
 YCY|Clyde River|Clyde River|カナダ|70.486|-68.517|NA||Clyde River
 YDA|Dawson City|Dawson City|カナダ|64.043|-139.128|NA||Dawson City
 YDF|Deer Lake|Deer Lake|カナダ|49.208|-57.396|NA||Deer Lake
@@ -3349,7 +3349,7 @@ YHA|Port Hope Simpson|Port Hope Simpson|カナダ|52.528|-56.286|NA||Port Hope S
 YHG|Charlottetown|Charlottetown|カナダ|52.766|-56.112|NA||Charlottetown
 YHI|Ulukhaktok|Ulukhaktok|カナダ|70.763|-117.806|NA||Ulukhaktok Holman
 YHK|Gjoa Haven|Gjoa Haven|カナダ|68.636|-95.850|NA||Gjoa Haven
-YHM|Hamilton|Hamilton|カナダ|43.171|-79.929|NA||John C. Munro Hamilton
+YHM|ハミルトン(カナダ)|Hamilton|カナダ|43.171|-79.929|NA||John C. Munro Hamilton
 YHO|Hopedale|Hopedale|カナダ|55.449|-60.228|NA||Hopedale
 YHP|Poplar Hill|Poplar Hill|カナダ|52.113|-94.256|NA||Poplar Hill
 YHR|Chevery|Chevery|カナダ|50.468|-59.638|NA||Chevery
@@ -3363,7 +3363,7 @@ YIK|Ivujivik|Ivujivik|カナダ|62.417|-77.925|NA||Ivujivik
 YIN|Ili (Yining / Ghulja)|Ili (Yining / Ghulja)|中国|43.956|81.330|EA||Ili Yining
 YIO|Pond Inlet|Pond Inlet|カナダ|72.689|-77.969|NA||Pond Inlet
 YIV|Island Lake|Island Lake|カナダ|53.857|-94.654|NA||Island Lake
-YIW|Yiwu/Jinhua|Yiwu/Jinhua|中国|29.342|120.031|EA||Yiwu
+YIW|義烏|Yiwu/Jinhua|中国|29.342|120.031|EA||Yiwu
 YKA|Kamloops|Kamloops|カナダ|50.703|-120.449|NA||Kamloops John Moose Fulton Field Regional
 YKF|Breslau|Breslau|カナダ|43.461|-80.379|NA||Region of Waterloo
 YKG|Kangirsuk|Kangirsuk|カナダ|60.027|-69.999|NA||Kangirsuk
@@ -3372,14 +3372,14 @@ YKL|Schefferville|Schefferville|カナダ|54.805|-66.805|NA||Schefferville
 YKM|Yakima|Yakima|アメリカ|46.568|-120.544|NA||Yakima Air Terminal McAllister Field
 YKO|Hakkari|Hakkari|トルコ|37.550|44.238|ME||Hakkari Yüksekova
 YKQ|Waskaganish|Waskaganish|カナダ|51.473|-78.758|NA||Waskaganish
-YKS|Yakutsk|Yakutsk|ロシア|62.093|129.771|EA||Platon Oyunsky Yakutsk
+YKS|ヤクーツク|Yakutsk|ロシア|62.093|129.771|EA||Platon Oyunsky Yakutsk
 YKU|Chisasibi|Chisasibi|カナダ|53.806|-78.917|NA||Chisasibi
 YLC|Kimmirut|Kimmirut|カナダ|62.848|-69.878|NA||Kimmirut
 YLE|Whatì|Whatì|カナダ|63.132|-117.246|NA||Whatì
 YLH|Lansdowne House|Lansdowne House|カナダ|52.196|-87.934|NA||Lansdowne House
 YLK|Barrie|Barrie|カナダ|44.485|-79.555|NA||Barrie-Lake Simcoe Regional
 YLL|Lloydminster|Lloydminster|カナダ|53.309|-110.073|NA||Lloydminster
-YLW|Kelowna|Kelowna|カナダ|49.956|-119.378|NA||Kelowna
+YLW|ケロウナ|Kelowna|カナダ|49.956|-119.378|NA||Kelowna
 YLX|Yulin|Yulin|中国|22.433|110.120|EA||Yulin Fumian
 YMH|Mary's Harbour|Mary's Harbour|カナダ|52.303|-55.847|NA||Mary's Harbour
 YMM|Fort McMurray|Fort McMurray|カナダ|56.653|-111.222|NA||Fort McMurray
@@ -3390,7 +3390,7 @@ YMS|Yurimaguas|Yurimaguas|ペルー|-5.894|-76.118|LA||Moises Benzaquen Rengifo
 YMT|Chibougamau|Chibougamau|カナダ|49.772|-74.528|NA||Chapais
 YMX|Montréal|Montréal|カナダ|45.680|-74.039|NA||Montreal Mirabel
 YNA|Natashquan|Natashquan|カナダ|50.190|-61.789|NA||Natashquan
-YNB|Yanbu|Yanbu|サウジアラビア|24.144|38.063|ME||Prince Abdulmohsen Bin Abdulaziz
+YNB|ヤンブー|Yanbu|サウジアラビア|24.144|38.063|ME||Prince Abdulmohsen Bin Abdulaziz
 YNC|Wemindji|Wemindji|カナダ|53.011|-78.831|NA||Wemindji
 YND|Gatineau|Gatineau|カナダ|45.522|-75.564|NA||Ottawa / Gatineau
 YNE|Norway House|Norway House|カナダ|53.958|-97.844|NA||Norway House
@@ -3399,9 +3399,9 @@ YNL|Points North Landing|Points North Landing|カナダ|58.277|-104.082|NA||Poin
 YNO|North Spirit Lake|North Spirit Lake|カナダ|52.490|-92.971|NA||North Spirit Lake
 YNP|Natuashish|Natuashish|カナダ|55.914|-61.184|NA||Natuashish
 YNS|Nemiscau|Nemiscau|カナダ|51.691|-76.136|NA||Nemiscau
-YNT|Yantai|Yantai|中国|37.660|120.978|EA||Yantai Penglai
-YNY|Gonghang-ro|Gonghang-ro|韓国|38.060|128.670|EA||Yangyang
-YNZ|Yancheng (Tinghu)|Yancheng (Tinghu)|中国|33.428|120.205|EA||Yancheng Nanyang
+YNT|煙台|Yantai|中国|37.660|120.978|EA||Yantai Penglai
+YNY|襄陽|Gonghang-ro|韓国|38.060|128.670|EA||Yangyang
+YNZ|塩城|Yancheng (Tinghu)|中国|33.428|120.205|EA||Yancheng Nanyang
 YOC|Old Crow|Old Crow|カナダ|67.571|-139.839|NA||Old Crow
 YOG|Ogoki Post|Ogoki Post|カナダ|51.659|-85.902|NA||Ogoki Post
 YOH|Oxford House|Oxford House|カナダ|54.933|-95.279|NA||Oxford House
@@ -3486,7 +3486,7 @@ YWL|Williams Lake|Williams Lake|カナダ|52.183|-122.054|NA||Williams Lake
 YWM|Williams Harbour|Williams Harbour|カナダ|52.567|-55.785|NA||Williams Harbour
 YWP|Webequie|Webequie|カナダ|52.959|-87.375|NA||Webequie
 YXC|Cranbrook|Cranbrook|カナダ|49.611|-115.782|NA||Cranbrook/Canadian Rockies
-YXE|Saskatoon|Saskatoon|カナダ|52.171|-106.701|NA||Saskatoon John G. Diefenbaker
+YXE|サスカトゥーン|Saskatoon|カナダ|52.171|-106.701|NA||Saskatoon John G. Diefenbaker
 YXH|Medicine Hat|Medicine Hat|カナダ|50.019|-110.721|NA||Medicine Hat Regional
 YXJ|Fort Saint John|Fort Saint John|カナダ|56.238|-120.740|NA||Fort St John / North Peace Regional
 YXL|Sioux Lookout|Sioux Lookout|カナダ|50.114|-91.905|NA||Sioux Lookout
@@ -3507,7 +3507,7 @@ YYH|Taloyoak|Taloyoak|カナダ|69.547|-93.577|NA||Taloyoak
 YYL|Lynn Lake|Lynn Lake|カナダ|56.864|-101.076|NA||Lynn Lake
 YYQ|Churchill|Churchill|カナダ|58.739|-94.065|NA||Churchill
 YYR|Goose Bay|Goose Bay|カナダ|53.319|-60.426|NA||Goose Bay
-YYT|St. John's|St. John's|カナダ|47.619|-52.752|NA||St. John's
+YYT|セントジョンズ|St. John's|カナダ|47.619|-52.752|NA||St. John's
 YYY|Mont-Joli|Mont-Joli|カナダ|48.609|-68.208|NA||Mont Joli
 YZF|Yellowknife|Yellowknife|カナダ|62.463|-114.440|NA||Yellowknife
 YZG|Salluit|Salluit|カナダ|62.179|-75.667|NA||Salluit
@@ -3518,12 +3518,12 @@ YZU|Whitecourt|Whitecourt|カナダ|54.144|-115.787|NA||Whitecourt
 YZV|Sept-Îles|Sept-Îles|カナダ|50.223|-66.266|NA||Sept-Îles
 YZY|Zhangye (Ganzhou)|Zhangye (Ganzhou)|中国|38.802|100.675|EA||Zhangye Ganzhou
 YZZ|Trail|Trail|カナダ|49.056|-117.609|NA||Trail Regional
-ZAD|Zadar|Zadar|クロアチア|44.097|15.354|EU||Zadar
+ZAD|ザダル|Zadar|クロアチア|44.097|15.354|EU||Zadar
 ZAH|Zahedan|Zahedan|イラン|29.476|60.906|ME||Zahedan
 ZAL|Valdivia|Valdivia|チリ|-39.650|-73.086|LA||Pichoy
-ZAM|Zamboanga|Zamboanga|フィリピン|6.922|122.060|SEA||Zamboanga
+ZAM|サンボアンガ|Zamboanga|フィリピン|6.922|122.060|SEA||Zamboanga
 ZAT|Zhaotong|Zhaotong|中国|27.206|103.692|EA||Zhaotong Zhaoyang
-ZAZ|Zaragoza|Zaragoza|スペイン|41.666|-1.042|EU||Zaragoza
+ZAZ|サラゴサ|Zaragoza|スペイン|41.666|-1.042|EU||Zaragoza
 ZBF|South Tetagouche|South Tetagouche|カナダ|47.630|-65.739|NA||Bathurst
 ZBR|Konarak|Konarak|イラン|25.443|60.382|ME||Chabahar Konarak
 ZCL|Zacatecas|Zacatecas|メキシコ|22.895|-102.687|LA||General Leobardo C. Ruiz
@@ -3537,11 +3537,11 @@ ZFM|Fort Mcpherson|Fort Mcpherson|カナダ|67.407|-134.860|NA||Fort Mcpherson
 ZFN|Tulita|Tulita|カナダ|64.909|-125.570|NA||Tulita
 ZGI|Gods River|Gods River|カナダ|54.840|-94.079|NA||Gods River
 ZGS|Le Golfe-du-Saint-Laurent|Le Golfe-du-Saint-Laurent|カナダ|50.260|-60.674|NA||La Romaine
-ZHA|Zhanjiang|Zhanjiang|中国|21.482|110.590|EA||Zhanjiang Wuchuan
+ZHA|湛江|Zhanjiang|中国|21.482|110.590|EA||Zhanjiang Wuchuan
 ZHY|Zhongwei (Shapotou)|Zhongwei (Shapotou)|中国|37.573|105.154|EA||Zhongwei Shapotou
-ZIA|Moscow|Moscow|ロシア|55.553|38.150|EU|MOW|Zhukovsky
+ZIA|モスクワ|Moscow|ロシア|55.553|38.150|EU|MOW|ジュコーフスキー
 ZIG|Ziguinchor|Ziguinchor|セネガル|12.556|-16.283|AF||Ziguinchor
-ZIH|Ixtapa|Ixtapa|メキシコ|17.602|-101.461|LA||Ixtapa-Zihuatanejo
+ZIH|イスタパ|Ixtapa|メキシコ|17.602|-101.461|LA||Ixtapa-Zihuatanejo
 ZIX|Zhigansk|Zhigansk|ロシア|66.797|123.361|EA||Zhigansk
 ZKE|Kashechewan|Kashechewan|カナダ|52.283|-81.678|NA||Kashechewan
 ZKP|Zyryanka|Zyryanka|ロシア|65.749|150.889|EA||Zyryanka
@@ -3559,12 +3559,12 @@ ZSA|San Salvador|San Salvador|バハマ|24.063|-74.523|LA||San Salvador
 ZSE|Saint-Pierre|Saint-Pierre|レユニオン|-21.319|55.423|AF||Saint-Pierre Pierrefonds
 ZSJ|Sandy Lake|Sandy Lake|カナダ|53.064|-93.344|NA||Sandy Lake
 ZTB|Tête-à-la-Baleine|Tête-à-la-Baleine|カナダ|50.674|-59.384|NA||Tête-à-la-Baleine
-ZTH|Zakynthos|Zakynthos|ギリシャ|37.751|20.884|EA||Zakynthos International Airport "Dionysios Solomos"
+ZTH|ザキントス島|Zakynthos|ギリシャ|37.751|20.884|EA||Zakynthos International Airport "Dionysios Solomos"
 ZTM|Shamattawa|Shamattawa|カナダ|55.864|-92.081|NA||Shamattawa
-ZUH|Zhuhai (Jinwan)|Zhuhai (Jinwan)|中国|22.006|113.376|EA||Zhuhai Jinwan
+ZUH|珠海|Zhuhai (Jinwan)|中国|22.006|113.376|EA||Zhuhai Jinwan
 ZUM|Churchill Falls|Churchill Falls|カナダ|53.562|-64.106|NA||Churchill Falls
 ZWL|Wollaston Lake|Wollaston Lake|カナダ|58.107|-103.172|NA||Wollaston Lake
 ZYI|Zunyi|Zunyi|中国|27.811|107.247|EA||Zunyi Xinzhou
-ZYL|Sylhet|Sylhet|バングラデシュ|24.964|91.865|SA||Osmany
+ZYL|シレット|Sylhet|バングラデシュ|24.964|91.865|SA||Osmany
 ZZH|Zaozhuang|Zaozhuang|中国|34.907|117.408|EA||Zaozhuang Yiyun
 `;
