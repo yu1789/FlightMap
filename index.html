@@ -111,6 +111,10 @@
           <label class="span2">最大飛行時間（直行便の目安）：<output id="maxhOut"></output>
             <input type="range" id="maxh" min="1" max="21" value="21">
           </label>
+          <label class="span2 price-range">料金（1名）
+            <span><input type="number" id="minPrice" min="0" step="1000" placeholder="下限なし" inputmode="numeric"> 〜
+            <input type="number" id="maxPrice" min="0" step="1000" placeholder="上限なし" inputmode="numeric"> 円</span>
+          </label>
         </div>
         <div class="sub-head">アライアンス</div>
         <div class="chips" id="alliances"></div>

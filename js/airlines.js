@@ -92,3 +92,12 @@ window.AIRLINE_SITES = {
   LA: 'https://www.latamairlines.com/', AV: 'https://www.avianca.com/', CM: 'https://www.copaair.com/',
   AM: 'https://aeromexico.com/',
 };
+
+// 検索条件を入れた結果画面を直接開ける航空会社（実際に開いて確認できたものだけ）
+// 引数: { o: 出発空港, d: 到着空港, dep: 'YYYY-MM-DD', ret: 'YYYY-MM-DD' | '', adults }
+window.AIRLINE_DEEPLINKS = {
+  FR: ({ o, d, dep, ret, adults }) => `https://www.ryanair.com/gb/en/trip/flights/select?adults=${adults}&teens=0&children=0&infants=0&dateOut=${dep}`
+    + (ret ? `&dateIn=${ret}&isReturn=true` : '&isReturn=false') + `&originIata=${o}&destinationIata=${d}`,
+  AS: ({ o, d, dep, ret, adults }) => `https://www.alaskaair.com/search/results?A=${adults}&C=0&L=0&O=${o}&D=${d}&OD=${dep}`
+    + (ret ? `&DD=${ret}&RT=true` : '&RT=false'),
+};

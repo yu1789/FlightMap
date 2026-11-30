@@ -263,3 +263,13 @@ input[type=range] { accent-color: var(--accent); }
 .tag.near { background: #e7f5ff; color: #1864ab; }
 .suggest li.metro .code, .suggest li.country .code { color: var(--accent, #7048e8); }
 .suggest li.country .code { font-size: 11px; }
+.price-range span { display: flex; align-items: center; gap: 6px; margin-top: 4px; }
+.price-range input { width: 100px; }
+.tabs { display: flex; gap: 6px; margin-bottom: 10px; }
+.tab { flex: 1; border: 1px solid var(--line); background: var(--panel); border-radius: 8px; padding: 6px 8px; font-size: 13px; cursor: pointer; color: var(--text); }
+.tab.active { border-color: var(--text); font-weight: 700; }
+.tab .n { color: var(--muted); font-weight: 400; margin-left: 4px; font-size: 12px; }
+.focus-head { margin-bottom: 8px; }
+.focus-head .route { font-weight: 700; margin-top: 6px; }
+.focus-head .meta { color: var(--muted); font-size: 12px; }
+.frow { cursor: pointer; }
