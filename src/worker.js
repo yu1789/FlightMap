@@ -4,7 +4,7 @@
 // - /api/status : 動作モード（実データ / デモ）
 // トークンは `npx wrangler secret put TRAVELPAYOUTS_TOKEN` で設定。未設定ならデモ価格。
 
-import { collect, enrich, noteSearch, saveFares } from './store.js';
+import { collect, enrich, noteApiUse, noteSearch, saveFares } from './store.js';
 import { health, runAndRecord } from './health.js';
 
 const API_URL ='https://api.travelpayouts.com/aviasales/v3/prices_for_dates';
@@ -234,6 +234,8 @@ export default {
         return json(502, { error: `料金APIエラー: ${e.message || e}` });
       }
       if (token && env.DB) {
+        // 利用者の検索で使った API の回数（自動収集の量の調整に使う）
+        ctx.waitUntil(noteApiUse(env.DB, q.destination ? 1 : 2).catch(() => {}));
         const live = payload.fares;
         try {
           payload.fares = await enrich(env.DB, q, live);
