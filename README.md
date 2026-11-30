@@ -1,0 +1,79 @@
+# Sorazu — 地図で探す航空券
+
+世界地図の上で出発地・目的地を選び、路線ごとの最安値を地図上の価格ラベルで比べられるサイトです。
+最安値の候補から、そのままGoogle フライト / スカイスキャナー / KAYAK / Aviasales の検索結果へ移動できます。
+
+## できること
+
+| 機能 | 内容 |
+| --- | --- |
+| 地図から選択 | 空港をクリックで追加・解除。空港のない場所をクリックすると半径 100〜2000 km の空港をまとめて追加 |
+| 柔軟な目的地 | 複数選択、地域ごと（ヨーロッパ全域など）、「どこでも」、未選択（＝全世界の最安値） |
+| 日程 | 日付指定（前後 0〜3 日）／月で探す／日付未定。月・未定のときは滞在日数で絞り込み |
+| 最安値マップ | 目的地ごとの最安値を地図に表示（緑＝安い、橙＝中くらい、赤＝高い）。クリックで便の詳細と予約リンク |
+| 絞り込み | アライアンス（スター／ワンワールド／スカイチーム／LCC／その他）、航空会社、直行便のみ、最大飛行時間 |
+
+## 起動
+
+Python 3.10 以上が必要です。追加のライブラリは要りません。
+
+```powershell
+python server.py
+# → http://localhost:8000
+```
+
+### 実際の料金データを使う
+
+1. [Travelpayouts](https://www.travelpayouts.com/) に無料登録し、API トークンを取得
+2. `.env.example` を `.env` にコピーし、`TRAVELPAYOUTS_TOKEN=` にトークンを書く
+3. サーバーを再起動
+
+トークンが無いときは**デモ価格**（距離から作った架空の値）で動きます。画面上部に「デモ価格」と表示されます。
+
+> 料金は Aviasales のユーザーが過去 48 時間ほどに検索した結果のキャッシュです。ふだんあまり検索されない路線や日付は出てこないことがあります。最新の料金と空席は予約サイトで確認してください。
+
+## 24 時間運用（Windows PC）
+
+### 自動起動
+`start-server.bat` は、サーバーが止まると 5 秒後に自動で再起動し、ログを `server.log` に書きます。
+
+タスク スケジューラに登録する例（PowerShell を管理者で実行）:
+
+```powershell
+$action  = New-ScheduledTaskAction -Execute "$PWD\start-server.bat" -WorkingDirectory "$PWD"
+$trigger = New-ScheduledTaskTrigger -AtStartup
+$set     = New-ScheduledTaskSettingsSet -RestartCount 3 -RestartInterval (New-TimeSpan -Minutes 1) -ExecutionTimeLimit 0
+Register-ScheduledTask -TaskName "Sorazu" -Action $action -Trigger $trigger -Settings $set -User "$env:USERNAME" -RunLevel Limited
+```
+
+あわせて、Windows の電源設定で「スリープしない」にしておいてください。
+
+### 環境変数
+
+| 変数 | 既定値 | 説明 |
+| --- | --- | --- |
+| `HOST` | `127.0.0.1` | `0.0.0.0` にすると LAN 内の他の端末からも開ける（ファイアウォールでポートの許可が必要） |
+| `PORT` | `8000` | 待ち受けポート |
+| `RATE_LIMIT` | `60` | 1 つの IP から 1 分間に受け付ける料金検索の回数 |
+| `BEHIND_CLOUDFLARE` | なし | Cloudflare Tunnel 経由のときに `1` にすると、回数制限に実際の接続元 IP を使う |
+
+### インターネットに公開する場合
+ルーターのポート開放より、**Cloudflare Tunnel**（`cloudflared`）の利用をおすすめします。自宅の IP を公開せずに HTTPS で公開できます。
+
+```powershell
+cloudflared tunnel --url http://localhost:8000   # 試しに一時的な URL で公開
+```
+
+Travelpayouts の利用規約（アフィリエイトの表示など）も確認してください。
+
+## ファイル構成
+
+```
+index.html        画面
+css/style.css     見た目
+js/app.js         地図・検索・絞り込みのロジック
+js/airports.js    空港データ（約 190 空港。行を追加すれば増やせます）
+js/airlines.js    航空会社名とアライアンスの対応表
+server.py         静的配信 + 料金 API の中継（キャッシュ 15 分）
+start-server.bat  常時稼働用の起動スクリプト
+```

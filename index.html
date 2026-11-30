@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sorazu – 地図で探す航空券</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="app">
+    <aside class="panel">
+      <header class="brand">
+        <h1>Sorazu</h1>
+        <p>地図から自由に航空券を探す</p>
+      </header>
+
+      <!-- 地点の選択 -->
+      <section class="block">
+        <div class="seg" role="tablist" aria-label="選択モード">
+          <button class="seg-btn" data-mode="origin" role="tab"><span class="dot dot-o"></span>出発地を選ぶ</button>
+          <button class="seg-btn" data-mode="dest" role="tab"><span class="dot dot-d"></span>目的地を選ぶ</button>
+        </div>
+        <p class="hint">地図上の空港をクリックすると追加・解除できます。空港のない場所をクリックすると、周辺の空港をまとめて追加できます。</p>
+        <div class="search">
+          <input id="q" type="search" placeholder="都市名・空港コードで検索（例: パリ, LAX）" autocomplete="off">
+          <ul id="suggest" class="suggest" hidden></ul>
+        </div>
+      </section>
+
+      <section class="block">
+        <div class="block-head">
+          <h2><span class="dot dot-o"></span>出発地</h2>
+          <button class="link" data-clear="origin">クリア</button>
+        </div>
+        <div id="origins" class="chips"></div>
+      </section>
+
+      <section class="block">
+        <div class="block-head">
+          <h2><span class="dot dot-d"></span>目的地</h2>
+          <button class="link" data-clear="dest">クリア</button>
+        </div>
+        <div id="dests" class="chips"></div>
+        <div class="regions" id="regions"></div>
+      </section>
+
+      <!-- 日程・条件 -->
+      <section class="block" id="trip">
+        <div class="seg seg-sm">
+          <label class="seg-btn"><input type="radio" name="trip" value="rt" checked>往復</label>
+          <label class="seg-btn"><input type="radio" name="trip" value="ow">片道</label>
+        </div>
+        <div class="seg seg-sm">
+          <label class="seg-btn"><input type="radio" name="dmode" value="date" checked>日付指定</label>
+          <label class="seg-btn"><input type="radio" name="dmode" value="month">月で探す</label>
+          <label class="seg-btn"><input type="radio" name="dmode" value="any">日付未定</label>
+        </div>
+        <div class="grid">
+          <label data-show="date">出発日<input type="date" id="dep"></label>
+          <label data-show="date rt">帰りの日<input type="date" id="ret"></label>
+          <label data-show="date" class="span2">日程の柔軟性
+            <select id="flex">
+              <option value="0">指定日のみ</option>
+              <option value="1">前後 1 日</option>
+              <option value="2">前後 2 日</option>
+              <option value="3" selected>前後 3 日</option>
+            </select>
+          </label>
+          <label data-show="month">出発月<input type="month" id="depMonth"></label>
+          <label data-show="month rt">帰国月（任意）<input type="month" id="retMonth"></label>
+          <label data-show="month any" data-show-rt class="span2">滞在日数
+            <select id="stay">
+              <option value="">指定なし</option>
+              <option value="2-4">2〜4日</option>
+              <option value="5-7">5〜7日</option>
+              <option value="8-14">8〜14日</option>
+              <option value="15-60">15日以上</option>
+            </select>
+          </label>
+          <label>人数
+            <select id="adults">
+              <option>1</option><option>2</option><option>3</option><option>4</option>
+              <option>5</option><option>6</option><option>7</option><option>8</option><option>9</option>
+            </select>
+          </label>
+          <label>座席クラス
+            <select id="cabin">
+              <option value="economy">エコノミー</option>
+              <option value="premium">プレミアムエコノミー</option>
+              <option value="business">ビジネス</option>
+              <option value="first">ファースト</option>
+            </select>
+          </label>
+        </div>
+        <p class="hint warn" id="dateErr" hidden></p>
+      </section>
+
+      <!-- 絞り込み -->
+      <section class="block">
+        <div class="block-head">
+          <h2>絞り込み</h2>
+          <button class="link" id="clearFilters">リセット</button>
+        </div>
+        <div class="grid">
+          <label class="check span2"><input type="checkbox" id="direct">直行便のみ</label>
+          <label class="span2">最大飛行時間（直行便の目安）：<output id="maxhOut"></output>
+            <input type="range" id="maxh" min="1" max="21" value="21">
+          </label>
+        </div>
+        <div class="sub-head">アライアンス</div>
+        <div class="chips" id="alliances"></div>
+        <div class="sub-head">航空会社 <span class="muted">（最安値を検索すると表示されます）</span></div>
+        <div class="chips" id="airlines"></div>
+      </section>
+
+      <!-- 最安値の検索 -->
+      <section class="block sticky-action">
+        <button class="primary" id="searchBtn">最安値を地図に表示</button>
+        <div id="priceStatus" class="status" hidden></div>
+      </section>
+
+      <section class="block results-block">
+        <div class="block-head">
+          <h2>検索候補</h2>
+          <span id="count" class="muted"></span>
+        </div>
+        <div id="results"></div>
+      </section>
+
+      <footer class="foot">
+        表示される最安値は Travelpayouts（Aviasales）が過去 48 時間ほどの検索から集めたキャッシュ価格で、主にエコノミーの総額です。最新の料金と空席は各予約サイトで確認してください。航空会社の絞り込みは、最初の区間を運航する会社が対象です。
+      </footer>
+    </aside>
+
+    <main class="map-wrap">
+      <div id="map"></div>
+      <div class="legend">
+        <span><span class="dot dot-o"></span>出発地</span>
+        <span><span class="dot dot-d"></span>目的地</span>
+        <span><span class="dot dot-n"></span>空港</span>
+        <span class="legend-price" hidden><span class="pchip p0">安</span><span class="pchip p1">中</span><span class="pchip p2">高</span></span>
+      </div>
+      <div id="demoBadge" class="demo-badge" hidden>デモ価格：実際の料金ではありません</div>
+    </main>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+  <script src="js/airports.js"></script>
+  <script src="js/airlines.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
