@@ -66,6 +66,21 @@ cloudflared tunnel --url http://localhost:8000   # 試しに一時的な URL で
 
 Travelpayouts の利用規約（アフィリエイトの表示など）も確認してください。
 
+## Cloudflare Workers で公開する
+
+PC を常時起動しなくても、Cloudflare Workers（無料枠あり）で公開できます。`server.py` と同じ処理を `src/worker.js` に移植してあります。
+
+```powershell
+npm install
+npx wrangler login                          # 初回のみ（ブラウザで認証）
+npx wrangler secret put TRAVELPAYOUTS_TOKEN # 実データを使う場合（省略するとデモ価格）
+npm run deploy                              # → https://sorazu.<アカウント>.workers.dev
+```
+
+- ローカル確認: `npm run dev`（http://localhost:8787）。トークンは `.dev.vars` に `TRAVELPAYOUTS_TOKEN=...` と書く
+- 料金 API の結果は 15 分キャッシュし、1 IP あたり 60 回/分の回数制限があります（`wrangler.jsonc`）
+- 公開するのは `index.html`・`css/`・`js/` だけです（`.assetsignore` で指定）
+
 ## ファイル構成
 
 ```
@@ -76,4 +91,6 @@ js/airports.js    空港データ（約 190 空港。行を追加すれば増や
 js/airlines.js    航空会社名とアライアンスの対応表
 server.py         静的配信 + 料金 API の中継（キャッシュ 15 分）
 start-server.bat  常時稼働用の起動スクリプト
+src/worker.js     Cloudflare Workers 版サーバー
+wrangler.jsonc    Cloudflare Workers の設定
 ```
