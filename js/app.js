@@ -78,6 +78,7 @@
   const addDays = (s, n) => { const d = parseDate(s); d.setDate(d.getDate() + n); return isoDate(d); };
   const dayDiff = (a, b) => Math.round((parseDate(a) - parseDate(b)) / 864e5);
   const ym = (s) => s.slice(0, 7);
+  const NEAR_DAYS = 7; // 日付指定で、ぴったりの運賃が無い路線は前後この日数の運賃を「近い日付」として出す
   const today = () => isoDate(new Date());
   const WD = ['日', '月', '火', '水', '木', '金', '土'];
   const fmtDate = (s) => { if (!s) return ''; const d = parseDate(s); return `${d.getMonth() + 1}/${d.getDate()}(${WD[d.getDay()]})`; };
@@ -385,6 +386,14 @@
         origin: o.code, destination: d ? d.code : '', departure_at: dep, return_at: ret,
         one_way: String(!p.rt), direct: String(p.direct),
       }));
+      // 日付ぴったりの運賃は少ないので、その月の運賃も取って「近い日付」の候補にする
+      if (p.dmode === 'date' && p.dep) {
+        const months = [...new Set([ym(addDays(p.dep, -NEAR_DAYS)), ym(addDays(p.dep, NEAR_DAYS))])];
+        months.forEach((m) => jobs.push({
+          origin: o.code, destination: d ? d.code : '', departure_at: m, return_at: '',
+          one_way: String(!p.rt), direct: String(p.direct), near: true,
+        }));
+      }
     }));
     return jobs;
   }
@@ -399,12 +408,13 @@
   }
 
   async function fetchJob(job) {
-    const qs = new URLSearchParams(Object.entries(job).filter(([, v]) => v !== ''));
+    const { near, ...q } = job;
+    const qs = new URLSearchParams(Object.entries(q).filter(([, v]) => v !== ''));
     try {
       const res = await fetch('/api/prices?' + qs);
       const json = await res.json().catch(() => ({}));
-      if (!res.ok) return { error: json.error || `HTTP ${res.status}` };
-      return json;
+      if (!res.ok) return { error: json.error || `HTTP ${res.status}`, near };
+      return { ...json, near };
     } catch (e) {
       return { error: '料金サーバーに接続できません' };
     }
@@ -518,9 +528,12 @@
       if (p.rt !== !!f.ret) return false;
       if (p.direct && (f.transfers > 0 || (p.rt && f.rtransfers > 0))) return false;
       if (p.maxh < 21 && estHours(distA(f.o, f.d)) > p.maxh) return false;
+      f.near = false;
       if (p.dmode === 'date') {
-        if (p.dep && Math.abs(dayDiff(f.dep, p.dep)) > p.flex) return false;
-        if (p.rt && p.ret && Math.abs(dayDiff(f.ret, p.ret)) > p.flex) return false;
+        const dd = p.dep ? Math.abs(dayDiff(f.dep, p.dep)) : 0;
+        const rd = p.rt && p.ret ? Math.abs(dayDiff(f.ret, p.ret)) : 0;
+        if (dd > NEAR_DAYS || rd > NEAR_DAYS) return false;
+        f.near = dd > p.flex || rd > p.flex;
       } else {
         if (p.dmode === 'month') {
           if (p.depMonth && !f.dep.startsWith(p.depMonth)) return false;
@@ -559,7 +572,7 @@
         pairs.set(key, pr);
       }
       pr.n++;
-      if (!pr.fare || f.price < pr.fare.price) pr.fare = f;
+      if (!pr.fare || (pr.fare.near && !f.near) || (pr.fare.near === f.near && f.price < pr.fare.price)) pr.fare = f;
     });
     return [...pairs.values()]
       .filter((pr) => p.maxh >= 21 || estHours(pr.dist) <= p.maxh)
@@ -652,6 +665,7 @@
     return `<div class="fare-pop">
       <div><b>${esc(pr.o.city)}</b> ${esc(f.o.code)} → <b>${esc(pr.d.city)}</b> ${esc(f.d.code)}</div>
       <div class="big">${fmtYen(f.price)} <small style="font-size:12px;font-weight:400">${p.rt ? '往復' : '片道'}・1名</small> ${dealBadge(deal)}</div>
+      ${f.near ? `<div class="deal-note">指定日の運賃が見つからないため、近い日付（${fmtDate(f.dep)}${f.ret ? '〜' + fmtDate(f.ret) : ''}）の最安値です</div>` : ''}
       <div class="src">${src}${f.collected ? `・${esc(agoText(f.foundAt))}に観測した価格（変わっている可能性があります）` : ''}</div>
       ${deal ? `<div class="deal-note ${deal.kind}">普段の価格 約${fmtYen(f.typical)}（${f.samples}回の観測の中央値）より ${deal.off}% 安い${deal.kind === 'err' ? '。<b>エラー運賃の可能性</b>があります。予約できても航空会社に取り消されることがあるので、ホテル等は確定後に手配してください。' : ''}</div>`
         : f.typical && f.samples >= MIN_SAMPLES ? `<div class="deal-note">普段の価格 約${fmtYen(f.typical)}（${f.samples}回の観測）</div>` : ''}
@@ -670,7 +684,7 @@
   function renderResults(p, pairs) {
     arcLayer.clearLayers();
     labelLayer.clearLayers();
-    const shown = pairs.slice(0, 150);
+    const shown = pairs.slice(0, 300);
     const prices = shown.filter((x) => x.fare).map((x) => x.fare.price).sort((a, b) => a - b);
     const arcs = [];
     const labels = new Map();
@@ -732,7 +746,7 @@
         ? `<span class="price">${dealBadge(dealOf(f))}${fmtYen(f.price)}<small> ${p.rt ? '往復' : '片道'}${state.demo ? '' : '・Aviasales'}</small></span>`
         : `<span class="price none">${state.searched ? '料金データなし' : ''}</span>`;
       const fareLine = f
-        ? `<div class="fare-line"><span class="tag">${esc(airlineName(f.airline))}</span><span class="tag">${f.transfers ? `乗継${f.transfers}回` : '直行'}</span>${f.collected ? `<span class="tag" title="今は API に無く、過去に集めたデータから表示しています">${esc(agoText(f.foundAt))}の観測</span>` : ''}${fmtDate(f.dep)}${f.ret ? ` → ${fmtDate(f.ret)}` : ''}</div>`
+        ? `<div class="fare-line"><span class="tag">${esc(airlineName(f.airline))}</span><span class="tag">${f.transfers ? `乗継${f.transfers}回` : '直行'}</span>${f.near ? '<span class="tag near" title="指定日の運賃が無いため、近い日付の最安値を表示">近い日付</span>' : ''}${f.collected ? `<span class="tag" title="今は API に無く、過去に集めたデータから表示しています">${esc(agoText(f.foundAt))}の観測</span>` : ''}${fmtDate(f.dep)}${f.ret ? ` → ${fmtDate(f.ret)}` : ''}</div>`
         : '';
       html += `<div class="result" data-i="${i}">
         <div class="route">${esc(pr.o.city)} <small>${esc(pr.oCode)}</small><span class="arrow">→</span>${esc(pr.d.city)} <small>${esc(pr.dCode)}</small>${priceHtml}</div>

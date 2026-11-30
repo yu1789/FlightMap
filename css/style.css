@@ -260,3 +260,4 @@ input[type=range] { accent-color: var(--accent); }
   .map-wrap { height: 50vh; flex: none; position: sticky; top: 0; z-index: 10; }
   .block, .brand, .foot { padding-left: 16px; padding-right: 16px; }
 }
+.tag.near { background: #e7f5ff; color: #1864ab; }
