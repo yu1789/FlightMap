@@ -34,7 +34,7 @@ async function fetchLive(q, unique, token) {
   };
   const qs = new URLSearchParams(Object.entries(params).filter(([, v]) => v));
   const res = await fetch(`${API_URL}?${qs}`, { headers: { 'X-Access-Token': token } });
-  if (!res.ok) throw new Error(`HTTP ${res.status}`);
+  if (!res.ok) throw Object.assign(new Error(`HTTP ${res.status}`), { status: res.status });
   const data = await res.json();
   if (data.success === false) throw new Error(data.error || 'API error');
   const fares = (data.data || []).map((f) => {

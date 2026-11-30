@@ -117,6 +117,13 @@ async function runJobs(jobs, keyOf, work, ctl) {
   return { done, stopped };
 }
 
+/**
+ * API が 400 を返した＝その都市・路線のコードを受け付けない（例: BLD）。一時的な失敗ではないので、
+ * 「データ無し」と同じ扱いにして再挑戦の間隔を空け、収集全体のエラーにはしない
+ * （エラーにすると毎回取得数が半分になり、収集が止まりかける）
+ */
+export const rejected = (e) => !!e && e.status === 400;
+
 /** データの有無で次回の取得時刻を決める（無いときは間隔を倍々に伸ばす） */
 const backoff = (found, empty, okHours, baseH, maxH) =>
   found ? okHours * 3600e3 : Math.min(baseH * 3600e3 * 2 ** (empty - 1), maxH * 3600e3);
@@ -163,8 +170,11 @@ export async function collect(env, fetchLive) {
         res = await fetchTracked({ origin: job.origin, destination: job.destination, departure_at: job.month,
           one_way: job.kind === 'rt' ? 'false' : 'true' }, false, token);
       } catch (e) {
-        await db.prepare(`UPDATE route_queue SET next_at = ? ${where}`).bind(now + 10 * 60e3, ...id).run();
-        throw e;
+        if (!rejected(e)) {
+          await db.prepare(`UPDATE route_queue SET next_at = ? ${where}`).bind(now + 10 * 60e3, ...id).run();
+          throw e;
+        }
+        res = { fares: [] };
       }
       const found = res.fares.length > 0;
       if (found) await saveFares(db, job.origin, job.kind, res.fares, now);
@@ -194,8 +204,11 @@ export async function collect(env, fetchLive) {
         res = await fetchTracked({ origin: job.origin, departure_at: monthAfter(job.m), one_way: 'true' }, true, token);
       } catch (e) {
         // 429 などは 10 分後に回す
-        await db.prepare('UPDATE queue SET next_at = ? WHERE origin = ? AND m = ?').bind(now + 10 * 60e3, job.origin, job.m).run();
-        throw e;
+        if (!rejected(e)) {
+          await db.prepare('UPDATE queue SET next_at = ? WHERE origin = ? AND m = ?').bind(now + 10 * 60e3, job.origin, job.m).run();
+          throw e;
+        }
+        res = { fares: [] };
       }
       const found = res.fares.length > 0;
       if (found) await saveFares(db, job.origin, 'ow', res.fares, now);
@@ -222,8 +235,11 @@ export async function collect(env, fetchLive) {
       try {
         res = await fetchTracked({ origin: job.origin, departure_at: monthAfter(job.m), one_way: 'false' }, true, token);
       } catch (e) {
-        await db.prepare('UPDATE rt_queue SET next_at = ? WHERE origin = ? AND m = ?').bind(now + 10 * 60e3, job.origin, job.m).run();
-        throw e;
+        if (!rejected(e)) {
+          await db.prepare('UPDATE rt_queue SET next_at = ? WHERE origin = ? AND m = ?').bind(now + 10 * 60e3, job.origin, job.m).run();
+          throw e;
+        }
+        res = { fares: [] };
       }
       const found = res.fares.length > 0;
       if (found) await saveFares(db, job.origin, 'rt', res.fares, now);

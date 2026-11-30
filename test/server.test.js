@@ -88,3 +88,30 @@ test('デモ価格は同じ条件なら同じ結果', () => {
   assert.deepEqual(a.fares.map((x) => [x.destination, x.price, x.departure_at]), b.fares.map((x) => [x.destination, x.price, x.departure_at]));
   assert.ok(a.fares.every((x) => x.destination !== 'TYO' && x.departure_at.startsWith('2027-02') && x.return_at));
 });
+
+// ---------- 自動収集: API が受け付けないコード（400）で全体を止めない ----------
+test('400 を返す出発地は「データ無し」扱いにし、収集はエラーにしない', async () => {
+  const { collect } = await import('../src/collect.js');
+  const jobs = [{ origin: 'BLD', m: 0, empty: 0, priority: 1 }, { origin: 'HND', m: 1, empty: 0, priority: 0 }, { origin: 'KIX', m: 1, empty: 0, priority: 0 }];
+  const db = fakeDb((sql, args, method) => {
+    if (method === 'first') return null;
+    if (sql.includes('FROM queue WHERE next_at')) return { results: jobs };
+    return { results: [] };
+  });
+  const fetchLive = async (q) => {
+    if (q.origin === 'BLD') throw Object.assign(new Error('HTTP 400'), { status: 400 });
+    return { fares: [], remaining: 590, limit: 600 };
+  };
+  const r = await collect({ DB: db, TRAVELPAYOUTS_TOKEN: 'x', COLLECT_MIN: '4' }, fetchLive);
+  assert.equal(r.stopped, undefined);
+  assert.equal(r.done, 3);
+  const bld = db.writes.find((w) => w.sql.startsWith('UPDATE queue SET next_at = ?, empty') && w.args.includes('BLD'));
+  assert.ok(bld, 'BLD の次回予定が更新される');
+  assert.equal(bld.args[1], 1);                    // データ無しの回数
+  assert.ok(bld.args[0] - Date.now() > 5 * 3600e3); // 10 分後ではなく、6 時間以上先
+
+  // 429 などの一時的な失敗はこれまでどおりエラーとして止める
+  const r2 = await collect({ DB: db, TRAVELPAYOUTS_TOKEN: 'x', COLLECT_MIN: '4' },
+    async () => { throw Object.assign(new Error('HTTP 429'), { status: 429 }); });
+  assert.equal(r2.stopped, 'error');
+});
