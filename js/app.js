@@ -84,7 +84,8 @@
   const dayDiff = (a, b) => Math.round((parseDate(a) - parseDate(b)) / 864e5);
   const ym = (s) => s.slice(0, 7);
   const MAX_ORIGINS = 10; // 1 回の検索で料金を調べる出発都市の数
-  const NEAR_DAYS = 7; // 日付指定で、ぴったりの運賃が無い路線は前後この日数の運賃を「近い日付」として出す
+  const NEAR_DAYS = 7;
+  const ROUTE_FILL = 16; // まとめて取得で料金が出なかった路線を、その場で個別に取得する最大数 // 日付指定で、ぴったりの運賃が無い路線は前後この日数の運賃を「近い日付」として出す
   const today = () => isoDate(new Date());
   const WD = ['日', '月', '火', '水', '木', '金', '土'];
   const fmtDate = (s) => { if (!s) return ''; const d = parseDate(s); return `${d.getMonth() + 1}/${d.getDate()}(${WD[d.getDay()]})`; };
@@ -389,6 +390,8 @@
     let dests = dg;
     // 組み合わせが多すぎるときは「出発地のみ」で取得して、手元で目的地を絞り込む
     if (!dests.length || og.length * dests.length * deps.length > 24) dests = [null];
+    // まとめて取得した場合は、料金が出なかった路線をあとで個別に取りに行く
+    state.plan = { og, dg, deps, ret, p, bulk: dests[0] === null && dg.length > 0 };
     const jobs = [];
     og.forEach((o) => dests.forEach((d) => {
       if (d && d.key === o.key) return; // 同じ都市どうしは検索しない（API が 400 を返す）
@@ -405,6 +408,30 @@
         }));
       }
     }));
+    return jobs;
+  }
+
+  function fillJobs(results) {
+    const plan = state.plan;
+    if (!plan || !plan.bulk) return [];
+    const have = new Set();
+    results.forEach((r) => (r.fares || []).forEach((raw) => {
+      const o = resolveAirport(raw.origin_airport, raw.origin), d = resolveAirport(raw.destination_airport, raw.destination);
+      if (o && d) have.add(`${o.metro}|${d.metro}`);
+    }));
+    const missing = [];
+    plan.og.forEach((o) => plan.dg.forEach((d) => {
+      if (o.key !== d.key && !have.has(`${o.key}|${d.key}`)) missing.push({ o, d, minor: d.list.every((a) => a.minor) });
+    }));
+    missing.sort((a, b) => a.minor - b.minor || b.d.list.length - a.d.list.length);
+    const jobs = [];
+    for (const { o, d } of missing) {
+      for (const dep of plan.deps) {
+        if (jobs.length >= ROUTE_FILL) return jobs;
+        jobs.push({ origin: o.code, destination: d.code, departure_at: dep, return_at: plan.ret,
+          one_way: String(!plan.p.rt), direct: String(plan.p.direct) });
+      }
+    }
     return jobs;
   }
 
@@ -493,6 +520,14 @@
     $('searchBtn').disabled = true;
     try {
       const results = await runPool(jobs, 4, fetchJob);
+      // 目的地をまとめて取得したときに料金が出なかった路線は、その場で路線ごとに取得する
+      const fill = fillJobs(results);
+      if (fill.length) {
+        state.jobCount = fill.length;
+        state.filling = true;
+        renderStatus(p);
+        results.push(...await runPool(fill, 4, fetchJob));
+      }
       const errors = results.filter((r) => r.error);
       if (errors.length === results.length) {
         state.error = errors[0].error;
@@ -521,6 +556,7 @@
       state.airlines.forEach((c) => { if (!present.has(c)) state.airlines.delete(c); });
     } finally {
       state.loading = false;
+      state.filling = false;
       $('searchBtn').disabled = false;
       update();
       fitToLabels();
@@ -642,7 +678,9 @@
     const el = $('priceStatus');
     el.className = 'status';
     let msg = '';
-    if (state.loading) msg = `最安値を検索中…（${state.jobCount}件のリクエスト）`;
+    if (state.loading) msg = state.filling
+      ? `料金が見つからなかった路線を個別に取得中…（${state.jobCount}件）`
+      : `最安値を検索中…（${state.jobCount}件のリクエスト）`;
     else if (state.error) { msg = state.error; el.classList.add('err'); }
     else if (state.searched && state.priceKey !== queryKey(p)) {
       msg = '検索条件が変わりました。もう一度「最安値を地図に表示」を押すと料金が更新されます。';

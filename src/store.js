@@ -167,9 +167,11 @@ export async function noteSearch(db, q, now = Date.now()) {
     for (const m of months) {
       if (m < monthAfter(0)) continue;
       stmts.push(db.prepare(
-        `INSERT INTO route_queue (origin, destination, kind, month, hits, searched_at) VALUES (?, ?, ?, ?, 1, ?)
-         ON CONFLICT (origin, destination, kind, month) DO UPDATE SET hits = hits + 1, searched_at = excluded.searched_at`,
-      ).bind(origin, dest, kind, m, now));
+        // 検索の時点で API から取得済みなので、次の自動取得は 6 時間後
+        `INSERT INTO route_queue (origin, destination, kind, month, hits, searched_at, fetched_at, next_at) VALUES (?, ?, ?, ?, 1, ?, ?, ?)
+         ON CONFLICT (origin, destination, kind, month) DO UPDATE SET hits = hits + 1, searched_at = excluded.searched_at,
+           fetched_at = excluded.fetched_at, next_at = MAX(route_queue.next_at, excluded.next_at)`,
+      ).bind(origin, dest, kind, m, now, now, now + 6 * 3600e3));
     }
   }
   await db.batch(stmts);
