@@ -303,7 +303,20 @@
     if (p.adults > 1) kp += `/${p.adults}adults`;
     const kayak = `https://www.kayak.co.jp/flights/${kp}?sort=bestflight_a`;
 
-    return { google, sky, kayak };
+    // momondo（KAYAK と同じ形式）
+    const momondo = `https://www.momondo.com/flight-search/${kp}?sort=bestflight_a`;
+
+    // Trip.com（日付は YYYY-MM-DD。月指定・未定のときは代表日）
+    const tc = { economy: 'y', premium: 's', business: 'c', first: 'f' }[p.cabin];
+    const tq = new URLSearchParams({
+      dcity: oc.toLowerCase(), acity: dc.toLowerCase(), ddate: dep,
+      triptype: rt ? 'rt' : 'ow', class: tc, quantity: String(p.adults),
+      searchboxarg: 't', nonstoponly: p.direct ? 'on' : 'off', locale: 'ja-JP', curr: 'JPY',
+    });
+    if (rt) tq.set('rdate', ret);
+    const trip = `https://jp.trip.com/flights/showfarefirst?${tq}`;
+
+    return { google, sky, kayak, momondo, trip };
   }
 
   function linksHtml(oc, dc, p, fare) {
@@ -312,7 +325,9 @@
     return `<div class="actions">${avia}
       <a class="g" href="${esc(l.google)}" target="_blank" rel="noopener">Google フライト</a>
       <a class="s" href="${esc(l.sky)}" target="_blank" rel="noopener">スカイスキャナー</a>
-      <a class="k" href="${esc(l.kayak)}" target="_blank" rel="noopener">KAYAK</a></div>`;
+      <a class="k" href="${esc(l.kayak)}" target="_blank" rel="noopener">KAYAK</a>
+      <a class="t" href="${esc(l.trip)}" target="_blank" rel="noopener">Trip.com</a>
+      <a class="m" href="${esc(l.momondo)}" target="_blank" rel="noopener">momondo</a></div>`;
   }
 
   // ================= 最安値の取得 =================
