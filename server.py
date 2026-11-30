@@ -287,7 +287,7 @@ class Handler(SimpleHTTPRequestHandler):
             return self.send_json(200, payload)
         # 配信するのは index.html と css/ js/ 以下だけ（.env などを誤って公開しない）
         path = urllib.parse.unquote(parsed.path)
-        if path in ("/", "/index.html") or re.fullmatch(r"/(css|js)/[\w.-]+\.(css|js)", path):
+        if path in ("/", "/index.html", "/favicon.svg") or re.fullmatch(r"/(css|js)/[\w.-]+\.(css|js)", path):
             return super().do_GET()
         return self.send_error(404)
 
