@@ -288,6 +288,7 @@
       $('maxPriceRange').value = i < 0 ? PRICE_STEPS.length : i;
     } else $('maxPriceRange').value = PRICE_STEPS.length;
     $('maxPriceOut').textContent = p.maxPrice ? `${fmtYen(p.maxPrice)} 以下` : '上限なし';
+    renderDatePickers(p);
     const err = validate(p);
     $('dateErr').hidden = !err;
     $('dateErr').textContent = err;
@@ -1251,6 +1252,88 @@
     setTimeout(() => { $('shareBtn').textContent = '🔗 共有'; }, 2000);
   });
 
+  // ================= 日付の選び方 =================
+  // 日付指定: 「今週末」「1か月後」などのボタンと、泊数ボタン。出発日を変えても泊数を保つ
+  // 月で探す: 12 か月分のボタン（Firefox / Safari のパソコン版は月の入力欄が使えないため）
+  const monthAdd = (m, k) => { const d = parseDate(m + '-01'); d.setMonth(d.getMonth() + k); return isoDate(d).slice(0, 7); };
+  const fchip = (label, active, attrs) => `<button type="button" class="fchip${active ? ' active' : ''}" ${attrs}>${label}</button>`;
+  const NIGHTS = [1, 2, 3, 4, 5, 7, 10, 14];
+  const nightsOf = () => ($('dep').value && $('ret').value ? dayDiff($('ret').value, $('dep').value) : null);
+  function quickDeps() {
+    const t = today();
+    const d = parseDate(t);
+    const sat = addDays(t, ((6 - d.getDay() + 7) % 7) || 7); // 次の土曜（今日が土曜なら来週）
+    return [
+      ['今週末', sat, 1], ['来週末', addDays(sat, 7), 1],
+      ['2週間後', addDays(t, 14)], ['1か月後', addDays(t, 30)], ['2か月後', addDays(t, 61)], ['3か月後', addDays(t, 91)],
+    ];
+  }
+  function monthLabel(m, prev) {
+    const [y, mo] = m.split('-').map(Number);
+    return !prev || prev.slice(0, 4) !== m.slice(0, 4) ? `${y}年${mo}月` : `${mo}月`;
+  }
+  function renderDatePickers(p) {
+    if (p.dmode === 'date') {
+      const n = nightsOf();
+      $('nights').textContent = p.rt && n != null && n >= 0 ? `${n}泊${n + 1}日` : '';
+      $('depQuick').innerHTML = quickDeps().map(([label, dep, nights]) =>
+        fchip(`${label} <span class="n">${fmtDate(dep)}</span>`, p.dep === dep && (!nights || !p.rt || n === nights),
+          `data-dep="${dep}"${nights ? ` data-n="${nights}"` : ''}`)).join('');
+      $('stayQuick').innerHTML = NIGHTS.map((k) => fchip(`${k}泊`, n === k, `data-n="${k}"`)).join('');
+      if (p.dep) $('ret').min = p.dep;
+    }
+    if (p.dmode === 'month') {
+      const first = ym(today());
+      const deps = Array.from({ length: 12 }, (_, i) => monthAdd(first, i));
+      $('depMonths').innerHTML = deps.map((m, i) => fchip(monthLabel(m, deps[i - 1]), p.depMonth === m, `data-m="${m}"`)).join('');
+      const base = p.depMonth || first;
+      const rets = Array.from({ length: 7 }, (_, i) => monthAdd(base, i));
+      $('retMonths').innerHTML = fchip('指定なし', !p.retMonth, 'data-m=""') +
+        rets.map((m, i) => fchip(i === 0 ? '同じ月' : monthLabel(m, rets[i - 1]), p.retMonth === m, `data-m="${m}"`)).join('');
+    }
+  }
+  let lastDep = null;
+  $('dep').addEventListener('input', () => {
+    const d = $('dep').value;
+    if (!d) return;
+    // 出発日を動かしたら、帰りの日も同じだけ動かして泊数を保つ
+    if (lastDep && $('ret').value) {
+      const n = dayDiff($('ret').value, lastDep);
+      if (n >= 0) $('ret').value = addDays(d, n);
+    }
+    lastDep = d;
+    update();
+  });
+  $('ret').addEventListener('input', () => { lastDep = $('dep').value; });
+  $('depQuick').addEventListener('click', (e) => {
+    const b = e.target.closest('button[data-dep]');
+    if (!b) return;
+    const n = b.dataset.n ? +b.dataset.n : nightsOf();
+    $('dep').value = b.dataset.dep;
+    $('ret').value = addDays(b.dataset.dep, n != null && n >= 0 ? n : 7);
+    lastDep = b.dataset.dep;
+    update();
+  });
+  $('stayQuick').addEventListener('click', (e) => {
+    const b = e.target.closest('button[data-n]');
+    if (!b || !$('dep').value) return;
+    $('ret').value = addDays($('dep').value, +b.dataset.n);
+    update();
+  });
+  $('depMonths').addEventListener('click', (e) => {
+    const b = e.target.closest('button[data-m]');
+    if (!b) return;
+    $('depMonth').value = b.dataset.m;
+    if ($('retMonth').value && $('retMonth').value < b.dataset.m) $('retMonth').value = '';
+    update();
+  });
+  $('retMonths').addEventListener('click', (e) => {
+    const b = e.target.closest('button[data-m]');
+    if (!b) return;
+    $('retMonth').value = b.dataset.m;
+    update();
+  });
+
   // ================= 初期化 =================
   const dep0 = addDays(today(), 30);
   $('dep').value = dep0;
@@ -1261,6 +1344,7 @@
   $('depMonth').min = ym(today());
   $('retMonth').min = ym(today());
   const autoSearch = readUrl();
+  lastDep = $('dep').value;
   update();
   if (autoSearch) searchPrices();
 

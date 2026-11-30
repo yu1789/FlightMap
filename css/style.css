@@ -160,6 +160,10 @@ input[type=range] { accent-color: var(--accent); }
 .fchip .n { color: var(--muted); font-size: 11px; }
 .fchip.active .n { color: #ced4da; }
 .fchip .sw { width: 8px; height: 8px; border-radius: 2px; }
+/* 日付のすばやい選択 */
+.quick { display: flex; flex-wrap: wrap; gap: 6px; }
+.mpick { display: flex; flex-direction: column; gap: 4px; font-size: 12px; color: var(--muted); }
+.nights { color: var(--text); font-weight: 600; }
 .sticky-action { position: sticky; bottom: 0; background: var(--panel); z-index: 5; box-shadow: 0 -4px 12px rgba(0,0,0,.04); }
 .primary {
   width: 100%; border: 0; border-radius: var(--radius); padding: 11px; cursor: pointer;
