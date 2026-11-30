@@ -5,6 +5,7 @@
 // トークンは `npx wrangler secret put TRAVELPAYOUTS_TOKEN` で設定。未設定ならデモ価格。
 
 import { collect, enrich, noteSearch, saveFares } from './store.js';
+import { health, runAndRecord } from './health.js';
 
 const API_URL ='https://api.travelpayouts.com/aviasales/v3/prices_for_dates';
 const CACHE_TTL = 15 * 60;
@@ -194,6 +195,11 @@ export default {
     const url = new URL(request.url);
     const token = (env.TRAVELPAYOUTS_TOKEN || '').trim();
 
+    if (url.pathname === '/api/health') {
+      const h = await health(env).catch((e) => ({ ok: false, problems: [`状態の取得に失敗: ${e.message || e}`] }));
+      return json(h.ok ? 200 : 503, h);
+    }
+
     if (url.pathname === '/api/status') {
       return json(200, { demo: !token, source: token ? 'travelpayouts' : 'demo' });
     }
@@ -247,6 +253,6 @@ export default {
 
   // Cron Trigger（wrangler.jsonc の triggers.crons）: API の空き枠で料金データを集める
   async scheduled(event, env, ctx) {
-    ctx.waitUntil(collect(env, fetchLive).then((r) => console.log('collect', JSON.stringify(r))));
+    ctx.waitUntil(runAndRecord(env, () => collect(env, fetchLive)));
   },
 };

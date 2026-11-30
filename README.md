@@ -95,6 +95,12 @@ Aviasales のデータは「直近 48 時間に誰かが検索した路線」し
 npx wrangler d1 migrations apply sorazu --remote
 ```
 
+### 動作状況の確認
+
+- `https://sorazu.sorazu.workers.dev/api/health` で自動収集の状態（最後の実行、直近 1 時間の実行回数・エラー、取得の進み具合）を確認できます。異常があれば HTTP 503 と理由を返します
+- GitHub Actions（`.github/workflows/health.yml`）が 1 時間ごとにこれを確認し、異常ならワークフローが失敗して GitHub からメールが届きます
+- Cloudflare の無料プランは 1 回の処理の CPU 時間が約 10ms で、超えると処理が止められて記録が残りません。「◯分間動いていません」と出る場合は `COLLECT_PER_RUN` を減らすか、有料プランにしてください
+
 空港データを更新したら `node tools/build-queue.mjs > migrations/0003_queue.sql` のように新しい番号で予定表を作り直して適用します。
 
 ## ファイル構成
