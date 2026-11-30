@@ -15,6 +15,10 @@ for (const [file, p] of [['airports.js', 0], ['airports-extra.js', 1]]) {
   }
 }
 
+// ワンワールド加盟社の拠点都市は最優先（migrations/0005 と同じ）
+const ONEWORLD = 'DFW CLT CHI MIA NYC LAX PHL PHX WAS LON HKG HEL MAD TYO OSA KUL SYD MEL BNE PER DOH AMM CMB SEA ANC PDX SFO HNL CMN NAN MCT'.split(' ');
+for (const c of ONEWORLD) if (prio.has(c)) prio.set(c, -1);
+
 const rows = [];
 for (const [code, p] of prio) for (let m = 0; m < MONTHS; m++) rows.push(`('${code}',${m},${p})`);
 let sql = '-- 自動生成: node tools/build-queue.mjs\n';

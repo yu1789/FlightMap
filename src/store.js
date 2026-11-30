@@ -225,16 +225,24 @@ export async function collect(env, fetchLive) {
   if (perRun <= 0 || (routes.remaining != null && routes.remaining < reserve)) return { routes: routes.done, done: 0 };
   // 1. 利用者が出発地として検索した都市（検索回数の多い順）を優先
   const { results: hot = [] } = await db.prepare(
-    'SELECT origin, m, empty, searched_at FROM queue WHERE hits > 0 AND next_at <= ? ORDER BY hits DESC LIMIT ?',
+    'SELECT origin, m, empty, searched_at, priority FROM queue WHERE hits > 0 AND next_at <= ? ORDER BY hits DESC LIMIT ?',
   ).bind(now, perRun).all();
-  // 2. 残りの枠で、取得予定の古い順
+  // 2. ワンワールド加盟社の拠点都市（priority < 0、migrations/0005）
+  // 3. 残りの枠で、取得予定の古い順
   let jobs = hot;
-  if (hot.length < perRun) {
-    const { results: rest = [] } = await db.prepare(
-      'SELECT origin, m, empty, searched_at FROM queue WHERE next_at <= ? ORDER BY next_at, priority LIMIT ?',
+  const seen = new Set(hot.map((j) => `${j.origin}|${j.m}`));
+  const add = (rows) => { for (const j of rows) if (jobs.length < perRun && !seen.has(`${j.origin}|${j.m}`)) { seen.add(`${j.origin}|${j.m}`); jobs.push(j); } };
+  if (jobs.length < perRun) {
+    const { results: ow = [] } = await db.prepare(
+      'SELECT origin, m, empty, searched_at, priority FROM queue WHERE priority < 0 AND next_at <= ? ORDER BY priority, next_at LIMIT ?',
     ).bind(now, perRun).all();
-    const seen = new Set(hot.map((j) => `${j.origin}|${j.m}`));
-    jobs = hot.concat(rest.filter((j) => !seen.has(`${j.origin}|${j.m}`))).slice(0, perRun);
+    add(ow);
+  }
+  if (jobs.length < perRun) {
+    const { results: rest = [] } = await db.prepare(
+      'SELECT origin, m, empty, searched_at, priority FROM queue WHERE next_at <= ? ORDER BY next_at, priority LIMIT ?',
+    ).bind(now, perRun * 2).all();
+    add(rest);
   }
 
   let done = 0;
@@ -254,7 +262,8 @@ export async function collect(env, fetchLive) {
     // 無ければ 6 時間 → 12 時間 → … 最大 30 日後に再挑戦
     const empty = found ? 0 : job.empty + 1;
     const popular = job.searched_at && now - job.searched_at < 7 * 24 * 3600e3;
-    const wait = found ? (popular ? 6 : 24) * 3600e3 : Math.min(6 * 3600e3 * 2 ** (empty - 1), 30 * 24 * 3600e3);
+    // 検索された都市は 6 時間、ワンワールド拠点は 12 時間、それ以外は 24 時間ごとに更新
+    const wait = found ? (popular ? 6 : job.priority < 0 ? 12 : 24) * 3600e3 : Math.min(6 * 3600e3 * 2 ** (empty - 1), 30 * 24 * 3600e3);
     await db.prepare('UPDATE queue SET next_at = ?, empty = ?, fetched_at = ? WHERE origin = ? AND m = ?')
       .bind(now + wait, empty, now, job.origin, job.m).run();
     done++;
