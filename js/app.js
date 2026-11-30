@@ -15,11 +15,12 @@ const NEAR_DAYS = 7;   // 日付指定で、ぴったりの運賃が無い路線
 const MINOR_ZOOM = 5; // これ以上ズームすると小さな空港も表示
 // 料金の上限スライダーの目盛り（安い価格帯ほど細かく）
 const PRICE_STEPS = [5000, 10000, 15000, 20000, 30000, 40000, 50000, 70000, 100000, 150000, 200000, 300000];
-const ROUTE_FILL = 16; // まとめて取得で料金が出なかった路線を、その場で個別に取得する最大数
+const ROUTE_FILL = 32; // まとめて取得で料金が出なかった路線を、その場で個別に取得する最大数
 
 // ================= 状態 =================
 const state = {
   mode: 'dest',
+  showNoFare: false, // 料金データが見つからなかった路線を一覧に出すか
   origin: new Set(['HND', 'NRT']),
   dest: new Set(),
   anywhere: false,
@@ -689,6 +690,8 @@ function renderResults(p, pairs) {
       ? '<div class="empty-state">条件に合う運賃が見つかりませんでした。日付を「日付未定」にする、絞り込みを外すなどで広げてみてください。</div>'
       : '<div class="empty-state">目的地を選ぶか、目的地を選ばずに「最安値を地図に表示」を押すと、世界中の最安値が地図に出ます。</div>';
   }
+  // 料金データが見つからなかった路線は、ふだんは件数だけ出してたたんでおく
+  let noFare = 0, noFareHtml = '';
   (focus ? [] : shown).forEach((pr, i) => {
     const f = pr.fare;
     const priceHtml = f
@@ -697,18 +700,27 @@ function renderResults(p, pairs) {
     const fareLine = f
       ? `<div class="fare-line">${fareTags(f)}${fmtDate(f.dep)}${f.ret ? ` → ${fmtDate(f.ret)}` : ''}</div>`
       : '';
-    html += `<div class="result" data-i="${i}">
+    const row = `<div class="result" data-i="${i}">
       <div class="route">${esc(pr.o.city)} <small>${esc(pr.oCode)}</small><span class="arrow">→</span>${esc(pr.d.city)} <small>${esc(pr.dCode)}</small>${priceHtml}</div>
       <div class="meta">${esc(pr.d.country)} · ${fmtKm(pr.dist)} · 直行なら約${fmtDur(estHours(pr.dist))}</div>
       ${fareLine}
       ${linksHtml(pr.oCode, pr.dCode, p, f)}
     </div>`;
+    if (f || !state.searched) html += row;
+    else { noFare++; if (state.showNoFare) noFareHtml += row; }
   });
+  if (noFare) {
+    html += `<div class="nofare-box"><button class="link" data-nofare>${state.showNoFare ? '▲' : '▼'} 料金データが見つからなかった路線 ${noFare} 件を${state.showNoFare ? '隠す' : '表示'}</button>
+      <div class="meta">料金は、最近ほかの人が検索した運賃と、このサイトが自動で集めた運賃から出しています。検索した路線は優先して集めるので、時間をおいて再検索すると出ることがあります。日付を「月で指定」や「日付未定」にすると見つかりやすくなります。各予約サイトのボタンからは、その場で料金を確認できます。</div></div>`
+      + noFareHtml;
+  }
   if (pairs.length > shown.length) html += `<div class="more-note">上位 ${shown.length} 件を表示（全 ${pairs.length} 件）</div>`;
   resEl.innerHTML = html;
   $('count').textContent = shown.length ? `${pairs.length} 路線` : '';
 
-  view = { pairs: shown, arcs, labels, rows: [...resEl.querySelectorAll('.result[data-i]')] };
+  const rows = [];
+  resEl.querySelectorAll('.result[data-i]').forEach((el) => { rows[+el.dataset.i] = el; });
+  view = { pairs: shown, arcs, labels, rows };
   declutter();
 }
 
@@ -932,6 +944,8 @@ document.addEventListener('click', (e) => {
   } else if (t.dataset.tab) {
     state.tab = t.dataset.tab;
     state.focus = null;
+  } else if (t.hasAttribute('data-nofare')) {
+    state.showNoFare = !state.showNoFare;
   } else if (t.hasAttribute('data-unfocus')) {
     state.focus = null;
     update();

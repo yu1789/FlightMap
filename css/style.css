@@ -144,6 +144,8 @@ input[type=range] { accent-color: var(--accent); }
 .result.anywhere { border-style: dashed; border-color: var(--accent); }
 .empty-state { color: var(--muted); text-align: center; padding: 20px 8px; font-size: 13px; }
 .more-note { color: var(--muted); font-size: 12px; text-align: center; padding: 6px; }
+.nofare-box { padding: 8px 6px; border-top: 1px dashed var(--line); }
+.nofare-box .meta { margin-top: 4px; font-size: 11px; line-height: 1.5; }
 
 .foot { padding: 12px 20px 18px; color: var(--muted); font-size: 11px; }
 

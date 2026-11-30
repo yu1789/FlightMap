@@ -7,7 +7,7 @@
 // トークンは `npx wrangler secret bulk .env` で設定。未設定ならデモ価格（src/demo.js）。
 
 import { enrich, noteApiUse, noteSearch, saveFares } from './store.js';
-import { cleanup, collect } from './collect.js';
+import { cleanup, collect, rejected } from './collect.js';
 import { fetchLive } from './api.js';
 import { handleIngest, pcActive } from './ingest.js';
 import { health, runAndRecord } from './health.js';
@@ -85,7 +85,9 @@ export default {
       try {
         payload = token ? await livePrices(q, token) : demoPrices(q, await loadAirports(env, url));
       } catch (e) {
-        return json(502, { error: `料金APIエラー: ${e.message || e}` });
+        // 400 は「その路線・日付のデータが無い」ことが多い（就航していない空港など）ので、エラーにせず貯めた運賃だけを返す
+        if (!rejected(e)) return json(502, { error: `料金APIエラー: ${e.message || e}` });
+        payload = { fares: [], demo: false, currency: 'JPY' };
       }
       if (token && env.DB) {
         // 利用者の検索で使った API の回数（自動収集の量の調整に使う）
