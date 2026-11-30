@@ -255,11 +255,30 @@ input[type=range] { accent-color: var(--accent); }
 
 .leaflet-tooltip { font-family: "Noto Sans JP", system-ui, sans-serif; }
 
+.jump { display: none; }
 @media (max-width: 800px) {
   .app { flex-direction: column-reverse; height: auto; min-height: 100vh; }
   .panel { width: 100%; border-right: 0; overflow: visible; }
-  .map-wrap { height: 50vh; flex: none; position: sticky; top: 0; z-index: 10; }
+  /* 地図は上に固定。一覧を広く使えるよう少し低めに */
+  .map-wrap { height: 42vh; height: 42dvh; flex: none; position: sticky; top: 0; z-index: 10; }
   .block, .brand, .foot { padding-left: 16px; padding-right: 16px; }
+  .brand { padding-top: 12px; }
+  /* 固定された地図の下に隠れないように */
+  .results-block, .panel { scroll-margin-top: calc(42dvh + 4px); }
+  /* iPhone で入力欄をタップしたときに画面が拡大されないよう 16px 以上 */
+  input, select, .suggest li { font-size: 16px; }
+  /* 指で押しやすい大きさ */
+  .seg-btn { padding-top: 10px; padding-bottom: 10px; }
+  .chip button { min-width: 30px; min-height: 30px; font-size: 16px; }
+  .link { padding: 8px 6px; font-size: 13px; }
+  .actions { gap: 8px; }
+  .actions a { padding: 8px 12px; font-size: 13px; }
+  .fchip, .region { padding: 6px 10px; }
+  .tab { padding: 10px 8px; }
+  .cal-d { min-height: 42px; }
+  .jump { display: block; width: 100%; margin-top: 6px; font-weight: 700; color: var(--text); }
+  .legend { font-size: 11px; padding: 4px 8px; }
+  .leaflet-popup-content { margin: 10px 12px; }
 }
 .tag.near { background: #e7f5ff; color: #1864ab; }
 .suggest li.metro .code, .suggest li.country .code { color: var(--accent, #7048e8); }
