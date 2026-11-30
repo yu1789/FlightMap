@@ -13,11 +13,16 @@ const json = (status, payload) => new Response(JSON.stringify(payload), {
   status, headers: { 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'no-store' },
 });
 
-/** 直近の実行記録が PC のもので、新しければ true（Worker の収集を休む） */
+/**
+ * PC からの実行記録が直近 PC_TIMEOUT 以内にあれば true（Worker の収集を休む）。
+ * 最新の 1 件だけで判断すると、Worker が 1 回でも先に動いたとき以後ずっと両方が集めてしまうので、PC の記録を探す
+ */
 export async function pcActive(db, now = Date.now()) {
-  const last = await db.prepare('SELECT ts, result FROM runs ORDER BY ts DESC LIMIT 1').first().catch(() => null);
-  if (!last || now - last.ts > PC_TIMEOUT) return false;
-  try { return JSON.parse(last.result || '{}').source === 'pc'; } catch (e) { return false; }
+  const rows = await db.prepare('SELECT result FROM runs WHERE ts > ? ORDER BY ts DESC LIMIT 20')
+    .bind(now - PC_TIMEOUT).all().catch(() => null);
+  return !!rows && (rows.results || []).some((r) => {
+    try { return JSON.parse(r.result || '{}').source === 'pc'; } catch (e) { return false; }
+  });
 }
 
 function authorized(request, env) {
