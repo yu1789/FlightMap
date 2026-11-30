@@ -15,6 +15,7 @@
 const HIST_MAX = 30;            // 路線ごとに残す観測価格の数
 const OBS_GAP = 6 * 3600;       // 同じ価格をもう一度観測として数えるまでの間隔（秒）
 const FRESH = 48 * 3600 * 1000; // これより古い最安値は、より高い新しい運賃で置き換える
+const REFRESH = 12 * 3600 * 1000; // 同じ価格を再び見たとき、観測時刻を更新するまでの間隔（書き込みを減らす）
 
 const ym = (s) => (s || '').slice(0, 7);
 export const monthAfter = (offset, now = new Date()) => {
@@ -69,14 +70,21 @@ export async function saveFares(db, origin, kind, fares, now = Date.now()) {
   const writes = [];
   for (const [m, list] of byMonth) {
     const data = stored.get(m) || {};
+    // D1 の書き込み行数を節約するため、中身が変わった月だけ書き込む
+    let changed = !stored.has(m);
     for (const f of list) {
       const key = f.destination_airport || f.destination;
       const cur = data[key];
       const curValid = cur && cur.t.slice(0, 10) >= today && now - cur.s < FRESH;
-      if (!curValid || +f.price <= cur.p) data[key] = pack(f, now);
+      // より安い・前のが古い・同じ価格でも観測から 12 時間たった、のどれかなら置き換える
+      if (!curValid || +f.price < cur.p || (+f.price === cur.p && now - cur.s >= REFRESH)) {
+        data[key] = pack(f, now);
+        changed = true;
+      }
     }
     // 出発日を過ぎた運賃は捨てる
-    for (const k of Object.keys(data)) if (data[k].t.slice(0, 10) < today) delete data[k];
+    for (const k of Object.keys(data)) if (data[k].t.slice(0, 10) < today) { delete data[k]; changed = true; }
+    if (!changed) continue;
     writes.push(db.prepare(
       `INSERT INTO fares (origin, kind, month, data, updated_at) VALUES (?, ?, ?, ?, ?)
        ON CONFLICT (origin, kind, month) DO UPDATE SET data = excluded.data, updated_at = excluded.updated_at`,
@@ -89,18 +97,20 @@ export async function saveFares(db, origin, kind, fares, now = Date.now()) {
     const key = f.destination_airport || f.destination;
     if (key && f.price && (!cheapest.has(key) || +f.price < cheapest.get(key))) cheapest.set(key, +f.price);
   }
+  let statsChanged = false;
   for (const [key, price] of cheapest) {
     const s = stats[key] || (stats[key] = { p: [], t: 0 });
     if (s.p[s.p.length - 1] === price && sec - s.t < OBS_GAP) continue;
     s.p.push(price);
     if (s.p.length > HIST_MAX) s.p.splice(0, s.p.length - HIST_MAX);
     s.t = sec;
+    statsChanged = true;
   }
-  writes.push(db.prepare(
+  if (statsChanged) writes.push(db.prepare(
     `INSERT INTO stats (origin, kind, data, updated_at) VALUES (?, ?, ?, ?)
      ON CONFLICT (origin, kind) DO UPDATE SET data = excluded.data, updated_at = excluded.updated_at`,
   ).bind(origin, kind, JSON.stringify(stats), now));
-  await db.batch(writes);
+  if (writes.length) await db.batch(writes);
 }
 
 /**
