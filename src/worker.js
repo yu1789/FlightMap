@@ -170,13 +170,14 @@ async function fetchLive(q, unique, token) {
   });
   // 今の 1 分間に残っている API の回数（自動収集が利用者の分を食わないように使う）
   const rem = res.headers.get('X-Rate-Limit-Remaining');
-  return { fares, demo: false, currency: 'JPY', remaining: rem == null ? null : +rem };
+  const lim = res.headers.get('X-Rate-Limit');
+  return { fares, demo: false, currency: 'JPY', remaining: rem == null ? null : +rem, limit: lim == null ? null : +lim };
 }
 
 async function livePrices(q, token) {
   // 目的地なしのときは「目的地ごとの最安値 (unique)」も合わせる
   if (q.destination) {
-    const { remaining, ...r } = await fetchLive(q, false, token);
+    const { remaining, limit, ...r } = await fetchLive(q, false, token);
     return r;
   }
   const [a, b] = await Promise.all([fetchLive(q, true, token), fetchLive(q, false, token)]);
