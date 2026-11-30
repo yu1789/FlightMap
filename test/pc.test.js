@@ -77,3 +77,13 @@ test('PC の SQLite でも同じ収集処理が動き、運賃は送信用にた
   assert.ok(fetched >= 6, String(fetched));
   assert.equal(db.raw.prepare('SELECT COUNT(*) AS n FROM fares').get().n, 0);
 });
+
+test('予定表の情報に最新の実行記録を付ける（PC を起動し直したときの引き継ぎ用）', async () => {
+  const db = freshDb();
+  const env = { DB: db, INGEST_TOKEN: 'secret' };
+  await call(req('/api/ingest/run', { method: 'POST', body: { ts: 1000, ms: 5, result: { budget: { target: 40, writesToday: 1234 } } } }), env);
+  await call(req('/api/ingest/run', { method: 'POST', body: { ts: 2000, ms: 6, result: { budget: { target: 50, writesToday: 2345 } } } }), env);
+  const s = await (await call(req('/api/ingest/signals?since=0&q=0&rt=0'), env)).json();
+  assert.equal(s.lastRun.ts, 2000);
+  assert.equal(JSON.parse(s.lastRun.result).budget.writesToday, 2345);
+});

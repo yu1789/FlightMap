@@ -76,21 +76,23 @@ export async function ingestRun(db, r) {
  *   hot: since 以降に出発地として検索された都市の検索回数
  *   routes: since 以降に検索された路線
  *   apiUse: 直近 10 分に利用者の検索で使った API 回数
+ *   lastRun: 最新の実行記録（PC を起動し直したとき、今日使った書き込み枠などを引き継ぐ）
  */
 export async function signals(db, p) {
   const since = +p.get('since') || 0;
   const q = +p.get('q') || 0, rt = +p.get('rt') || 0;
   const now = Date.now();
-  const [queue, rtq, hot, routes, apiUse] = await Promise.all([
+  const [queue, rtq, hot, routes, apiUse, lastRun] = await Promise.all([
     db.prepare('SELECT rowid AS id, origin, m, priority, next_at, empty, fetched_at, hits, searched_at FROM queue WHERE rowid > ? ORDER BY rowid LIMIT ?').bind(q, PAGE).all(),
     db.prepare('SELECT rowid AS id, origin, m, priority, next_at, empty, fetched_at FROM rt_queue WHERE rowid > ? ORDER BY rowid LIMIT ?').bind(rt, PAGE).all(),
     since ? db.prepare('SELECT origin, m, hits, searched_at FROM queue WHERE hits > 0 AND searched_at > ?').bind(since).all() : { results: [] },
     db.prepare('SELECT origin, destination, kind, month, hits, searched_at, fetched_at, next_at, empty FROM route_queue WHERE searched_at > ?').bind(since).all(),
     db.prepare('SELECT minute, calls FROM api_use WHERE minute >= ?').bind(Math.floor(now / 60e3) - 10).all().catch(() => ({ results: [] })),
+    db.prepare('SELECT ts, ms, result, error FROM runs ORDER BY ts DESC LIMIT 1').first().catch(() => null),
   ]);
   return {
     now, page: PAGE,
     queue: queue.results || [], rt: rtq.results || [], hot: hot.results || [],
-    routes: routes.results || [], apiUse: apiUse.results || [],
+    routes: routes.results || [], apiUse: apiUse.results || [], lastRun,
   };
 }
