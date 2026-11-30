@@ -158,6 +158,11 @@ export async function noteSearch(db, q, now = Date.now()) {
     ...[0, 1, 2, 3, 4, 5].map((m) => ins.bind(origin, m)),
     db.prepare('UPDATE queue SET hits = hits + 1, searched_at = ? WHERE origin = ?').bind(now, origin),
   ];
+  // 往復で検索された都市は、往復の自動収集にも加える
+  if (q.one_way === 'false') {
+    const rtIns = db.prepare('INSERT OR IGNORE INTO rt_queue (origin, m, priority) VALUES (?, ?, 0)');
+    stmts.push(...[0, 1, 2, 3, 4, 5].map((m) => rtIns.bind(origin, m)));
+  }
   // 目的地を指定した検索は、その路線を最優先の収集対象にする
   const dest = (q.destination || '').toUpperCase();
   if (/^[A-Z]{3}$/.test(dest) && dest !== origin) {
@@ -222,7 +227,11 @@ export async function collect(env, fetchLive) {
   // 0. 目的地を指定して検索された路線（検索回数の多い順）を最優先
   const routes = await collectRoutes(env, fetchLive, token, perRun, now);
   perRun -= routes.done;
-  if (perRun <= 0 || (routes.remaining != null && routes.remaining < reserve)) return { routes: routes.done, done: 0 };
+  if (perRun <= 0 || (routes.remaining != null && routes.remaining < reserve)) return { routes: routes.done, rt: 0, done: 0 };
+  // 0.5 往復（毎回 COLLECT_RT_PER_RUN 件。往復の「普段の価格」を貯める）
+  const rt = await collectRoundTrips(env, fetchLive, token, Math.min(+env.COLLECT_RT_PER_RUN || 1, perRun), now);
+  perRun -= rt.done;
+  if (perRun <= 0 || (rt.remaining != null && rt.remaining < reserve)) return { routes: routes.done, rt: rt.done, done: 0 };
   // 1. 利用者が出発地として検索した都市（検索回数の多い順）を優先
   const { results: hot = [] } = await db.prepare(
     'SELECT origin, m, empty, searched_at, priority FROM queue WHERE hits > 0 AND next_at <= ? ORDER BY hits DESC LIMIT ?',
@@ -278,5 +287,38 @@ export async function collect(env, fetchLive) {
     await db.prepare('DELETE FROM route_queue WHERE month < ? OR searched_at < ?')
       .bind(monthAfter(0, d), now - 30 * 24 * 3600e3).run();
   }
-  return { routes: routes.done, done };
+  return { routes: routes.done, rt: rt.done, done };
+}
+
+/** 往復運賃の取得（出発都市・月ごとに、行き先別の最安の往復） */
+async function collectRoundTrips(env, fetchLive, token, limit, now) {
+  const db = env.DB;
+  if (limit <= 0) return { done: 0, remaining: null };
+  let jobs = [];
+  try {
+    ({ results: jobs = [] } = await db.prepare(
+      'SELECT origin, m, empty, priority FROM rt_queue WHERE next_at <= ? ORDER BY next_at, priority LIMIT ?',
+    ).bind(now, limit).all());
+  } catch (e) {
+    return { done: 0, remaining: null }; // rt_queue が未作成（migrations/0006 未適用）
+  }
+  let done = 0, remaining = null;
+  for (const job of jobs) {
+    let res;
+    try {
+      res = await fetchLive({ origin: job.origin, departure_at: monthAfter(job.m), one_way: 'false' }, true, token);
+    } catch (e) {
+      await db.prepare('UPDATE rt_queue SET next_at = ? WHERE origin = ? AND m = ?').bind(now + 10 * 60e3, job.origin, job.m).run();
+      return { done, remaining: 0 };
+    }
+    const found = res.fares.length > 0;
+    if (found) await saveFares(db, job.origin, 'rt', res.fares, now);
+    const empty = found ? 0 : job.empty + 1;
+    const wait = found ? (job.priority < 0 ? 12 : 24) * 3600e3 : Math.min(6 * 3600e3 * 2 ** (empty - 1), 30 * 24 * 3600e3);
+    await db.prepare('UPDATE rt_queue SET next_at = ?, empty = ?, fetched_at = ? WHERE origin = ? AND m = ?')
+      .bind(now + wait, empty, now, job.origin, job.m).run();
+    done++;
+    remaining = res.remaining;
+  }
+  return { done, remaining };
 }
