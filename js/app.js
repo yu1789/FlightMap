@@ -962,6 +962,21 @@
     }
   }
 
+  // 運賃のバルーンを閉じたら、路線の絞り込みも解除して一覧を元に戻す。
+  // 別の運賃のバルーンに切り替えたとき（閉じた直後に開く）は解除しない
+  let openPopup = null;
+  map.on('popupopen', (e) => { openPopup = e.popup; });
+  map.on('popupclose', (e) => {
+    if (openPopup !== e.popup) return;
+    openPopup = null;
+    setTimeout(() => {
+      if (openPopup || !state.focus) return;
+      state.focus = null;
+      state.focusDay = null;
+      update();
+    }, 0);
+  });
+
   // 路線（一覧の行・地図の目的地）を選ぶと、一覧をその路線の運賃だけに絞り込む
   function selectPair(pr) {
     if (!pr || !pr.fare) return;
