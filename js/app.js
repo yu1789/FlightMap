@@ -20,7 +20,7 @@
   const CITY_ALIAS = {
     CHI: 'ORD', WAS: 'IAD', HOU: 'IAH', ROM: 'FCO', STO: 'ARN', SAO: 'GRU', RIO: 'GIG', BUE: 'EZE',
     YTO: 'YYZ', YMQ: 'YUL', DTT: 'DTW', JKT: 'CGK', SPK: 'CTS', CTU: 'TFU', REK: 'KEF', BUH: 'OTP',
-    YEA: 'YYC', MOW: '', ULN: 'UBN',
+    YEA: 'YEG', MOW: '', ULN: 'UBN',
   };
   const resolveAirport = (airport, city) =>
     byCode.get(airport) || (byMetro.get(city) || [])[0] || byCode.get(CITY_ALIAS[city]) || byCode.get(city) || null;

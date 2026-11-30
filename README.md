@@ -87,7 +87,7 @@ npm run deploy                              # → https://sorazu.<アカウン�
 index.html        画面
 css/style.css     見た目
 js/app.js         地図・検索・絞り込みのロジック
-js/airports.js    空港データ（約 190 空港。行を追加すれば増やせます）
+js/airports.js    空港データ（約 450 空港。行を追加すれば増やせます）
 js/airlines.js    航空会社名とアライアンスの対応表
 server.py         静的配信 + 料金 API の中継（キャッシュ 15 分）
 start-server.bat  常時稼働用の起動スクリプト
