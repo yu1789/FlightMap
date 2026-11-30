@@ -4,7 +4,7 @@
 // - /api/status : 動作モード（実データ / デモ）
 // トークンは `npx wrangler secret put TRAVELPAYOUTS_TOKEN` で設定。未設定ならデモ価格。
 
-import { collect, enrich, saveFares } from './store.js';
+import { collect, enrich, noteSearch, saveFares } from './store.js';
 
 const API_URL ='https://api.travelpayouts.com/aviasales/v3/prices_for_dates';
 const CACHE_TTL = 15 * 60;
@@ -204,6 +204,9 @@ export default {
         return json(400, { error: 'origin は3文字のIATAコードで指定してください' });
       }
       // クエリを正規化してキャッシュキーにする
+      // 出発地として検索された都市を記録（自動収集で優先する）。キャッシュに当たった検索も数える
+      if (env.DB) ctx.waitUntil(noteSearch(env.DB, q.origin).catch((e) => console.error('note failed', e)));
+
       const keyUrl = new URL('https://cache.sorazu/api/prices');
       Object.keys(q).sort().forEach((k) => keyUrl.searchParams.set(k, q[k]));
       const cacheKey = new Request(keyUrl.toString());

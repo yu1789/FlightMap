@@ -147,6 +147,20 @@ export async function enrich(db, q, fares) {
 }
 
 /**
+ * 出発地として検索された都市を記録する（自動収集で優先される）。
+ * 予定表に無いコード（単独の空港コードなど）は、今月〜5 か月先の 6 件を追加する。
+ */
+export async function noteSearch(db, origin, now = Date.now()) {
+  if (!db || !/^[A-Za-z]{3}$/.test(origin || '')) return;
+  origin = origin.toUpperCase();
+  const ins = db.prepare('INSERT OR IGNORE INTO queue (origin, m, priority) VALUES (?, ?, 0)');
+  await db.batch([
+    ...[0, 1, 2, 3, 4, 5].map((m) => ins.bind(origin, m)),
+    db.prepare('UPDATE queue SET hits = hits + 1, searched_at = ? WHERE origin = ?').bind(now, origin),
+  ]);
+}
+
+/**
  * 自動収集（Cron から 1 分ごと）。予定表の古いものから順に、出発都市ごとの
  * 「目的地別の最安値」を取得して貯める。API の残り枠が reserve を切ったら止める。
  */
@@ -157,9 +171,19 @@ export async function collect(env, fetchLive) {
   const perRun = +env.COLLECT_PER_RUN || 4;
   const reserve = +env.COLLECT_RESERVE || 300;
   const now = Date.now();
-  const { results: jobs = [] } = await db.prepare(
-    'SELECT origin, m, empty FROM queue WHERE next_at <= ? ORDER BY next_at, priority LIMIT ?',
+  // 1. 利用者が出発地として検索した都市（検索回数の多い順）を優先
+  const { results: hot = [] } = await db.prepare(
+    'SELECT origin, m, empty, searched_at FROM queue WHERE hits > 0 AND next_at <= ? ORDER BY hits DESC LIMIT ?',
   ).bind(now, perRun).all();
+  // 2. 残りの枠で、取得予定の古い順
+  let jobs = hot;
+  if (hot.length < perRun) {
+    const { results: rest = [] } = await db.prepare(
+      'SELECT origin, m, empty, searched_at FROM queue WHERE next_at <= ? ORDER BY next_at, priority LIMIT ?',
+    ).bind(now, perRun).all();
+    const seen = new Set(hot.map((j) => `${j.origin}|${j.m}`));
+    jobs = hot.concat(rest.filter((j) => !seen.has(`${j.origin}|${j.m}`))).slice(0, perRun);
+  }
 
   let done = 0;
   for (const job of jobs) {
@@ -174,9 +198,11 @@ export async function collect(env, fetchLive) {
     }
     const found = res.fares.length > 0;
     if (found) await saveFares(db, job.origin, 'ow', res.fares, now);
-    // データがあれば 1 日後、無ければ 6 時間 → 12 時間 → … 最大 30 日後に再挑戦
+    // データがあれば 1 日後（直近 7 日に検索された都市は 6 時間後）、
+    // 無ければ 6 時間 → 12 時間 → … 最大 30 日後に再挑戦
     const empty = found ? 0 : job.empty + 1;
-    const wait = found ? 24 * 3600e3 : Math.min(6 * 3600e3 * 2 ** (empty - 1), 30 * 24 * 3600e3);
+    const popular = job.searched_at && now - job.searched_at < 7 * 24 * 3600e3;
+    const wait = found ? (popular ? 6 : 24) * 3600e3 : Math.min(6 * 3600e3 * 2 ** (empty - 1), 30 * 24 * 3600e3);
     await db.prepare('UPDATE queue SET next_at = ?, empty = ?, fetched_at = ? WHERE origin = ? AND m = ?')
       .bind(now + wait, empty, now, job.origin, job.m).run();
     done++;
