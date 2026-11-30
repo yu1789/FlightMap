@@ -8,7 +8,7 @@ NRT|東京|Tokyo|日本|35.772|140.393|EA|TYO|成田
 KIX|大阪|Osaka|日本|34.434|135.244|EA|OSA|関西
 ITM|大阪|Osaka|日本|34.785|135.438|EA|OSA|伊丹
 NGO|名古屋|Nagoya|日本|34.858|136.805|EA||中部
-CTS|札幌|Sapporo|日本|42.775|141.692|EA||新千歳
+CTS|札幌|Sapporo|日本|42.775|141.692|EA|SPK|新千歳
 FUK|福岡|Fukuoka|日本|33.586|130.451|EA||
 OKA|那覇|Okinawa|日本|26.196|127.646|EA||
 SDJ|仙台|Sendai|日本|38.139|140.917|EA||

@@ -6,10 +6,13 @@
     EA: '東アジア', SEA: '東南アジア', SA: '南アジア', ME: '中東', EU: 'ヨーロッパ',
     AF: 'アフリカ', NA: '北米', LA: '中南米', OC: 'オセアニア・太平洋',
   };
-  const AIRPORTS = window.AIRPORT_DATA.trim().split('\n').map((line) => {
+  // 主要空港（AIRPORT_DATA）と、定期便のあるその他の空港（AIRPORT_DATA_EXTRA。minor 扱い）
+  const parseAirports = (text, minor) => (text || '').trim().split('\n').filter(Boolean).map((line) => {
     const [code, city, cityEn, country, lat, lon, region, metro, note] = line.trim().split('|');
-    return { code, city, cityEn, country, lat: +lat, lon: +lon, region, metro: metro || code, note: note || '' };
+    return { code, city, cityEn, country, lat: +lat, lon: +lon, region, metro: metro || code, note: note || '', minor };
   });
+  const AIRPORTS = [...parseAirports(window.AIRPORT_DATA, false), ...parseAirports(window.AIRPORT_DATA_EXTRA, true)];
+  const MINOR_ZOOM = 5; // これ以上ズームすると小さな空港も表示
   const byCode = new Map(AIRPORTS.map((a) => [a.code, a]));
   const byMetro = new Map();
   AIRPORTS.forEach((a) => {
@@ -122,27 +125,39 @@
     const list = [-360, 0, 360].map((off) => {
       const m = L.circleMarker([a.lat, a.lon + off], { bubblingMouseEvents: false })
         .bindTooltip(`<b>${a.code}</b> ${esc(apLabel(a))}<br><span style="color:#6b7280">${esc(a.country)}</span>`, { direction: 'top', offset: [0, -6] })
-        .on('click', () => toggleAirport(a.code))
-        .addTo(map);
+        .on('click', () => toggleAirport(a.code));
+      if (!a.minor) m.addTo(map);
       return m;
     });
     markers.set(a.code, list);
   });
 
+  const markerState = new Map(); // 空港ごとの前回の表示状態（変わったものだけ描き直す）
   function styleMarkers() {
+    const zoomed = map.getZoom() >= MINOR_ZOOM;
     AIRPORTS.forEach((a) => {
       const o = state.origin.has(a.code), d = state.dest.has(a.code);
       const sel = o || d;
+      const visible = !a.minor || sel || zoomed;
+      const key = `${o}${d}${visible}`;
+      if (markerState.get(a.code) === key) return;
+      markerState.set(a.code, key);
       const style = {
-        radius: sel ? 7 : 4,
+        radius: sel ? 7 : a.minor ? 3 : 4,
         color: '#fff',
         weight: sel ? 2 : 1,
-        fillColor: o && d ? '#9c36b5' : o ? '#e8590c' : d ? '#1c7ed6' : '#495057',
-        fillOpacity: sel ? 1 : 0.6,
+        fillColor: o && d ? '#9c36b5' : o ? '#e8590c' : d ? '#1c7ed6' : a.minor ? '#868e96' : '#495057',
+        fillOpacity: sel ? 1 : a.minor ? 0.5 : 0.6,
       };
-      markers.get(a.code).forEach((m) => { m.setStyle(style); if (sel) m.bringToFront(); });
+      markers.get(a.code).forEach((m) => {
+        if (visible && !map.hasLayer(m)) m.addTo(map);
+        else if (!visible && map.hasLayer(m)) m.remove();
+        m.setStyle(style);
+        if (sel && visible) m.bringToFront();
+      });
     });
   }
+  map.on('zoomend', styleMarkers);
 
   function toggleAirport(code) {
     const set = state[state.mode];
@@ -817,7 +832,7 @@
     sugItems = AIRPORTS.filter((a) =>
       a.code.toLowerCase().startsWith(v) || a.metro.toLowerCase() === v || a.city.includes(v) || a.note.includes(v)
       || a.cityEn.toLowerCase().includes(v) || a.country.includes(v))
-      .sort((a, b) => (b.code.toLowerCase() === v) - (a.code.toLowerCase() === v))
+      .sort((a, b) => (b.code.toLowerCase() === v) - (a.code.toLowerCase() === v) || a.minor - b.minor)
       .slice(0, 8);
     sugIdx = 0;
     sug.innerHTML = sugItems.length

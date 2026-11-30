@@ -88,10 +88,14 @@ TOKEN = load_token()
 
 # ---------- 空港データ（デモ価格の生成に使用） ----------
 def load_airports() -> list[dict]:
-    text = (ROOT / "js" / "airports.js").read_text(encoding="utf-8")
-    body = re.search(r"`(.*)`", text, re.S).group(1)
+    lines = []
+    for name in ("airports.js", "airports-extra.js"):
+        path = ROOT / "js" / name
+        if path.exists():
+            text = path.read_text(encoding="utf-8")
+            lines += re.search(r"`(.*)`", text, re.S).group(1).strip().splitlines()
     out = []
-    for line in body.strip().splitlines():
+    for line in lines:
         code, city, _en, _country, lat, lon, region, metro, *_ = line.strip().split("|") + [""]
         out.append({"code": code, "city": city, "lat": float(lat), "lon": float(lon),
                     "region": region, "metro": metro or code})

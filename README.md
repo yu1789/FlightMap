@@ -87,7 +87,8 @@ npm run deploy                              # → https://sorazu.<アカウン�
 index.html        画面
 css/style.css     見た目
 js/app.js         地図・検索・絞り込みのロジック
-js/airports.js    空港データ（約 450 空港。行を追加すれば増やせます）
+js/airports.js    主要空港データ（約 450 空港、日本語名付き。行を追加すれば増やせます）
+js/airports-extra.js  定期便のあるその他の空港（約 3,500。tools/build-airports.mjs で OurAirports から自動生成）
 js/airlines.js    航空会社名とアライアンスの対応表
 server.py         静的配信 + 料金 API の中継（キャッシュ 15 分）
 start-server.bat  常時稼働用の起動スクリプト

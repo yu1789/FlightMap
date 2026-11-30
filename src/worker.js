@@ -20,13 +20,17 @@ const json = (status, payload, cache = false) =>
 let AIRPORTS = null;
 async function loadAirports(env, url) {
   if (AIRPORTS) return AIRPORTS;
-  const res = await env.ASSETS.fetch(new URL('/js/airports.js', url));
-  const text = await res.text();
-  const body = text.match(/`([\s\S]*)`/)[1];
-  AIRPORTS = body.trim().split(/\r?\n/).map((line) => {
-    const [code, city, , , lat, lon, region, metro] = line.trim().split('|');
-    return { code, city, lat: +lat, lon: +lon, region, metro: metro || code };
-  });
+  const list = [];
+  for (const file of ['/js/airports.js', '/js/airports-extra.js']) {
+    const res = await env.ASSETS.fetch(new URL(file, url));
+    if (!res.ok) continue;
+    const body = (await res.text()).match(/`([\s\S]*)`/)[1];
+    body.trim().split(/\r?\n/).filter(Boolean).forEach((line) => {
+      const [code, city, , , lat, lon, region, metro] = line.trim().split('|');
+      list.push({ code, city, lat: +lat, lon: +lon, region, metro: metro || code });
+    });
+  }
+  AIRPORTS = list;
   return AIRPORTS;
 }
 
