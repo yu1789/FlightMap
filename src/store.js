@@ -224,14 +224,26 @@ export async function collect(env, fetchLive) {
   let perRun = +env.COLLECT_PER_RUN || 4;
   const reserve = +env.COLLECT_RESERVE || 300;
   const now = Date.now();
+  // API の上限と、この回に見えた残り回数の最小値を記録する（/api/health で確認できる）
+  const rate = { limit: null, lowest: null };
+  const baseFetch = fetchLive;
+  const fetchTracked = async (...args) => {
+    const r = await baseFetch(...args);
+    if (r.limit != null) rate.limit = r.limit;
+    if (r.remaining != null) rate.lowest = rate.lowest == null ? r.remaining : Math.min(rate.lowest, r.remaining);
+    return r;
+  };
+  fetchLive = fetchTracked;
+  const out = (routes, rt, done, stopped) => ({ routes, rt, done, rate, ...(stopped ? { stopped } : {}) });
   // 0. 目的地を指定して検索された路線（検索回数の多い順）を最優先
   const routes = await collectRoutes(env, fetchLive, token, perRun, now);
   perRun -= routes.done;
-  if (perRun <= 0 || (routes.remaining != null && routes.remaining < reserve)) return { routes: routes.done, rt: 0, done: 0 };
-  // 0.5 往復（毎回 COLLECT_RT_PER_RUN 件。往復の「普段の価格」を貯める）
-  const rt = await collectRoundTrips(env, fetchLive, token, Math.min(+env.COLLECT_RT_PER_RUN || 1, perRun), now);
-  perRun -= rt.done;
-  if (perRun <= 0 || (rt.remaining != null && rt.remaining < reserve)) return { routes: routes.done, rt: rt.done, done: 0 };
+  if (perRun <= 0) return out(routes.done, 0, 0);
+  if (routes.remaining != null && routes.remaining < reserve) return out(routes.done, 0, 0, 'reserve');
+  // 往復の分を残して、片道を先に取得する（往復のせいで片道が止まらないように）
+  const rtBudget = Math.min(+env.COLLECT_RT_PER_RUN || 1, perRun);
+  const owBudget = perRun - rtBudget;
+  perRun = owBudget;
   // 1. 利用者が出発地として検索した都市（検索回数の多い順）を優先
   const { results: hot = [] } = await db.prepare(
     'SELECT origin, m, empty, searched_at, priority FROM queue WHERE hits > 0 AND next_at <= ? ORDER BY hits DESC LIMIT ?',
@@ -254,8 +266,8 @@ export async function collect(env, fetchLive) {
     add(rest);
   }
 
-  let done = 0;
-  for (const job of jobs) {
+  let done = 0, stopped = null;
+  for (const job of perRun > 0 ? jobs : []) {
     const month = monthAfter(job.m);
     let res;
     try {
@@ -263,6 +275,7 @@ export async function collect(env, fetchLive) {
     } catch (e) {
       // 429 などは次回に回す
       await db.prepare('UPDATE queue SET next_at = ? WHERE origin = ? AND m = ?').bind(now + 10 * 60e3, job.origin, job.m).run();
+      stopped = 'error';
       break;
     }
     const found = res.fares.length > 0;
@@ -276,8 +289,11 @@ export async function collect(env, fetchLive) {
     await db.prepare('UPDATE queue SET next_at = ?, empty = ?, fetched_at = ? WHERE origin = ? AND m = ?')
       .bind(now + wait, empty, now, job.origin, job.m).run();
     done++;
-    if (res.remaining != null && res.remaining < reserve) break;
+    if (res.remaining != null && res.remaining < reserve) { stopped = 'reserve'; break; }
   }
+
+  // 2. 往復（毎回 COLLECT_RT_PER_RUN 件。往復の「普段の価格」を貯める）
+  const rt = stopped ? { done: 0 } : await collectRoundTrips(env, fetchLive, token, rtBudget, now);
 
   // 1 日 1 回、1 年以上前の月のデータを消す
   const d = new Date(now);
@@ -287,7 +303,7 @@ export async function collect(env, fetchLive) {
     await db.prepare('DELETE FROM route_queue WHERE month < ? OR searched_at < ?')
       .bind(monthAfter(0, d), now - 30 * 24 * 3600e3).run();
   }
-  return { routes: routes.done, rt: rt.done, done };
+  return out(routes.done, rt.done, done, stopped);
 }
 
 /** 往復運賃の取得（出発都市・月ごとに、行き先別の最安の往復） */
