@@ -115,3 +115,30 @@ test('400 を返す出発地は「データ無し」扱いにし、収集はエ�
     async () => { throw Object.assign(new Error('HTTP 429'), { status: 429 }); });
   assert.equal(r2.stopped, 'error');
 });
+
+// ---------- 貯めた運賃を検索結果に足す ----------
+import { enrich } from '../src/store.js';
+const day = (n) => new Date(Date.now() + n * 864e5).toISOString().slice(0, 10);
+const stored = (kind) => {
+  const e = (d, t, r) => ({ o: 'NRT', oc: 'TYO', d, dc: d, p: 10000, a: 'JL', n: '1', t: `${t}T10:00:00+09:00`, r: r ? `${r}T10:00:00+09:00` : '', x: 0, rx: 0, u: 60, l: '', s: Date.now() });
+  const data = kind === 'rt'
+    ? { ICN: e('ICN', day(40), day(45)), TPE: e('TPE', day(41), day(80)) }
+    : { ICN: e('ICN', day(40)), TPE: e('TPE', day(41)) };
+  return fakeDb((sql, args) => (sql.includes('FROM fares') ? (args[1] === kind ? { results: [{ data: JSON.stringify(data) }] } : { results: [] }) : null));
+};
+
+test('片道: 貯めた運賃を足す（API にある目的地は足さない）', async () => {
+  const out = await enrich(stored('ow'), { origin: 'TYO', one_way: 'true' }, [{ destination_airport: 'ICN', destination: 'SEL', price: 9000 }]);
+  assert.deepEqual(out.map((f) => f.destination_airport), ['ICN', 'TPE']);
+  assert.equal(out[1].collected, true);
+});
+
+test('往復: 貯めた往復の運賃も、帰りの日付の条件に合えば足す', async () => {
+  const all = await enrich(stored('rt'), { origin: 'TYO', one_way: 'false' }, []);
+  assert.deepEqual(all.map((f) => f.destination_airport).sort(), ['ICN', 'TPE']);
+  assert.ok(all.every((f) => f.return_at));
+  const byDay = await enrich(stored('rt'), { origin: 'TYO', one_way: 'false', departure_at: day(40), return_at: day(45) }, []);
+  assert.deepEqual(byDay.map((f) => f.destination_airport), ['ICN']);
+  const dest = await enrich(stored('rt'), { origin: 'TYO', one_way: 'false', destination: 'TPE' }, []);
+  assert.deepEqual(dest.map((f) => f.destination_airport), ['TPE']);
+});

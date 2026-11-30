@@ -113,41 +113,43 @@ export async function saveFares(db, origin, kind, fares, now = Date.now()) {
   if (writes.length) await db.batch(writes);
 }
 
+// 日付の条件（YYYY-MM-DD はその日、YYYY-MM はその月、空なら何でも）に合うか
+const dateMatch = (day, spec) => !spec || (spec.length === 10 ? day === spec : day.startsWith(spec));
+
 /**
  * 検索結果に、貯めた運賃（今は API に無いもの）と「普段の価格」を足す。
- * 片道の検索だけ、貯めた運賃を追加する（往復は帰りの日付条件が合わせにくいため、普段の価格のみ）。
+ * 片道・往復とも、出発日（と往復なら帰りの日）の条件に合う貯めた運賃を追加する。
  */
 export async function enrich(db, q, fares) {
   if (!db) return fares;
   const origin = q.origin.toUpperCase();
   const kind = q.one_way === 'false' ? 'rt' : 'ow';
   const dep = q.departure_at || '';
+  const ret = kind === 'rt' ? q.return_at || '' : '';
   const today = new Date().toISOString().slice(0, 10);
 
   const statRow = await db.prepare('SELECT data FROM stats WHERE origin = ? AND kind = ?').bind(origin, kind).first();
   const stats = statRow ? JSON.parse(statRow.data) : {};
 
-  let out = fares;
-  if (kind === 'ow') {
-    const months = dep ? [ym(dep)] : [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11].map((i) => monthAfter(i));
-    const rows = await db.prepare(
-      `SELECT data FROM fares WHERE origin = ? AND kind = 'ow' AND month IN (${months.map(() => '?').join(',')})`,
-    ).bind(origin, ...months).all();
-    const liveDest = new Set(fares.map((f) => f.destination_airport));
-    const dest = (q.destination || '').toUpperCase();
-    const extra = [];
-    for (const r of rows.results || []) {
-      for (const e of Object.values(JSON.parse(r.data))) {
-        const day = e.t.slice(0, 10);
-        if (day < today || liveDest.has(e.d)) continue;
-        if (dest && e.d !== dest && e.dc !== dest) continue;
-        if (q.direct === 'true' && e.x > 0) continue;
-        if (/^\d{4}-\d{2}-\d{2}$/.test(dep) && day !== dep) continue;
-        extra.push(unpack(e));
-      }
+  const months = dep ? [ym(dep)] : [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11].map((i) => monthAfter(i));
+  const rows = await db.prepare(
+    `SELECT data FROM fares WHERE origin = ? AND kind = ? AND month IN (${months.map(() => '?').join(',')})`,
+  ).bind(origin, kind, ...months).all();
+  const liveDest = new Set(fares.map((f) => f.destination_airport));
+  const dest = (q.destination || '').toUpperCase();
+  const extra = [];
+  for (const r of rows.results || []) {
+    for (const e of Object.values(JSON.parse(r.data))) {
+      const day = e.t.slice(0, 10);
+      if (day < today || liveDest.has(e.d)) continue;
+      if (dest && e.d !== dest && e.dc !== dest) continue;
+      if (q.direct === 'true' && (e.x > 0 || e.rx > 0)) continue;
+      if (!dateMatch(day, dep)) continue;
+      if (kind === 'rt' && (!e.r || !dateMatch(e.r.slice(0, 10), ret))) continue;
+      extra.push(unpack(e));
     }
-    out = fares.concat(extra);
   }
+  const out = fares.concat(extra);
 
   for (const f of out) {
     const s = stats[f.destination_airport] || stats[f.destination];
