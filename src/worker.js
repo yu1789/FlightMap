@@ -4,7 +4,9 @@
 // - /api/status : 動作モード（実データ / デモ）
 // トークンは `npx wrangler secret put TRAVELPAYOUTS_TOKEN` で設定。未設定ならデモ価格。
 
-const API_URL = 'https://api.travelpayouts.com/aviasales/v3/prices_for_dates';
+import { collect, enrich, saveFares } from './store.js';
+
+const API_URL ='https://api.travelpayouts.com/aviasales/v3/prices_for_dates';
 const CACHE_TTL = 15 * 60;
 
 const json = (status, payload, cache = false) =>
@@ -165,12 +167,17 @@ async function fetchLive(q, unique, token) {
     const link = f.link || '';
     return { ...f, link: link.startsWith('/') ? 'https://www.aviasales.com' + link : link };
   });
-  return { fares, demo: false, currency: 'JPY' };
+  // 今の 1 分間に残っている API の回数（自動収集が利用者の分を食わないように使う）
+  const rem = res.headers.get('X-Rate-Limit-Remaining');
+  return { fares, demo: false, currency: 'JPY', remaining: rem == null ? null : +rem };
 }
 
 async function livePrices(q, token) {
   // 目的地なしのときは「目的地ごとの最安値 (unique)」も合わせる
-  if (q.destination) return fetchLive(q, false, token);
+  if (q.destination) {
+    const { remaining, ...r } = await fetchLive(q, false, token);
+    return r;
+  }
   const [a, b] = await Promise.all([fetchLive(q, true, token), fetchLive(q, false, token)]);
   const seen = new Set();
   const fares = [];
@@ -216,11 +223,27 @@ export default {
       } catch (e) {
         return json(502, { error: `料金APIエラー: ${e.message || e}` });
       }
+      if (token && env.DB) {
+        const live = payload.fares;
+        try {
+          payload.fares = await enrich(env.DB, q, live);
+        } catch (e) {
+          console.error('enrich failed', e);
+        }
+        // 利用者の検索結果も蓄積する（応答は待たせない）
+        ctx.waitUntil(saveFares(env.DB, q.origin, q.one_way === 'false' ? 'rt' : 'ow', live)
+          .catch((e) => console.error('save failed', e)));
+      }
       const res = json(200, payload, true);
       ctx.waitUntil(cache.put(cacheKey, res.clone()));
       return res;
     }
 
     return env.ASSETS.fetch(request);
+  },
+
+  // Cron Trigger（wrangler.jsonc の triggers.crons）: API の空き枠で料金データを集める
+  async scheduled(event, env, ctx) {
+    ctx.waitUntil(collect(env, fetchLive).then((r) => console.log('collect', JSON.stringify(r))));
   },
 };

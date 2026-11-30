@@ -13,5 +13,17 @@
   "ratelimits": [
     { "name": "LIMITER", "namespace_id": "1001", "simple": { "limit": 60, "period": 60 } }
   ],
+  // 料金データの蓄積（src/store.js）。テーブルは migrations/ を
+  //   npx wrangler d1 migrations apply sorazu --remote
+  // で作成する
+  "d1_databases": [
+    { "binding": "DB", "database_name": "sorazu", "database_id": "0e27ea77-41fe-4aab-9c75-3e39adc03a31" }
+  ],
+  // 1 分ごとに API の空き枠で料金データを集める
+  "triggers": { "crons": ["* * * * *"] },
+  "vars": {
+    "COLLECT_PER_RUN": "4",    // 1 回（1 分）あたりの最大取得数。有料プランなら増やせる
+    "COLLECT_RESERVE": "300"   // API の残り回数（1 分あたり）がこれを切ったら収集を止め、利用者の検索に残す
+  },
   "observability": { "enabled": true }
 }

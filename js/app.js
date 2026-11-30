@@ -367,14 +367,17 @@
     } else {
       deps = [''];
     }
-    let dests = dg.map((g) => g.code);
+    let dests = dg;
     // 組み合わせが多すぎるときは「出発地のみ」で取得して、手元で目的地を絞り込む
-    if (!dests.length || og.length * dests.length * deps.length > 24) dests = [''];
+    if (!dests.length || og.length * dests.length * deps.length > 24) dests = [null];
     const jobs = [];
-    og.forEach((o) => dests.forEach((d) => deps.forEach((dep) => jobs.push({
-      origin: o.code, destination: d, departure_at: dep, return_at: ret,
-      one_way: String(!p.rt), direct: String(p.direct),
-    }))));
+    og.forEach((o) => dests.forEach((d) => {
+      if (d && d.key === o.key) return; // 同じ都市どうしは検索しない（API が 400 を返す）
+      deps.forEach((dep) => jobs.push({
+        origin: o.code, destination: d ? d.code : '', departure_at: dep, return_at: ret,
+        one_way: String(!p.rt), direct: String(p.direct),
+      }));
+    }));
     return jobs;
   }
 
@@ -417,7 +420,30 @@
       rtransfers: +f.return_transfers || 0,
       duration: +f.duration || 0,
       link: f.link || '',
+      typical: +f.typical || 0,      // この路線の普段の価格（サーバーに貯めた観測価格の中央値）
+      samples: +f.samples || 0,
+      collected: !!f.collected,      // 今は API に無く、過去に集めたデータから出したもの
+      foundAt: f.found_at || '',
     };
+  }
+
+  // ================= お得・エラー運賃 =================
+  const DEAL_RATIO = 0.7;   // 普段の 7 割以下 → お得
+  const ERROR_RATIO = 0.45; // 普段の 45% 以下 → エラー運賃の可能性
+  const MIN_SAMPLES = 3;    // 普段の価格を信用する最低観測数
+  function dealOf(f) {
+    if (!f || !f.typical || f.samples < MIN_SAMPLES) return null;
+    const r = f.price / f.typical;
+    const off = Math.round((1 - r) * 100);
+    if (r <= ERROR_RATIO) return { kind: 'err', off, label: 'エラー運賃?' };
+    if (r <= DEAL_RATIO) return { kind: 'deal', off, label: 'お得' };
+    return null;
+  }
+  const dealBadge = (d) => (d ? `<span class="deal ${d.kind}" title="普段より${d.off}%安い">${d.label} −${d.off}%</span>` : '');
+  function agoText(iso) {
+    const h = (Date.now() - Date.parse(iso)) / 3600e3;
+    if (!(h >= 0)) return '';
+    return h < 1 ? '1時間以内' : h < 48 ? `${Math.round(h)}時間前` : `${Math.round(h / 24)}日前`;
   }
 
   async function searchPrices() {
@@ -431,6 +457,7 @@
     if (err) { state.error = err; return renderStatus(p); }
 
     const jobs = buildJobs(p);
+    if (!jobs.length) { state.error = '出発地と目的地が同じ都市です'; return renderStatus(p); }
     state.loading = true;
     state.jobCount = jobs.length;
     state.error = '';
@@ -612,9 +639,14 @@
     const f = pr.fare;
     const al = ALLI[allianceOf(f.airline)] || ALLI.other;
     const tr = (n) => (n ? `乗継 ${n} 回` : '直行');
+    const deal = dealOf(f);
+    const src = state.demo ? 'デモ価格' : 'Aviasales 調べ';
     return `<div class="fare-pop">
       <div><b>${esc(pr.o.city)}</b> ${esc(f.o.code)} → <b>${esc(pr.d.city)}</b> ${esc(f.d.code)}</div>
-      <div class="big">${fmtYen(f.price)} <small style="font-size:12px;font-weight:400">${p.rt ? '往復' : '片道'}・1名</small></div>
+      <div class="big">${fmtYen(f.price)} <small style="font-size:12px;font-weight:400">${p.rt ? '往復' : '片道'}・1名</small> ${dealBadge(deal)}</div>
+      <div class="src">${src}${f.collected ? `・${esc(agoText(f.foundAt))}に観測した価格（変わっている可能性があります）` : ''}</div>
+      ${deal ? `<div class="deal-note ${deal.kind}">普段の価格 約${fmtYen(f.typical)}（${f.samples}回の観測の中央値）より ${deal.off}% 安い${deal.kind === 'err' ? '。<b>エラー運賃の可能性</b>があります。予約できても航空会社に取り消されることがあるので、ホテル等は確定後に手配してください。' : ''}</div>`
+        : f.typical && f.samples >= MIN_SAMPLES ? `<div class="deal-note">普段の価格 約${fmtYen(f.typical)}（${f.samples}回の観測）</div>` : ''}
       <div class="rows">
         <div>✈ ${esc(airlineName(f.airline))} ${esc(f.airline)}${esc(f.flight)} <span class="tag">${esc(al.name)}</span></div>
         <div>行き ${fmtDate(f.dep)} ${esc(f.depTime)}・${tr(f.transfers)}</div>
@@ -623,6 +655,7 @@
         <div style="color:#6b7280">この路線の運賃 ${pr.n} 件中の最安値</div>
       </div>
       ${linksHtml(pr.oCode, pr.dCode, p, f)}
+      <div class="src">ほかのサイトの価格は各リンク先で確認できます（このサイトでは取得できません）</div>
     </div>`;
   }
 
@@ -644,8 +677,9 @@
       arcs.push(L.polyline(pts, { color, weight: 1.6, opacity: pr.baseOpacity, dashArray: pr.fare ? null : '4 5', interactive: false }).addTo(arcLayer));
       // 同じ目的地に複数の出発地があるときは一番安いものだけラベルにする
       if (pr.fare && !labels.has(pr.d.metro)) {
+        const dl = dealOf(pr.fare);
         const m = L.marker(pr.end, {
-          icon: L.divIcon({ className: 'pl-wrap', html: `<div class="plabel p${pr.tier}">${fmtYen(pr.fare.price)}</div>`, iconSize: [0, 0] }),
+          icon: L.divIcon({ className: 'pl-wrap', html: `<div class="plabel p${pr.tier}${dl ? ' ' + dl.kind : ''}">${dl ? (dl.kind === 'err' ? '⚠ ' : '★ ') : ''}${fmtYen(pr.fare.price)}</div>`, iconSize: [0, 0] }),
           zIndexOffset: 1000 - i, opacity: stale ? 0.55 : 1,
         }).addTo(labelLayer);
         m.bindTooltip(`${esc(pr.d.city)}（${esc(pr.dCode)}） <b>${fmtYen(pr.fare.price)}</b>`, { direction: 'bottom', offset: [0, 4] });
@@ -668,6 +702,16 @@
           <div class="actions"><a class="s" href="${esc(sky)}" target="_blank" rel="noopener">スカイスキャナーで「どこでも」</a></div></div>`;
       });
     }
+    // お得ピックアップ（普段の価格より大きく安いもの）
+    const picks = shown.map((pr, i) => ({ pr, i, d: dealOf(pr.fare) })).filter((x) => x.d)
+      .sort((a, b) => b.d.off - a.d.off).slice(0, 6);
+    if (picks.length) {
+      html += `<div class="picks"><div class="picks-h">お得ピックアップ <small>普段の価格より${Math.round((1 - DEAL_RATIO) * 100)}%以上安い運賃</small></div>`
+        + picks.map(({ pr, i, d }) => `<div class="pick" data-pick="${i}">${dealBadge(d)}
+          <span class="pr">${esc(pr.o.city)} → ${esc(pr.d.city)}</span>
+          <span class="pp">${fmtYen(pr.fare.price)}<small> 普段 ${fmtYen(pr.fare.typical)}</small></span></div>`).join('')
+        + '</div>';
+    }
     if (!og.size) html += '<div class="empty-state">出発地を選んでください</div>';
     else if (!shown.length && !state.anywhere) {
       html += state.searched
@@ -677,10 +721,10 @@
     shown.forEach((pr, i) => {
       const f = pr.fare;
       const priceHtml = f
-        ? `<span class="price">${fmtYen(f.price)}<small> ${p.rt ? '往復' : '片道'}</small></span>`
+        ? `<span class="price">${dealBadge(dealOf(f))}${fmtYen(f.price)}<small> ${p.rt ? '往復' : '片道'}${state.demo ? '' : '・Aviasales'}</small></span>`
         : `<span class="price none">${state.searched ? '料金データなし' : ''}</span>`;
       const fareLine = f
-        ? `<div class="fare-line"><span class="tag">${esc(airlineName(f.airline))}</span><span class="tag">${f.transfers ? `乗継${f.transfers}回` : '直行'}</span>${fmtDate(f.dep)}${f.ret ? ` → ${fmtDate(f.ret)}` : ''}</div>`
+        ? `<div class="fare-line"><span class="tag">${esc(airlineName(f.airline))}</span><span class="tag">${f.transfers ? `乗継${f.transfers}回` : '直行'}</span>${f.collected ? `<span class="tag" title="今は API に無く、過去に集めたデータから表示しています">${esc(agoText(f.foundAt))}の観測</span>` : ''}${fmtDate(f.dep)}${f.ret ? ` → ${fmtDate(f.ret)}` : ''}</div>`
         : '';
       html += `<div class="result" data-i="${i}">
         <div class="route">${esc(pr.o.city)} <small>${esc(pr.oCode)}</small><span class="arrow">→</span>${esc(pr.d.city)} <small>${esc(pr.dCode)}</small>${priceHtml}</div>
@@ -812,9 +856,9 @@
   });
   $('results').addEventListener('click', (e) => {
     if (e.target.closest('a')) return;
-    const r = e.target.closest('.result[data-i]');
+    const r = e.target.closest('.result[data-i], .pick[data-pick]');
     if (!r) return;
-    const i = +r.dataset.i;
+    const i = +(r.dataset.i ?? r.dataset.pick);
     const pr = view.pairs[i];
     map.fitBounds(view.arcs[i].getBounds(), { padding: [50, 50], maxZoom: 6 });
     if (pr.fare) setTimeout(() => openFare(i), 300);
