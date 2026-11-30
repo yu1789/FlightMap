@@ -45,6 +45,9 @@ test('PC の実行記録が新しいあいだは、サイト側の収集を休�
   await call(req('/api/ingest/run', { method: 'POST', body: { ts: now - 60e3, ms: 900, result: { done: 3 } } }), env);
   assert.equal(await pcActive(db, now), true);
   assert.equal(await pcActive(db, now + 5 * 60e3), false); // 途切れたら再開
+  // Worker の記録が後にあっても、PC の記録が新しければ休んだまま
+  db.raw.prepare('INSERT INTO runs (ts, ms, result) VALUES (?, ?, ?)').run(now - 30e3, 900, JSON.stringify({ source: 'worker' }));
+  assert.equal(await pcActive(db, now), true);
   const r = JSON.parse(db.raw.prepare('SELECT result FROM runs').get().result);
   assert.equal(r.source, 'pc');
 });
