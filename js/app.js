@@ -243,6 +243,8 @@
       cabin: $('cabin').value,
       direct: $('direct').checked,
       maxh: +$('maxh').value,
+      minPrice: +$('minPrice').value || 0,
+      maxPrice: +$('maxPrice').value || 0,
     };
   }
 
@@ -349,9 +351,11 @@
     let direct = '';
     if (fare && fare.airline) {
       const name = airlineName(fare.airline);
-      const url = (window.AIRLINE_SITES || {})[fare.airline]
-        || `https://www.google.com/search?q=${encodeURIComponent(`${name} ${fare.airline} 航空会社 公式サイト`)}`;
-      direct = `<a class="al" href="${esc(url)}" target="_blank" rel="noopener" title="航空会社のサイトで直接予約">${esc(name)} 公式</a>`;
+      const deep = (window.AIRLINE_DEEPLINKS || {})[fare.airline];
+      const url = deep && fare.dep
+        ? deep({ o: fare.o.code, d: fare.d.code, dep: fare.dep, ret: fare.ret, adults: p.adults })
+        : (window.AIRLINE_SITES || {})[fare.airline];
+      if (url) direct = `<a class="al" href="${esc(url)}" target="_blank" rel="noopener" title="${deep ? 'この便の検索結果を航空会社のサイトで開く' : '航空会社のサイト（トップページ）'}">${esc(name)} 公式${deep ? '' : '（トップ）'}</a>`;
     }
     return `<div class="actions">${avia}${direct}
       <a class="g" href="${esc(l.google)}" target="_blank" rel="noopener">Google フライト</a>
@@ -511,6 +515,7 @@
     if (!state.origin.size) { state.error = '出発地を選んでください'; return renderStatus(p); }
     if (err) { state.error = err; return renderStatus(p); }
 
+    state.focus = null;
     const jobs = buildJobs(p);
     if (!jobs.length) { state.error = '出発地と目的地が同じ都市です'; return renderStatus(p); }
     state.loading = true;
@@ -574,6 +579,8 @@
       if (p.rt !== !!f.ret) return false;
       if (p.direct && (f.transfers > 0 || (p.rt && f.rtransfers > 0))) return false;
       if (p.maxh < 21 && estHours(distA(f.o, f.d)) > p.maxh) return false;
+      if (p.minPrice && f.price < p.minPrice) return false;
+      if (p.maxPrice && f.price > p.maxPrice) return false;
       f.near = false;
       if (p.dmode === 'date') {
         const dd = p.dep ? Math.abs(dayDiff(f.dep, p.dep)) : 0;
@@ -605,7 +612,7 @@
       if (o.key === d.key) return;
       const dist = minDist(o.list, d.list);
       if (dist < 80) return;
-      pairs.set(`${o.key}|${d.key}`, { o: o.rep, d: d.rep, oCode: o.code, dCode: d.code, dist, fare: null, n: 0 });
+      pairs.set(`${o.key}|${d.key}`, { key: `${o.key}|${d.key}`, o: o.rep, d: d.rep, oCode: o.code, dCode: d.code, dist, fare: null, n: 0, all: [] });
     }));
     const freeDest = state.anywhere || dg.size === 0;
     fares.forEach((f) => {
@@ -614,10 +621,11 @@
       if (!pr) {
         if (!freeDest) return;
         const g = og.get(f.o.metro);
-        pr = { o: f.o, d: f.d, oCode: g ? g.code : f.o.metro, dCode: f.d.metro, dist: distA(f.o, f.d), fare: null, n: 0 };
+        pr = { key, o: f.o, d: f.d, oCode: g ? g.code : f.o.metro, dCode: f.d.metro, dist: distA(f.o, f.d), fare: null, n: 0, all: [] };
         pairs.set(key, pr);
       }
       pr.n++;
+      pr.all.push(f);
       if (!pr.fare || (pr.fare.near && !f.near) || (pr.fare.near === f.near && f.price < pr.fare.price)) pr.fare = f;
     });
     return [...pairs.values()]
@@ -733,7 +741,14 @@
   function renderResults(p, pairs) {
     arcLayer.clearLayers();
     labelLayer.clearLayers();
-    const shown = pairs.slice(0, 300);
+    // 路線を選んだときはその路線だけ、「お得ピックアップ」タブではお得な路線だけ
+    let list = pairs;
+    const focus = state.focus ? pairs.find((pr) => pr.key === state.focus && pr.fare) : null;
+    if (state.focus && !focus) state.focus = null;
+    const dealPairs = pairs.filter((pr) => dealOf(pr.fare)).sort((a, b) => dealOf(b.fare).off - dealOf(a.fare).off);
+    if (focus) list = [focus];
+    else if (state.tab === 'deals') list = dealPairs;
+    const shown = list.slice(0, 300);
     const prices = shown.filter((x) => x.fare).map((x) => x.fare.price).sort((a, b) => a - b);
     const arcs = [];
     const labels = new Map();
@@ -754,7 +769,7 @@
           zIndexOffset: 1000 - i, opacity: stale ? 0.55 : 1,
         }).addTo(labelLayer);
         m.bindTooltip(`${esc(pr.d.city)}（${esc(pr.dCode)}） <b>${fmtYen(pr.fare.price)}</b>`, { direction: 'bottom', offset: [0, 4] });
-        m.on('click', () => openFare(i));
+        m.on('click', () => selectPair(pr));
         m.on('mouseover', () => highlight(i, true));
         m.on('mouseout', () => highlight(i, false));
         labels.set(pr.d.metro, { marker: m, idx: i });
@@ -773,8 +788,29 @@
           <div class="actions"><a class="s" href="${esc(sky)}" target="_blank" rel="noopener">スカイスキャナーで「どこでも」</a></div></div>`;
       });
     }
+    if (state.searched && !focus) {
+      html += `<div class="tabs"><button class="tab ${state.tab !== 'deals' ? 'active' : ''}" data-tab="all">すべての路線 <span class="n">${pairs.filter((x) => x.fare).length}</span></button>`
+        + `<button class="tab ${state.tab === 'deals' ? 'active' : ''}" data-tab="deals">お得ピックアップ <span class="n">${dealPairs.length}</span></button></div>`;
+      if (state.tab === 'deals' && !dealPairs.length) {
+        html += `<div class="empty-state">普段の価格より${Math.round((1 - DEAL_RATIO) * 100)}%以上安い運賃は、いまの条件では見つかりませんでした。普段の価格は観測が${MIN_SAMPLES}回以上ある路線だけで判定しています。</div>`;
+      }
+    }
+    if (focus) {
+      const fs = [...focus.all].sort((a, b) => a.price - b.price).slice(0, 200);
+      html += `<div class="focus-head"><button class="link" data-unfocus>← すべての路線に戻る</button>
+        <div class="route">${esc(focus.o.city)} <small>${esc(focus.oCode)}</small><span class="arrow">→</span>${esc(focus.d.city)} <small>${esc(focus.dCode)}</small></div>
+        <div class="meta">この路線の運賃 ${focus.all.length} 件（安い順）</div></div>`;
+      fs.forEach((f, j) => {
+        html += `<div class="result frow" data-f="${j}">
+          <div class="route">${dealBadge(dealOf(f))}<span class="price">${fmtYen(f.price)}<small> ${p.rt ? '往復' : '片道'}</small></span></div>
+          <div class="fare-line"><span class="tag">${esc(airlineName(f.airline))}</span><span class="tag">${f.transfers ? `乗継${f.transfers}回` : '直行'}</span>${f.near ? '<span class="tag near">近い日付</span>' : ''}${f.collected ? `<span class="tag">${esc(agoText(f.foundAt))}の観測</span>` : ''}${fmtDate(f.dep)} ${esc(f.depTime)}${f.ret ? ` → ${fmtDate(f.ret)}` : ''}</div>
+          ${linksHtml(focus.oCode, focus.dCode, p, f)}
+        </div>`;
+      });
+      focus.fareList = fs;
+    }
     // お得ピックアップ（普段の価格より大きく安いもの）
-    const picks = shown.map((pr, i) => ({ pr, i, d: dealOf(pr.fare) })).filter((x) => x.d)
+    const picks = (focus || state.tab === 'deals' ? [] : shown).map((pr, i) => ({ pr, i, d: dealOf(pr.fare) })).filter((x) => x.d)
       .sort((a, b) => b.d.off - a.d.off).slice(0, 6);
     if (picks.length) {
       html += `<div class="picks"><div class="picks-h">お得ピックアップ <small>普段の価格より${Math.round((1 - DEAL_RATIO) * 100)}%以上安い運賃</small></div>`
@@ -789,7 +825,7 @@
         ? '<div class="empty-state">条件に合う運賃が見つかりませんでした。日付を「日付未定」にする、絞り込みを外すなどで広げてみてください。</div>'
         : '<div class="empty-state">目的地を選ぶか、目的地を選ばずに「最安値を地図に表示」を押すと、世界中の最安値が地図に出ます。</div>';
     }
-    shown.forEach((pr, i) => {
+    (focus ? [] : shown).forEach((pr, i) => {
       const f = pr.fare;
       const priceHtml = f
         ? `<span class="price">${dealBadge(dealOf(f))}${fmtYen(f.price)}<small> ${p.rt ? '往復' : '片道'}${state.demo ? '' : '・Aviasales'}</small></span>`
@@ -849,7 +885,16 @@
     const pr = view.pairs[i];
     if (!pr || !pr.fare) return;
     L.popup({ minWidth: 240, offset: [0, -18] }).setLatLng(pr.end).setContent(farePopupHtml(pr, params())).openOn(map);
-    if (view.rows[i]) view.rows[i].scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+  }
+
+  // 路線（一覧の行・地図の目的地）を選ぶと、一覧をその路線の運賃だけに絞り込む
+  function selectPair(pr) {
+    if (!pr || !pr.fare) return;
+    state.focus = pr.key;
+    update();
+    map.fitBounds(L.latLngBounds([[pr.o.lat, pr.o.lon], pr.end || [pr.d.lat, pr.d.lon]]), { padding: [50, 50], maxZoom: 6 });
+    setTimeout(() => openFare(0), 300);
+    $('results').scrollTop = 0;
   }
 
   function fitToLabels() {
@@ -913,6 +958,16 @@
       state.airlines.clear();
       $('direct').checked = false;
       $('maxh').value = 21;
+      $('minPrice').value = '';
+      $('maxPrice').value = '';
+    } else if (t.dataset.tab) {
+      state.tab = t.dataset.tab;
+      state.focus = null;
+    } else if (t.hasAttribute('data-unfocus')) {
+      state.focus = null;
+      update();
+      fitToLabels();
+      return;
     } else return;
     update();
   });
@@ -927,15 +982,20 @@
   });
   $('results').addEventListener('click', (e) => {
     if (e.target.closest('a')) return;
+    const fr = e.target.closest('.frow[data-f]');
+    if (fr) {
+      const pr = view.pairs[0];
+      const f = pr && pr.fareList && pr.fareList[+fr.dataset.f];
+      if (f) L.popup({ minWidth: 240, offset: [0, -18] }).setLatLng(pr.end).setContent(farePopupHtml({ ...pr, fare: f }, params())).openOn(map);
+      return;
+    }
     const r = e.target.closest('.result[data-i], .pick[data-pick]');
     if (!r) return;
     const i = +(r.dataset.i ?? r.dataset.pick);
-    const pr = view.pairs[i];
-    map.fitBounds(view.arcs[i].getBounds(), { padding: [50, 50], maxZoom: 6 });
-    if (pr.fare) setTimeout(() => openFare(i), 300);
+    selectPair(view.pairs[i]);
   });
 
-  document.querySelectorAll('#trip input, #trip select, #direct, #maxh').forEach((el) => el.addEventListener('input', update));
+  document.querySelectorAll('#trip input, #trip select, #direct, #maxh, #minPrice, #maxPrice').forEach((el) => el.addEventListener('input', update));
   $('searchBtn').addEventListener('click', searchPrices);
 
   // ---- 空港検索（サジェスト） ----
