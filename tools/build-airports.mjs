@@ -4,6 +4,7 @@
 // js/airports.js（日本語名付きの主要空港）にある空港は除外する。
 
 import { readFileSync, writeFileSync } from 'node:fs';
+import { JA_NAMES } from './ja-names.mjs';
 
 const csvPath = process.argv[2];
 if (!csvPath) { console.error('usage: node tools/build-airports.mjs airports.csv'); process.exit(1); }
@@ -82,6 +83,10 @@ for (const a of [...best.values()].sort((x, y) => x.iata_code.localeCompare(y.ia
   const en = clean(a.municipality || a.name);
   let city = en, note = clean(a.name.replace(/\s*(International )?Airport$/i, '')), metro = '';
   if (a.iso_country === 'JP' && JP[a.iata_code]) [city, note, metro] = JP[a.iata_code].split('|');
+  else if (JA_NAMES[a.iata_code]) {
+    const [jc, jn, jm] = JA_NAMES[a.iata_code].split('|');
+    city = jc; note = jn || note; metro = jm || metro;
+  }
   let country = a.iso_country;
   try { country = countryJa.of(a.iso_country) || country; } catch {}
   country = { US: 'アメリカ', AE: 'UAE' }[a.iso_country] || country;
