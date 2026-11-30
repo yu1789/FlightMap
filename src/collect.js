@@ -18,12 +18,12 @@ const PARALLEL = 6;        // 同時に問い合わせる数
 const num = (v, d) => (v == null || v === '' || isNaN(+v) ? d : +v);
 
 /** 今回の取得数（target）と、利用者のために残す API 回数（reserve）を決める */
-export async function planBudget(env, now = Date.now()) {
+export async function planBudget(env, now = Date.now(), source = 'worker') {
   const min = num(env.COLLECT_MIN, 4);
   const max = num(env.COLLECT_MAX, 45);
   const baseReserve = num(env.COLLECT_RESERVE, 60);
   const dailyWrites = num(env.D1_DAILY_WRITES, 100000);
-  const writeShare = num(env.COLLECT_WRITE_SHARE, 0.7);
+  const writeShare = num(env.COLLECT_WRITE_SHARE, 0.8);
   const db = env.DB;
 
   let last = null, userPeak = 0, userNow = 0;
@@ -39,7 +39,10 @@ export async function planBudget(env, now = Date.now()) {
   } catch (e) { /* api_use が未作成（migrations/0008 未適用） */ }
   let r = null;
   try { r = last && last.result ? JSON.parse(last.result) : null; } catch (e) { /* 壊れた記録 */ }
+  // 前回が別の収集元（PC ⇔ Worker）なら取得数と 1 件あたりの書き込み数は引き継がない（書き込み枠の累計は引き継ぐ）
+  const sameSource = ((r && r.source) || 'worker') === source;
   const prev = (r && r.budget) || {};
+  if (!sameSource) { delete prev.target; delete prev.perJob; }
 
   // --- 前回の結果から増減（うまくいけば 1.5 倍、問題があれば半分） ---
   const prevTarget = prev.target || min;
@@ -73,7 +76,7 @@ export async function planBudget(env, now = Date.now()) {
 }
 
 /** D1 の書き込み行数を数えるための包み（meta.rows_written を合計する） */
-function countingDb(db, c) {
+export function countingDb(db, c) {
   const add = (r) => { c.writes += (r && r.meta && r.meta.rows_written) || 0; return r; };
   const wrap = (st) => ({
     st,
@@ -101,7 +104,7 @@ async function runJobs(jobs, keyOf, work, ctl) {
   while (pending.length && !stopped) {
     if (Date.now() > ctl.deadline) { stopped = 'time'; break; }
     const group = [], keys = new Set();
-    for (let i = 0; i < pending.length && group.length < PARALLEL; i++) {
+    for (let i = 0; i < pending.length && group.length < (ctl.parallel || PARALLEL); i++) {
       const k = keyOf(pending[i]);
       if (keys.has(k)) continue;
       keys.add(k);
@@ -134,17 +137,20 @@ const backoff = (found, empty, okHours, baseH, maxH) =>
  *   1. 片道: 出発地として検索された都市 → ワンワールド拠点 → 取得予定の古い順
  *   2. 往復: 取得数の RT_SHARE ぶん
  */
-export async function collect(env, fetchLive) {
+export async function collect(env, fetchLive, opts = {}) {
   const token = (env.TRAVELPAYOUTS_TOKEN || '').trim();
   if (!env.DB || !token) return { done: 0, reason: 'no db/token' };
+  const source = opts.source || 'worker';
   const now = Date.now();
-  const budget = await planBudget(env, now);
+  const budget = await planBudget(env, now, source);
   const count = { writes: 0 };
   const db = countingDb(env.DB, count);
+  // 取得した運賃の保存先。既定は D1。PC の自動収集では送信用にためておき、最後に flush で Worker へ送る
+  const save = opts.save || ((origin, kind, fares) => saveFares(db, origin, kind, fares, now));
 
   // API の上限と、この回に見えた残り回数の最小値を記録する（/api/health で確認できる）
   const rate = { limit: null, lowest: null };
-  const ctl = { deadline: now + DEADLINE_MS, reserve: budget.reserve, remaining: null };
+  const ctl = { deadline: now + DEADLINE_MS, reserve: budget.reserve, remaining: null, parallel: num(env.COLLECT_PARALLEL, PARALLEL) };
   const fetchTracked = async (...args) => {
     const res = await fetchLive(...args);
     if (res.limit != null) rate.limit = res.limit;
@@ -177,7 +183,7 @@ export async function collect(env, fetchLive) {
         res = { fares: [] };
       }
       const found = res.fares.length > 0;
-      if (found) await saveFares(db, job.origin, job.kind, res.fares, now);
+      if (found) await save(job.origin, job.kind, res.fares);
       // データがあれば 6 時間後、無ければ 3 時間 → 6 時間 → … 最大 7 日後に再挑戦
       const empty = found ? 0 : job.empty + 1;
       await db.prepare(`UPDATE route_queue SET next_at = ?, empty = ?, fetched_at = ? ${where}`)
@@ -211,7 +217,7 @@ export async function collect(env, fetchLive) {
         res = { fares: [] };
       }
       const found = res.fares.length > 0;
-      if (found) await saveFares(db, job.origin, 'ow', res.fares, now);
+      if (found) await save(job.origin, 'ow', res.fares);
       // 検索された都市は 6 時間、ワンワールド拠点は 12 時間、それ以外は 24 時間ごとに更新。
       // データが無ければ 6 時間 → 12 時間 → … 最大 30 日後に再挑戦
       const empty = found ? 0 : job.empty + 1;
@@ -242,27 +248,31 @@ export async function collect(env, fetchLive) {
         res = { fares: [] };
       }
       const found = res.fares.length > 0;
-      if (found) await saveFares(db, job.origin, 'rt', res.fares, now);
+      if (found) await save(job.origin, 'rt', res.fares);
       const empty = found ? 0 : job.empty + 1;
       await db.prepare('UPDATE rt_queue SET next_at = ?, empty = ?, fetched_at = ? WHERE origin = ? AND m = ?')
         .bind(now + backoff(found, empty, job.priority < 0 ? 12 : 24, 6, 24 * 30), empty, now, job.origin, job.m).run();
     }, ctl);
   }
 
-  // 1 日 1 回、古いデータを消す
-  const d = new Date(now);
-  if (d.getUTCHours() === 18 && d.getUTCMinutes() === 0) {
-    await db.prepare('DELETE FROM fares WHERE month < ?').bind(monthAfter(-12, d)).run();
-    // 過ぎた月と、30 日間検索されていない路線は収集をやめる
-    await db.prepare('DELETE FROM route_queue WHERE month < ? OR searched_at < ?')
-      .bind(monthAfter(0, d), now - 30 * DAY).run();
-    await db.prepare('DELETE FROM api_use WHERE minute < ?').bind(Math.floor((now - DAY) / 60e3)).run().catch(() => {});
-  }
+  // D1 に書き込んだ行数。PC の自動収集では、Worker に送って保存された行数（flush の戻り値）
+  const writes = opts.flush ? await opts.flush() : count.writes;
 
   // 次回の見積もりに使う値（今日の書き込み行数の累計と、1 件あたりの書き込み行数の移動平均）
   const jobsDone = routes.done + ow.done + rt.done;
-  budget.writesToday += count.writes + 2; // +2 は runs への記録
-  if (jobsDone > 0) budget.perJob = Math.max(1, Math.round((budget.perJob * 3 + count.writes / jobsDone) / 4));
+  budget.writesToday += writes + 2; // +2 は runs への記録
+  if (jobsDone > 0) budget.perJob = Math.max(1, Math.round((budget.perJob * 3 + writes / jobsDone) / 4));
   const stopped = routes.stopped || ow.stopped || rt.stopped;
-  return { routes: routes.done, done: ow.done, rt: rt.done, writes: count.writes, rate, budget, ...(stopped ? { stopped } : {}) };
+  return { source, routes: routes.done, done: ow.done, rt: rt.done, writes, rate, budget, ...(stopped ? { stopped } : {}) };
+}
+
+/** 1 日 1 回（UTC 18:00）、古いデータを消す */
+export async function cleanup(db, now = Date.now()) {
+  const d = new Date(now);
+  if (d.getUTCHours() !== 18 || d.getUTCMinutes() !== 0) return;
+  await db.prepare('DELETE FROM fares WHERE month < ?').bind(monthAfter(-12, d)).run();
+  // 過ぎた月と、30 日間検索されていない路線は収集をやめる
+  await db.prepare('DELETE FROM route_queue WHERE month < ? OR searched_at < ?')
+    .bind(monthAfter(0, d), now - 30 * DAY).run();
+  await db.prepare('DELETE FROM api_use WHERE minute < ?').bind(Math.floor((now - DAY) / 60e3)).run().catch(() => {});
 }

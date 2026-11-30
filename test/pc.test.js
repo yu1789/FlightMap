@@ -1,0 +1,79 @@
+// PC の自動収集と、サイト側の受付（/api/ingest）のテスト
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { handleIngest, pcActive } from '../src/ingest.js';
+import { collect } from '../src/collect.js';
+import { migrate, openD1 } from '../tools/sqlite-d1.mjs';
+
+const MIGRATIONS = new URL('../migrations/', import.meta.url);
+const freshDb = () => { const db = openD1(':memory:'); migrate(db, MIGRATIONS); return db; };
+const req = (path, { token = 'secret', method = 'GET', body } = {}) => {
+  const url = new URL('https://x' + path);
+  return [new Request(url, { method, body: body && JSON.stringify(body), headers: token ? { Authorization: `Bearer ${token}` } : {} }), url];
+};
+const call = ([request, url], env) => handleIngest(request, env, url);
+const fare = (dest, price, day = '10') => ({ origin: 'TYO', origin_airport: 'HND', destination: dest, destination_airport: dest, price, departure_at: `2027-02-${day}T10:00:00+09:00`, airline: 'JL' });
+
+test('受付は合言葉が無いと断る', async () => {
+  const db = freshDb();
+  const env = { DB: db, INGEST_TOKEN: 'secret' };
+  assert.equal((await call(req('/api/ingest/signals', { token: '' }), env)).status, 401);
+  assert.equal((await call(req('/api/ingest/signals', { token: 'wrong!' }), env)).status, 401);
+  assert.equal((await call(req('/api/ingest/signals'), { DB: db })).status, 503); // 合言葉が未設定なら無効
+  assert.equal((await call(req('/api/ingest/signals'), env)).status, 200);
+});
+
+test('運賃を受け取って D1 に保存し、書き込み行数を返す', async () => {
+  const db = freshDb();
+  const env = { DB: db, INGEST_TOKEN: 'secret' };
+  const res = await call(req('/api/ingest/fares', { method: 'POST', body: {
+    now: Date.UTC(2026, 11, 1), saves: [{ origin: 'TYO', kind: 'ow', fares: [fare('ICN', 20000), fare('TPE', 25000)] }, { origin: 'bad', kind: 'ow', fares: [] }],
+  } }), env);
+  const body = await res.json();
+  assert.equal(res.status, 200);
+  assert.equal(body.saved, 1);
+  assert.ok(body.writes >= 2, JSON.stringify(body));
+  const row = db.raw.prepare("SELECT data FROM fares WHERE origin = 'TYO' AND kind = 'ow' AND month = '2027-02'").get();
+  assert.equal(JSON.parse(row.data).ICN.p, 20000);
+});
+
+test('PC の実行記録が新しいあいだは、サイト側の収集を休む', async () => {
+  const db = freshDb();
+  const env = { DB: db, INGEST_TOKEN: 'secret' };
+  const now = Date.now();
+  assert.equal(await pcActive(db, now), false);
+  await call(req('/api/ingest/run', { method: 'POST', body: { ts: now - 60e3, ms: 900, result: { done: 3 } } }), env);
+  assert.equal(await pcActive(db, now), true);
+  assert.equal(await pcActive(db, now + 5 * 60e3), false); // 途切れたら再開
+  const r = JSON.parse(db.raw.prepare('SELECT result FROM runs').get().result);
+  assert.equal(r.source, 'pc');
+});
+
+test('予定表の情報を渡す（新しい都市・検索された路線）', async () => {
+  const db = freshDb();
+  const env = { DB: db, INGEST_TOKEN: 'secret' };
+  const all = await (await call(req('/api/ingest/signals?since=0&q=0&rt=0'), env)).json();
+  assert.equal(all.queue.length, all.page);        // 初回はページごとに全部
+  const last = all.queue.at(-1).id;
+  const next = await (await call(req(`/api/ingest/signals?since=0&q=${last}&rt=0`), env)).json();
+  assert.ok(next.queue.every((r) => r.id > last));
+});
+
+test('PC の SQLite でも同じ収集処理が動き、運賃は送信用にたまる', async () => {
+  const db = freshDb();
+  const saves = [];
+  const fetchLive = async (q) => ({ fares: q.origin === 'TYO' ? [fare('ICN', 20000), fare('ICN', 18000), fare('TPE', 25000)] : [], remaining: 590, limit: 600 });
+  const r = await collect(
+    { DB: db, TRAVELPAYOUTS_TOKEN: 'x', COLLECT_MIN: '8', COLLECT_MAX: '300' },
+    fetchLive,
+    { source: 'pc', save: async (origin, kind, fares) => { saves.push({ origin, kind, fares }); }, flush: async () => 7 },
+  );
+  assert.equal(r.source, 'pc');
+  assert.equal(r.writes, 7);                          // D1 に書いた行数は flush の戻り値
+  assert.equal(r.routes + r.done + r.rt, 8);
+  assert.ok(saves.length >= 1 && saves.every((s) => s.origin === 'TYO'));
+  // 予定表は PC 側で進む（D1 には書かない）
+  const fetched = db.raw.prepare('SELECT COUNT(*) AS n FROM queue WHERE fetched_at IS NOT NULL').get().n;
+  assert.ok(fetched >= 6, String(fetched));
+  assert.equal(db.raw.prepare('SELECT COUNT(*) AS n FROM fares').get().n, 0);
+});

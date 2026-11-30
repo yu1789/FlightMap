@@ -7,11 +7,12 @@
 // トークンは `npx wrangler secret bulk .env` で設定。未設定ならデモ価格（src/demo.js）。
 
 import { enrich, noteApiUse, noteSearch, saveFares } from './store.js';
-import { collect } from './collect.js';
+import { cleanup, collect } from './collect.js';
+import { fetchLive } from './api.js';
+import { handleIngest, pcActive } from './ingest.js';
 import { health, runAndRecord } from './health.js';
 import { demoPrices, loadAirports } from './demo.js';
 
-const API_URL = 'https://api.travelpayouts.com/aviasales/v3/prices_for_dates';
 const CACHE_TTL = 15 * 60;
 
 const json = (status, payload, cache = false) =>
@@ -24,29 +25,6 @@ const json = (status, payload, cache = false) =>
   });
 
 // ---------- 実データ ----------
-async function fetchLive(q, unique, token) {
-  const params = {
-    origin: q.origin || '', destination: q.destination || '',
-    departure_at: q.departure_at || '', return_at: q.return_at || '',
-    one_way: q.one_way || 'true', direct: q.direct || 'false',
-    currency: 'jpy', sorting: 'price', unique: unique ? 'true' : 'false',
-    limit: '1000', page: '1',
-  };
-  const qs = new URLSearchParams(Object.entries(params).filter(([, v]) => v));
-  const res = await fetch(`${API_URL}?${qs}`, { headers: { 'X-Access-Token': token } });
-  if (!res.ok) throw Object.assign(new Error(`HTTP ${res.status}`), { status: res.status });
-  const data = await res.json();
-  if (data.success === false) throw new Error(data.error || 'API error');
-  const fares = (data.data || []).map((f) => {
-    const link = f.link || '';
-    return { ...f, link: link.startsWith('/') ? 'https://www.aviasales.com' + link : link };
-  });
-  // 今の 1 分間に残っている API の回数（自動収集が利用者の分を食わないように使う）
-  const rem = res.headers.get('X-Rate-Limit-Remaining');
-  const lim = res.headers.get('X-Rate-Limit');
-  return { fares, demo: false, currency: 'JPY', remaining: rem == null ? null : +rem, limit: lim == null ? null : +lim };
-}
-
 async function livePrices(q, token) {
   // 目的地なしのときは「目的地ごとの最安値 (unique)」も合わせる
   if (q.destination) {
@@ -73,6 +51,9 @@ export default {
       const h = await health(env).catch((e) => ({ ok: false, problems: [`状態の取得に失敗: ${e.message || e}`] }));
       return json(h.ok ? 200 : 503, h);
     }
+
+    // このPCの自動収集からの運賃・実行記録の受け取り（src/ingest.js）
+    if (url.pathname.startsWith('/api/ingest/')) return handleIngest(request, env, url);
 
     if (url.pathname === '/api/status') {
       return json(200, { demo: !token, source: token ? 'travelpayouts' : 'demo' });
@@ -127,8 +108,15 @@ export default {
     return env.ASSETS.fetch(request);
   },
 
-  // Cron Trigger（wrangler.jsonc の triggers.crons）: API の空き枠で料金データを集める
+  // Cron Trigger（wrangler.jsonc の triggers.crons）: API の空き枠で料金データを集める。
+  // ふだんは PC の自動収集（tools/pc-collector.mjs）が集めるので、PC が動いていれば何もしない（片付けだけ）。
+  // PC からの記録が途切れたら、代わりにここで集める
   async scheduled(event, env, ctx) {
-    ctx.waitUntil(runAndRecord(env, () => collect(env, fetchLive)));
+    ctx.waitUntil((async () => {
+      const now = Date.now();
+      if (env.DB) await cleanup(env.DB, now).catch((e) => console.error('cleanup failed', e));
+      if (env.DB && await pcActive(env.DB, now)) return;
+      await runAndRecord(env, () => collect(env, fetchLive));
+    })());
   },
 };

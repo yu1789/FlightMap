@@ -29,7 +29,7 @@ export async function runAndRecord(env, task) {
     }
   }
   console.log('collect', ms + 'ms', error || JSON.stringify(result));
-  return { result, error, ms };
+  return { ts: start, result, error, ms };
 }
 
 /** 状態確認。問題がなければ 200、あれば 503 と理由を返す */
@@ -53,6 +53,8 @@ export async function health(env) {
   out.lastHour = { runs: hour.runs || 0, errors: hour.errors || 0, avgMs: Math.round(hour.avg_ms || 0), maxMs: hour.max_ms || 0 };
   out.lastError = lastError ? { at: new Date(lastError.ts).toISOString(), error: lastError.error } : null;
   out.queue = { jobs: queue.jobs, fetched: queue.fetched, fetchedLastHour: queue.fetched_last_hour || 0 };
+  // PC が集めているときは予定表が PC 側にあるので、PC が送ってきた進み具合を出す
+  if (out.lastRun && out.lastRun.result && out.lastRun.result.queue) out.queue = { ...out.lastRun.result.queue, source: 'pc' };
 
   // 1 分ごとに動くはずなので、5 分以上止まっている・1 時間で 30 回未満・エラーが 10 回以上なら異常
   if (!last) out.problems.push('自動収集の記録がまだありません');
