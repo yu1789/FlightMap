@@ -19,7 +19,7 @@
   "d1_databases": [
     { "binding": "DB", "database_name": "sorazu", "database_id": "0e27ea77-41fe-4aab-9c75-3e39adc03a31" }
   ],
-  // 1 分ごとに API の空き枠で料金データを集める
+  // 1 分ごとに API の空き枠で料金データを集める。ふだんは PC（tools/pc-collector.mjs）が集め、PC が止まったときだけここで集める
   "triggers": { "crons": ["* * * * *"] },
   "vars": {
     // 1 回（1 分）あたりの取得数は、API・D1・通信数・時間の空きに合わせて毎回自動で決まる（src/store.js planBudget）
@@ -28,7 +28,7 @@
     "COLLECT_MAX": "45",            // 1 回あたりの上限。無料プランは外部への通信が 1 回 50 件まで
     "COLLECT_RESERVE": "60",        // API の残り回数（1 分あたり）の最低ライン。利用者の検索が多いほど自動で多めに残す
     "D1_DAILY_WRITES": "100000",    // D1 の 1 日あたりの書き込み行数の上限（無料プラン）
-    "COLLECT_WRITE_SHARE": "0.7"    // そのうち自動収集が使ってよい割合（残りは利用者の検索の記録用）
+    "COLLECT_WRITE_SHARE": "0.8"    // そのうち自動収集が使ってよい割合（残りは利用者の検索の記録用）
   },
   "observability": { "enabled": true }
 }

@@ -60,6 +60,17 @@ Aviasales のデータは「直近 48 時間に誰かが検索した路線」し
 npx wrangler d1 migrations apply sorazu --remote
 ```
 
+### このPCでの自動収集（tools/pc-collector.mjs）
+
+ふだんの自動収集はこのPCで動かします。収集予定表を PC のデータベース（`data/collector.sqlite`）に置き、料金 API から取った運賃だけをサイトの `/api/ingest` に送るので、予定表の更新が D1 の書き込み枠を使わず、そのぶん多く集められます。何をいくつ取るかはサイトと同じ `src/collect.js` で決めます。
+
+- `.env` に `TRAVELPAYOUTS_TOKEN` と `INGEST_TOKEN`（サイトとの合言葉。Worker の秘密情報にも同じ値を登録）が必要です
+- `npm run collector` で起動（1 分ごと、毎分 30 秒に実行）。`--once` で 1 回だけ
+- ログオン時に自動で起動するには `powershell -ExecutionPolicy Bypass -File tools\install-pc-collector.ps1`（外すときは `-Uninstall`）。ログは `data/collector.log`
+- 利用者の検索で優先度が変わった都市・路線は、毎回サイトから受け取ります（`/api/ingest/signals`）
+- **PC が止まると**、PC からの記録が 3 分途切れた時点でサイト側の Cron が代わりに集めます。PC が戻れば自動で PC に戻ります
+- 送れなかった運賃は PC にためておき、次の回に送り直します
+
 ### 動作状況の確認
 
 - `https://sorazu.sorazu.workers.dev/api/health` で自動収集の状態（最後の実行、直近 1 時間の実行回数・エラー、取得の進み具合）を確認できます。異常があれば HTTP 503 と理由を返します
@@ -88,6 +99,10 @@ src/store.js          運賃の保存と読み出し・普段の価格（D1）
 src/collect.js        自動収集と、1 回の取得数の決め方
 src/health.js         自動収集の記録と状態確認（/api/health）
 src/demo.js           デモ価格
+src/api.js            料金 API の呼び出し（サイトと PC の自動収集で共通）
+src/ingest.js         PC の自動収集からの受け取り（/api/ingest）
+tools/pc-collector.mjs  PC の自動収集
+tools/sqlite-d1.mjs   PC の SQLite を D1 と同じ書き方で使うための包み
 test/                 テスト（npm test）
 migrations/           D1 のテーブル定義と収集予定表
 wrangler.jsonc        Cloudflare Workers の設定
