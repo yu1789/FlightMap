@@ -14,6 +14,11 @@
   const AIRPORTS = [...parseAirports(window.AIRPORT_DATA, false), ...parseAirports(window.AIRPORT_DATA_EXTRA, true)];
   const MINOR_ZOOM = 5; // これ以上ズームすると小さな空港も表示
   const byCode = new Map(AIRPORTS.map((a) => [a.code, a]));
+  const byCountry = new Map();
+  AIRPORTS.forEach((a) => {
+    if (!byCountry.has(a.country)) byCountry.set(a.country, []);
+    byCountry.get(a.country).push(a);
+  });
   const byMetro = new Map();
   AIRPORTS.forEach((a) => {
     if (!byMetro.has(a.metro)) byMetro.set(a.metro, []);
@@ -78,6 +83,7 @@
   const addDays = (s, n) => { const d = parseDate(s); d.setDate(d.getDate() + n); return isoDate(d); };
   const dayDiff = (a, b) => Math.round((parseDate(a) - parseDate(b)) / 864e5);
   const ym = (s) => s.slice(0, 7);
+  const MAX_ORIGINS = 10; // 1 回の検索で料金を調べる出発都市の数
   const NEAR_DAYS = 7; // 日付指定で、ぴったりの運賃が無い路線は前後この日数の運賃を「近い日付」として出す
   const today = () => isoDate(new Date());
   const WD = ['日', '月', '火', '水', '木', '金', '土'];
@@ -356,7 +362,11 @@
 
   // ================= 最安値の取得 =================
   function buildJobs(p) {
-    const og = [...groupsOf(state.origin).values()].slice(0, 3);
+    // 出発地は主要空港のある都市から順に MAX_ORIGINS 都市まで（国ごと選んだときに検索が増えすぎないように）
+    const allOg = [...groupsOf(state.origin).values()]
+      .sort((a, b) => a.list.every((x) => x.minor) - b.list.every((x) => x.minor) || b.list.length - a.list.length);
+    const og = allOg.slice(0, MAX_ORIGINS);
+    state.originCut = allOg.length - og.length;
     const dg = state.anywhere ? [] : [...groupsOf(state.dest).values()];
     let deps, ret = '';
     if (p.dmode === 'date') {
@@ -640,6 +650,7 @@
     } else if (state.searched) {
       msg = `${state.fares.length.toLocaleString()}件の運賃を取得しました。`
         + (state.unmapped ? `（このサイトの空港リストに無い目的地 ${state.unmapped}件は省略）` : '')
+        + (state.originCut ? ` 出発地は主要な${MAX_ORIGINS}都市で検索しました（残り${state.originCut}都市は省略）。` : '')
         + (state.demo ? ' ※デモ価格です。実際の料金ではありません。' : '');
     }
     el.hidden = !msg;
@@ -895,25 +906,43 @@
   function renderSuggest() {
     const v = qEl.value.trim().toLowerCase();
     if (!v) { sug.hidden = true; return; }
-    sugItems = AIRPORTS.filter((a) =>
+    // 同じ都市の複数空港（東京 = 羽田・成田 など）をまとめた候補
+    const metros = [...byMetro.entries()].filter(([k, list]) => list.length > 1
+      && (k.toLowerCase() === v || list[0].city.includes(v) || list[0].cityEn.toLowerCase().includes(v)))
+      .sort((a, b) => a[1].every((x) => x.minor) - b[1].every((x) => x.minor))
+      .slice(0, 2)
+      .map(([k, list]) => ({ kind: 'metro', code: k, list,
+        label: `${list[0].city}（すべての空港: ${list.map((a) => a.note || a.code).join('・')}）`, sub: list[0].country }));
+    // 国ごとの一括指定
+    const countries = [...byCountry.entries()].filter(([c]) => c.includes(v) || c.toLowerCase() === v)
+      .sort((a, b) => (b[0] === v) - (a[0] === v) || b[1].length - a[1].length)
+      .slice(0, 2)
+      .map(([c, list]) => ({ kind: 'country', code: '国', list, label: `${c}（すべての空港・${list.length}）`, sub: '国内すべて' }));
+    const airports = AIRPORTS.filter((a) =>
       a.code.toLowerCase().startsWith(v) || a.metro.toLowerCase() === v || a.city.includes(v) || a.note.includes(v)
       || a.cityEn.toLowerCase().includes(v) || a.country.includes(v))
       .sort((a, b) => (b.code.toLowerCase() === v) - (a.code.toLowerCase() === v) || a.minor - b.minor)
-      .slice(0, 8);
+      .map((a) => ({ kind: 'airport', code: a.code, list: [a], label: apLabel(a), sub: a.country }));
+    sugItems = [...metros, ...countries, ...airports].slice(0, 10);
     sugIdx = 0;
     sug.innerHTML = sugItems.length
-      ? sugItems.map((a, i) => `<li data-i="${i}" class="${i === 0 ? 'active' : ''}"><span class="code">${a.code}</span>${esc(apLabel(a))}<span class="sub">${esc(a.country)}</span></li>`).join('')
+      ? sugItems.map((it, i) => `<li data-i="${i}" class="${i === 0 ? 'active' : ''} ${it.kind}"><span class="code">${esc(it.code)}</span>${esc(it.label)}<span class="sub">${esc(it.sub)}</span></li>`).join('')
       : '<li style="cursor:default;color:#6b7280">見つかりません</li>';
     sug.hidden = false;
   }
   function pickSuggest(i) {
-    const a = sugItems[i];
-    if (!a) return;
-    state[state.mode].add(a.code);
+    const it = sugItems[i];
+    if (!it) return;
+    it.list.forEach((a) => state[state.mode].add(a.code));
     if (state.mode === 'dest') state.anywhere = false;
     qEl.value = '';
     sug.hidden = true;
-    map.flyTo([a.lat, a.lon], Math.max(map.getZoom(), 4), { duration: 0.8 });
+    if (it.kind === 'country') {
+      const majors = it.list.filter((a) => !a.minor);
+      map.flyToBounds(L.latLngBounds((majors.length ? majors : it.list).map((a) => [a.lat, a.lon])), { padding: [40, 40], maxZoom: 6, duration: 0.8 });
+    } else {
+      map.flyTo([it.list[0].lat, it.list[0].lon], Math.max(map.getZoom(), 4), { duration: 0.8 });
+    }
     update();
   }
   qEl.addEventListener('input', renderSuggest);

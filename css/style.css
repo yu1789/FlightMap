@@ -261,3 +261,5 @@ input[type=range] { accent-color: var(--accent); }
   .block, .brand, .foot { padding-left: 16px; padding-right: 16px; }
 }
 .tag.near { background: #e7f5ff; color: #1864ab; }
+.suggest li.metro .code, .suggest li.country .code { color: var(--accent, #7048e8); }
+.suggest li.country .code { font-size: 11px; }
