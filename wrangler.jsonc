@@ -22,9 +22,13 @@
   // 1 分ごとに API の空き枠で料金データを集める
   "triggers": { "crons": ["* * * * *"] },
   "vars": {
-    "COLLECT_PER_RUN": "30",   // 1 回（1 分）あたりの最大取得数。無料プランは外部への通信が 1 回 50 件までなので余裕を残す
-    "COLLECT_RESERVE": "300",  // API の残り回数（1 分あたり）がこれを切ったら収集を止め、利用者の検索に残す
-    "COLLECT_RT_PER_RUN": "8"  // そのうち往復の取得に回す数
+    // 1 回（1 分）あたりの取得数は、API・D1・通信数・時間の空きに合わせて毎回自動で決まる（src/store.js planBudget）
+    // 有料プラン（Workers Paid）にしたら COLLECT_MAX を 500、D1_DAILY_WRITES を 1600000 に上げる
+    "COLLECT_MIN": "1",
+    "COLLECT_MAX": "45",            // 1 回あたりの上限。無料プランは外部への通信が 1 回 50 件まで
+    "COLLECT_RESERVE": "60",        // API の残り回数（1 分あたり）の最低ライン。利用者の検索が多いほど自動で多めに残す
+    "D1_DAILY_WRITES": "100000",    // D1 の 1 日あたりの書き込み行数の上限（無料プラン）
+    "COLLECT_WRITE_SHARE": "0.7"    // そのうち自動収集が使ってよい割合（残りは利用者の検索の記録用）
   },
   "observability": { "enabled": true }
 }
