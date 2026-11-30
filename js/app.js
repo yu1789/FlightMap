@@ -105,6 +105,7 @@
     origin: new Set(['HND', 'NRT']),
     dest: new Set(),
     anywhere: false,
+    routeLoaded: new Set(),   // 路線を選んだときに追加取得済みの条件
     expanded: { origin: false, dest: false },
     fares: [],
     searched: false,
@@ -516,6 +517,8 @@
     if (err) { state.error = err; return renderStatus(p); }
 
     state.focus = null;
+    state.focusDay = null;
+    state.routeLoaded = new Set();
     const jobs = buildJobs(p);
     if (!jobs.length) { state.error = '出発地と目的地が同じ都市です'; return renderStatus(p); }
     state.loading = true;
@@ -796,10 +799,14 @@
       }
     }
     if (focus) {
-      const fs = [...focus.all].sort((a, b) => a.price - b.price).slice(0, 200);
+      if (state.focusDay && !focus.all.some((f) => f.dep === state.focusDay)) state.focusDay = null;
+      const fs = focus.all.filter((f) => !state.focusDay || f.dep === state.focusDay)
+        .sort((a, b) => a.price - b.price).slice(0, 200);
       html += `<div class="focus-head"><button class="link" data-unfocus>← すべての路線に戻る</button>
         <div class="route">${esc(focus.o.city)} <small>${esc(focus.oCode)}</small><span class="arrow">→</span>${esc(focus.d.city)} <small>${esc(focus.dCode)}</small></div>
-        <div class="meta">この路線の運賃 ${focus.all.length} 件（安い順）</div></div>`;
+        <div class="meta">この路線の運賃 ${focus.all.length} 件${state.routeLoading ? '・この路線の運賃を追加取得中…' : ''}</div></div>`;
+      html += calendarHtml(focus.all);
+      if (state.focusDay) html += `<div class="meta day-filter">${fmtDate(state.focusDay)} 出発の運賃 ${fs.length} 件 <button class="link" data-day="${state.focusDay}">× 日付の絞り込みを外す</button></div>`;
       fs.forEach((f, j) => {
         html += `<div class="result frow" data-f="${j}">
           <div class="route">${dealBadge(dealOf(f))}<span class="price">${fmtYen(f.price)}<small> ${p.rt ? '往復' : '片道'}</small></span></div>
@@ -887,11 +894,74 @@
     L.popup({ minWidth: 240, offset: [0, -18] }).setLatLng(pr.end).setContent(farePopupHtml(pr, params())).openOn(map);
   }
 
+  // ================= 価格カレンダー =================
+  // 出発日ごとの最安値を月のカレンダーで表示（安い 1/3 を緑、中を橙、高いものを赤）
+  function calendarHtml(fares) {
+    const byDay = new Map();
+    fares.forEach((f) => { if (f.dep && (!byDay.has(f.dep) || f.price < byDay.get(f.dep))) byDay.set(f.dep, f.price); });
+    if (!byDay.size) return '';
+    const sorted = [...byDay.values()].sort((a, b) => a - b);
+    const months = [...new Set([...byDay.keys()].map(ym))].sort().slice(0, 3);
+    // セルに収まるよう 1 万円以上は「1.2万」、未満は「8,717」
+    const short = (n) => (n >= 10000 ? `${(n / 10000).toFixed(n >= 100000 ? 0 : 1).replace('.0', '')}万` : Math.round(n).toLocaleString('ja-JP'));
+    let html = '<div class="cal-wrap"><div class="cal-note">出発日ごとの最安値（日付を押すとその日の運賃だけを表示）</div>';
+    months.forEach((m) => {
+      const [y, mo] = m.split('-').map(Number);
+      const first = new Date(y, mo - 1, 1).getDay();
+      const days = new Date(y, mo, 0).getDate();
+      html += `<div class="cal"><div class="cal-h">${y}年${mo}月</div><div class="cal-g">`
+        + ['日', '月', '火', '水', '木', '金', '土'].map((w) => `<div class="cal-w">${w}</div>`).join('')
+        + '<div></div>'.repeat(first);
+      for (let d = 1; d <= days; d++) {
+        const key = `${m}-${String(d).padStart(2, '0')}`;
+        const price = byDay.get(key);
+        if (price == null) { html += `<div class="cal-d none"><span>${d}</span></div>`; continue; }
+        const tier = Math.min(2, Math.floor((sorted.indexOf(price) / sorted.length) * 3));
+        html += `<div class="cal-d t${tier} ${state.focusDay === key ? 'sel' : ''}" data-day="${key}" title="${fmtDate(key)} ${fmtYen(price)}"><span>${d}</span><b>${short(price)}</b></div>`;
+      }
+      html += '</div></div>';
+    });
+    return html + '</div>';
+  }
+
+  // 路線を選んだとき、カレンダーを埋めるためにその路線の運賃を月ごとに追加取得する
+  const fareKey = (f) => [f.o.code, f.d.code, f.dep, f.ret, f.airline, f.price].join('|');
+  async function loadRouteMonths(pr) {
+    const p = params();
+    let months;
+    if (p.dmode === 'month') months = [p.depMonth];
+    else if (p.dmode === 'date') months = [...new Set([ym(addDays(p.dep, -NEAR_DAYS)), ym(p.dep), ym(addDays(p.dep, NEAR_DAYS))])];
+    else months = [...new Set(pr.all.map((f) => ym(f.dep)).filter(Boolean))].sort().slice(0, 3);
+    if (!months.length) months = [ym(today()), ym(addDays(today(), 31))];
+    const jobs = months.map((m) => ({ origin: pr.oCode, destination: pr.dCode, departure_at: m, return_at: '',
+      one_way: String(!p.rt), direct: String(p.direct) }))
+      .filter((j) => !state.routeLoaded.has(JSON.stringify(j)));
+    if (!jobs.length) return;
+    jobs.forEach((j) => state.routeLoaded.add(JSON.stringify(j)));
+    state.routeLoading = true;
+    update();
+    try {
+      const results = await runPool(jobs, 3, fetchJob);
+      const seen = new Set(state.fares.map(fareKey));
+      results.forEach((r) => (r.fares || []).forEach((raw) => {
+        const f = normalizeFare(raw);
+        if (!f || seen.has(fareKey(f))) return;
+        seen.add(fareKey(f));
+        state.fares.push(f);
+      }));
+    } finally {
+      state.routeLoading = false;
+      update();
+    }
+  }
+
   // 路線（一覧の行・地図の目的地）を選ぶと、一覧をその路線の運賃だけに絞り込む
   function selectPair(pr) {
     if (!pr || !pr.fare) return;
     state.focus = pr.key;
+    state.focusDay = null;
     update();
+    loadRouteMonths(pr);
     map.fitBounds(L.latLngBounds([[pr.o.lat, pr.o.lon], pr.end || [pr.d.lat, pr.d.lon]]), { padding: [50, 50], maxZoom: 6 });
     setTimeout(() => openFare(0), 300);
     $('results').scrollTop = 0;
@@ -982,6 +1052,12 @@
   });
   $('results').addEventListener('click', (e) => {
     if (e.target.closest('a')) return;
+    const day = e.target.closest('[data-day]');
+    if (day) {
+      state.focusDay = state.focusDay === day.dataset.day ? null : day.dataset.day;
+      update();
+      return;
+    }
     const fr = e.target.closest('.frow[data-f]');
     if (fr) {
       const pr = view.pairs[0];
