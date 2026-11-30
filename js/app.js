@@ -85,6 +85,8 @@
   const ym = (s) => s.slice(0, 7);
   const MAX_ORIGINS = 10; // 1 回の検索で料金を調べる出発都市の数
   const NEAR_DAYS = 7;
+  // 料金の上限スライダーの目盛り（安い価格帯ほど細かく）
+  const PRICE_STEPS = [5000, 10000, 15000, 20000, 30000, 40000, 50000, 70000, 100000, 150000, 200000, 300000];
   const ROUTE_FILL = 16; // まとめて取得で料金が出なかった路線を、その場で個別に取得する最大数 // 日付指定で、ぴったりの運賃が無い路線は前後この日数の運賃を「近い日付」として出す
   const today = () => isoDate(new Date());
   const WD = ['日', '月', '火', '水', '木', '金', '土'];
@@ -281,6 +283,11 @@
     });
     document.querySelectorAll('#trip .seg-btn').forEach((l) => l.classList.toggle('active', l.querySelector('input').checked));
     $('maxhOut').textContent = p.maxh >= 21 ? '制限なし' : `${p.maxh}時間以内`;
+    if (p.maxPrice) {
+      const i = PRICE_STEPS.findIndex((v) => v >= p.maxPrice);
+      $('maxPriceRange').value = i < 0 ? PRICE_STEPS.length : i;
+    } else $('maxPriceRange').value = PRICE_STEPS.length;
+    $('maxPriceOut').textContent = p.maxPrice ? `${fmtYen(p.maxPrice)} 以下` : '上限なし';
     const err = validate(p);
     $('dateErr').hidden = !err;
     $('dateErr').textContent = err;
@@ -1031,6 +1038,7 @@
       $('maxh').value = 21;
       $('minPrice').value = '';
       $('maxPrice').value = '';
+      $('maxPriceRange').value = PRICE_STEPS.length;
     } else if (t.dataset.tab) {
       state.tab = t.dataset.tab;
       state.focus = null;
@@ -1073,6 +1081,13 @@
   });
 
   document.querySelectorAll('#trip input, #trip select, #direct, #maxh, #minPrice, #maxPrice').forEach((el) => el.addEventListener('input', update));
+  // 料金の上限スライダー（右端は「上限なし」）。値は #maxPrice に入れる
+  $('maxPriceRange').max = PRICE_STEPS.length;
+  $('maxPriceRange').addEventListener('input', () => {
+    const i = +$('maxPriceRange').value;
+    $('maxPrice').value = i >= PRICE_STEPS.length ? '' : PRICE_STEPS[i];
+    update();
+  });
   $('searchBtn').addEventListener('click', searchPrices);
 
   // ---- 空港検索（サジェスト） ----
