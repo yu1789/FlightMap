@@ -255,6 +255,15 @@ export async function collect(env, fetchLive, opts = {}) {
     }, ctl);
   }
 
+  // 3. 枠が余った（取るものが無かった）ら、まだ集めていない分を予定表に足す。次の回から集める。
+  //    予定表を広く読むので、Worker（D1 の読み取り枠がある）は 1 時間に 1 回、PC（メモリ上）は毎回
+  const used = routes.done + ow.done + rt.done;
+  let expanded;
+  if (!(routes.stopped || ow.stopped || rt.stopped) && budget.target > 0 && used < budget.target
+    && (source === 'pc' || Math.floor(now / 60e3) % 60 === 0)) {
+    expanded = await expand(db, Math.max(10, budget.target - used)).catch((e) => console.error('expand failed', e));
+  }
+
   // D1 に書き込んだ行数。PC の自動収集では、Worker に送って保存された行数（flush の戻り値）
   const writes = opts.flush ? await opts.flush() : count.writes;
 
@@ -263,7 +272,35 @@ export async function collect(env, fetchLive, opts = {}) {
   budget.writesToday += writes + 2; // +2 は runs への記録
   if (jobsDone > 0) budget.perJob = Math.max(1, Math.round((budget.perJob * 3 + writes / jobsDone) / 4));
   const stopped = routes.stopped || ow.stopped || rt.stopped;
-  return { source, routes: routes.done, done: ow.done, rt: rt.done, writes, rate, budget, ...(stopped ? { stopped } : {}) };
+  return { source, routes: routes.done, done: ow.done, rt: rt.done, writes, rate, budget,
+    ...(stopped ? { stopped } : {}), ...(expanded && (expanded.rt || expanded.ow) ? { expanded } : {}) };
+}
+
+const MAX_M = 11; // 何か月先まで集めるか（今月 = 0）
+
+/**
+ * 収集の枠が余っているときに、予定表を広げる（主要空港以外も含め、運賃が出ている都市から順に）。
+ *   1. 片道の運賃が出ている都市・月で、往復をまだ集めていないもの → 往復の予定表へ
+ *   2. 片道の運賃が出ている都市で、その次の月をまだ集めていないもの → 片道の予定表へ（最大 MAX_M か月先まで 1 か月ずつ）
+ * それぞれ最大 n 行。足した行数を返す
+ */
+export async function expand(db, n) {
+  const changes = (r) => (r && r.meta && (r.meta.changes ?? r.meta.rows_written)) || 0;
+  const rt = await db.prepare(
+    `INSERT OR IGNORE INTO rt_queue (origin, m, priority)
+     SELECT q.origin, q.m, 2 FROM queue AS q
+     WHERE q.empty = 0 AND q.fetched_at IS NOT NULL
+       AND NOT EXISTS (SELECT 1 FROM rt_queue AS r WHERE r.origin = q.origin AND r.m = q.m)
+     ORDER BY q.priority, q.m LIMIT ?`,
+  ).bind(n).run();
+  const ow = await db.prepare(
+    `INSERT OR IGNORE INTO queue (origin, m, priority)
+     SELECT q.origin, q.m + 1, 2 FROM queue AS q
+     WHERE q.m < ? AND q.empty = 0 AND q.fetched_at IS NOT NULL
+       AND NOT EXISTS (SELECT 1 FROM queue AS x WHERE x.origin = q.origin AND x.m = q.m + 1)
+     ORDER BY q.priority, q.m LIMIT ?`,
+  ).bind(MAX_M, n).run();
+  return { rt: changes(rt), ow: changes(ow) };
 }
 
 /** 1 日 1 回（UTC 18:00）、古いデータを消す */
