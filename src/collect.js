@@ -275,4 +275,29 @@ export async function cleanup(db, now = Date.now()) {
   await db.prepare('DELETE FROM route_queue WHERE month < ? OR searched_at < ?')
     .bind(monthAfter(0, d), now - 30 * DAY).run();
   await db.prepare('DELETE FROM api_use WHERE minute < ?').bind(Math.floor((now - DAY) / 60e3)).run().catch(() => {});
+  await discover(db, now).catch((e) => console.error('discover failed', e));
+}
+
+/**
+ * まだ収集していない路線を予定表に加える（1 日 1 回、cleanup から）。
+ *   1. 集めた運賃の目的地になっているのに、出発地としては集めていない都市 → 片道の予定表（今月〜5 か月先）
+ *   2. 片道の運賃があるのに、往復を集めていない都市と月 → 往復の予定表
+ * 追加した行数を返す。新しい行は PC の自動収集にも /api/ingest/signals で渡る
+ */
+export async function discover(db, now = Date.now()) {
+  const ow = await db.prepare(
+    `INSERT OR IGNORE INTO queue (origin, m, priority)
+     SELECT d.c, m.value, 1 FROM (
+       SELECT DISTINCT json_extract(j.value, '$.dc') AS c FROM fares, json_each(fares.data) AS j
+       WHERE fares.kind = 'ow' AND fares.month >= ?
+     ) AS d, json_each('[0,1,2,3,4,5]') AS m
+     WHERE d.c GLOB '[A-Z][A-Z][A-Z]' AND d.c NOT IN (SELECT origin FROM queue)`,
+  ).bind(monthAfter(0, new Date(now))).run();
+  const rt = await db.prepare(
+    `INSERT OR IGNORE INTO rt_queue (origin, m, priority)
+     SELECT origin, m, 1 FROM queue WHERE empty = 0 AND fetched_at IS NOT NULL
+       AND origin NOT IN (SELECT origin FROM rt_queue)`,
+  ).run();
+  const changes = (r) => (r && r.meta && (r.meta.changes ?? r.meta.rows_written)) || 0;
+  return { queue: changes(ow), rt: changes(rt) };
 }
