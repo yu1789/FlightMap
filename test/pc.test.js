@@ -107,3 +107,19 @@ test('まだ集めていない都市・往復を予定表に加える', async ()
   assert.equal(R.prepare("SELECT COUNT(*) n FROM rt_queue WHERE origin = 'QQQ'").get().n, 1);
   assert.deepEqual(await discover(db), { queue: 0, rt: 0 }); // 2 回目は何も増えない
 });
+
+test('枠が余ったときは、運賃が出ている都市から往復・先の月を予定表に足す', async () => {
+  const { expand } = await import('../src/collect.js');
+  const db = freshDb();
+  const R = db.raw;
+  R.exec('DELETE FROM rt_queue');
+  R.prepare("UPDATE queue SET empty = 0, fetched_at = 1 WHERE origin = 'ZQN'").run(); // 運賃が出ている都市
+  R.prepare("INSERT OR IGNORE INTO queue (origin, m, priority, empty, fetched_at) VALUES ('ZQN', 11, 2, 0, 1)").run();
+  const r = await expand(db, 100);
+  assert.ok(r.rt >= 6);
+  assert.ok(R.prepare("SELECT 1 FROM queue WHERE origin = 'ZQN' AND m = 6").get());
+  assert.equal(R.prepare("SELECT 1 FROM queue WHERE origin = 'ZQN' AND m = 12").get(), undefined); // 11 か月先まで
+  // n で 1 回に足す数を抑える
+  R.exec('DELETE FROM rt_queue');
+  assert.equal((await expand(db, 3)).rt, 3);
+});
