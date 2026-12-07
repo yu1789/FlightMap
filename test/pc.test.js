@@ -90,3 +90,20 @@ test('予定表の情報に最新の実行記録を付ける（PC を起動し�
   assert.equal(s.lastRun.ts, 2000);
   assert.equal(JSON.parse(s.lastRun.result).budget.writesToday, 2345);
 });
+
+test('まだ集めていない都市・往復を予定表に加える', async () => {
+  const { discover } = await import('../src/collect.js');
+  const { monthAfter } = await import('../src/store.js');
+  const db = freshDb();
+  const R = db.raw;
+  // ZZZ（予定表に無い都市）が目的地として出てきた運賃。TYO は片道の運賃あり
+  R.prepare('INSERT INTO fares (origin, kind, month, data, updated_at) VALUES (?, ?, ?, ?, 0)')
+    .run('TYO', 'ow', monthAfter(1), JSON.stringify({ ZZA: { d: 'ZZA', dc: 'ZZZ', t: '2099-01-01' } }));
+  R.prepare('INSERT OR IGNORE INTO queue (origin, m, priority) VALUES (?, 1, 1)').run('QQQ');
+  R.prepare('UPDATE queue SET empty = 0, fetched_at = 1 WHERE origin = ? AND m = 1').run('QQQ');
+  const r = await discover(db);
+  assert.equal(r.queue, 6);
+  assert.equal(R.prepare("SELECT COUNT(*) n FROM queue WHERE origin = 'ZZZ'").get().n, 6);
+  assert.equal(R.prepare("SELECT COUNT(*) n FROM rt_queue WHERE origin = 'QQQ'").get().n, 1);
+  assert.deepEqual(await discover(db), { queue: 0, rt: 0 }); // 2 回目は何も増えない
+});
